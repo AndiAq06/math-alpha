@@ -633,29 +633,29 @@
     section.innerHTML = `
       <h3>Topik Lainnya</h3>
       <div class="related-topics-grid">
-        <a href="${basePath}tiu/matematika-paket-2.html" class="related-topic-card">
-          <h4>Numerik Berhitung Dasar</h4>
-          <p>296 soal tersedia</p>
-        </a>
-        <a href="${basePath}tiu/matematika-paket-3.html" class="related-topic-card">
-          <h4>Numerik Soal Cerita</h4>
-          <p>245 soal tersedia</p>
-        </a>
-        <a href="${basePath}tiu/deret-angka-1.html" class="related-topic-card">
-          <h4>Numerik Deret Angka</h4>
-          <p>261 soal tersedia</p>
-        </a>
-        <a href="${basePath}tiu/silogisme-paket-1.html" class="related-topic-card">
-          <h4>Verbal Silogisme</h4>
-          <p>224 soal tersedia</p>
-        </a>
-        <a href="${basePath}tiu/sinonim-paket-1.html" class="related-topic-card">
-          <h4>Verbal Analogi & Sinonim</h4>
-          <p>195 soal tersedia</p>
+        <a href="${basePath}tiu/persamaan-kata-bagian-1a-1.html" class="related-topic-card">
+          <h4>Persamaan Kata (Sinonim) Bagian 1A-1</h4>
+          <p>20 soal tersedia</p>
         </a>
         <a href="${basePath}tiu.html" class="related-topic-card">
           <h4>Semua Paket Latihan TIU</h4>
-          <p>1672 soal lengkap</p>
+          <p>Latihan SKD TIU CPNS</p>
+        </a>
+        <a href="${basePath}twk/twk-paket-1.html" class="related-topic-card">
+          <h4>TWK Paket 1</h4>
+          <p>12 soal tersedia</p>
+        </a>
+        <a href="${basePath}tkp/tkp-paket-1.html" class="related-topic-card">
+          <h4>TKP Paket 1</h4>
+          <p>12 soal tersedia</p>
+        </a>
+        <a href="${basePath}matematika-smp.html" class="related-topic-card">
+          <h4>Matematika SMP</h4>
+          <p>160 soal (16 paket)</p>
+        </a>
+        <a href="${basePath}matematika-sma.html" class="related-topic-card">
+          <h4>Matematika SMA &amp; UTBK</h4>
+          <p>89+ soal &amp; modul</p>
         </a>
       </div>
     `;
