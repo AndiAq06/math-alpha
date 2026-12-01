@@ -641,23 +641,7 @@
           <h4>Semua Paket Latihan TIU</h4>
           <p>Latihan SKD TIU CPNS</p>
         </a>
-        <a href="${basePath}twk/twk-paket-1.html" class="related-topic-card">
-          <h4>TWK Paket 1</h4>
-          <p>12 soal tersedia</p>
-        </a>
-        <a href="${basePath}tkp/tkp-paket-1.html" class="related-topic-card">
-          <h4>TKP Paket 1</h4>
-          <p>12 soal tersedia</p>
-        </a>
-        <a href="${basePath}matematika-smp.html" class="related-topic-card">
-          <h4>Matematika SMP</h4>
-          <p>160 soal (16 paket)</p>
-        </a>
-        <a href="${basePath}matematika-sma.html" class="related-topic-card">
-          <h4>Matematika SMA &amp; UTBK</h4>
-          <p>89+ soal &amp; modul</p>
-        </a>
-      </div>
+        </div>
     `;
     afterElement.after(section);
   }
