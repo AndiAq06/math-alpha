@@ -1605,13 +1605,22 @@ pre code {
 }
 
 /* --------------------------------------------------------------------------
-   MathJax Mobile Wrapping
+   MathJax Mobile Wrapping & Overflow Prevention
    -------------------------------------------------------------------------- */
 mjx-container {
+  display: inline-block !important;
   max-width: 100% !important;
-  overflow-x: auto;
-  overflow-y: hidden;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  vertical-align: middle;
   padding: 2px 0;
+  box-sizing: border-box;
+}
+
+mjx-container[display="true"] {
+  display: block !important;
+  width: 100%;
+  margin: 10px 0 !important;
 }
 
 mjx-container::-webkit-scrollbar {
@@ -2797,6 +2806,48 @@ main.content footer:not(.clean-site-footer) {
 }
 
 @media (max-width: 768px) {
+  .content.main-quiz-page,
+  main.main-quiz-page {
+    padding: 16px 12px !important;
+    overflow-x: hidden;
+  }
+
+  .soal,
+  .soal.single-mode {
+    padding: 18px 14px !important;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-x: hidden;
+  }
+
+  .soal.single-mode > p,
+  .soal.single-mode .pembahasan,
+  .soal.single-mode .pembahasan p {
+    max-width: 100%;
+    min-width: 0;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    box-sizing: border-box;
+  }
+
+  .soal.single-mode .pembahasan {
+    padding: 14px 14px !important;
+    font-size: 0.92rem !important;
+  }
+
+  .soal.single-mode .pilihan p {
+    padding: 11px 12px !important;
+    flex-wrap: wrap;
+    gap: 4px;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  mjx-container {
+    font-size: 0.9em !important;
+  }
+
   .related-topics-grid {
     grid-template-columns: 1fr;
   }
@@ -2808,6 +2859,12 @@ main.content footer:not(.clean-site-footer) {
   .btn-quiz-nav {
     padding: 9px 14px;
     font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  mjx-container {
+    font-size: 0.85em !important;
   }
 }
 
