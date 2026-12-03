@@ -10,11 +10,14 @@
    -------------------------------------------------------------------------- */
 :root {
   /* Brand Palette - Classic Forest & Fresh Leaf Green */
-  --primary-color: #2e7d32; /* Dark green */
+  --primary-color: #2e7d32;
+  /* Dark green */
   --primary-dark: #1b5e20;
-  --secondary-color: #4caf50; /* Medium green */
+  --secondary-color: #4caf50;
+  /* Medium green */
   --secondary-dark: #388e3c;
-  --accent-color: #81c784; /* Light green */
+  --accent-color: #81c784;
+  /* Light green */
   --accent-light: #e8f5e9;
   --accent-glow: rgba(76, 175, 80, 0.22);
   --font-color: #1e6905;
@@ -24,14 +27,14 @@
   --text-muted: #64748b;
   --text-light: #94a3b8;
   --light-text: #ffffff;
-  
+
   --bg-body: #f8faf8;
   --bg-content: #ffffff;
   --bg-card: #ffffff;
   --bg-card-hover: #fcfdfc;
   --bg-subtle: #f1f8f2;
   --bg-accent-subtle: #e8f5e9;
-  
+
   --border-color: #e2e8f0;
   --border-subtle: #f1f5f9;
   --border-accent: #a5d6a7;
@@ -150,7 +153,12 @@ p {
   color: var(--text-color);
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   color: var(--text-color);
   font-family: "Plus Jakarta Sans", sans-serif;
   font-weight: 700;
@@ -306,6 +314,7 @@ img {
 .menu::-webkit-scrollbar {
   width: 5px;
 }
+
 .menu::-webkit-scrollbar-thumb {
   background: rgba(255, 255, 255, 0.2);
   border-radius: 4px;
@@ -532,7 +541,7 @@ h3 {
 
 /* Breadcrumbs */
 .breadcrumb,
-.content > h3:first-child {
+.content>h3:first-child {
   font-size: 0.95rem;
   font-weight: 500;
   color: var(--text-muted);
@@ -547,7 +556,7 @@ h3 {
 }
 
 .breadcrumb a,
-.content > h3:first-child a {
+.content>h3:first-child a {
   color: var(--primary-color);
   font-weight: 600;
 }
@@ -1615,6 +1624,8 @@ mjx-container {
   vertical-align: middle;
   padding: 2px 0;
   box-sizing: border-box;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 
 mjx-container[display="true"] {
@@ -1624,11 +1635,12 @@ mjx-container[display="true"] {
 }
 
 mjx-container::-webkit-scrollbar {
-  height: 4px;
+  display: none !important;
+  height: 0 !important;
 }
+
 mjx-container::-webkit-scrollbar-thumb {
-  background: var(--border-color);
-  border-radius: 4px;
+  background: transparent;
 }
 
 /* --------------------------------------------------------------------------
@@ -1639,6 +1651,7 @@ mjx-container::-webkit-scrollbar-thumb {
     opacity: 0;
     transform: translateY(8px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -1761,7 +1774,8 @@ mjx-container::-webkit-scrollbar-thumb {
   top: 0;
   left: 0;
   width: 100%;
-  background: #15803d !important; /* Solid modern emerald green */
+  background: #15803d !important;
+  /* Solid modern emerald green */
   background: linear-gradient(135deg, #166534 0%, #15803d 100%) !important;
   color: #ffffff !important;
   z-index: 1000;
@@ -2407,7 +2421,7 @@ footer.clean-site-footer,
 }
 
 /* Clean Card Footer ONLY for content/question pages (not clean-site-footer) */
-.content > footer:not(.clean-site-footer),
+.content>footer:not(.clean-site-footer),
 main.content footer:not(.clean-site-footer) {
   margin-top: 48px !important;
   padding: 30px 24px !important;
@@ -2555,7 +2569,7 @@ main.content footer:not(.clean-site-footer) {
 }
 
 /* Question body */
-.soal.single-mode > p {
+.soal.single-mode>p {
   font-size: 1.05rem;
   line-height: 1.65;
   color: var(--text-color);
@@ -2806,6 +2820,7 @@ main.content footer:not(.clean-site-footer) {
 }
 
 @media (max-width: 768px) {
+
   .content.main-quiz-page,
   main.main-quiz-page {
     padding: 16px 12px !important;
@@ -2820,7 +2835,7 @@ main.content footer:not(.clean-site-footer) {
     overflow-x: hidden;
   }
 
-  .soal.single-mode > p,
+  .soal.single-mode>p,
   .soal.single-mode .pembahasan,
   .soal.single-mode .pembahasan p {
     max-width: 100%;
@@ -2982,7 +2997,3 @@ mjx-container {
 [data-theme="dark"] .clean-breadcrumb .current {
   color: #f1f5f9 !important;
 }
-
-
-
-
