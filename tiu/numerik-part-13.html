@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TIU Numerik Part 13 - MathAlpha</title>
+    <meta name="description" content="Latihan soal TIU Kemampuan Numerik Part 13: Hitung Cepat Pasangan Perkalian dan Pembagian Senilai Bilangan Ribuan (20 soal) lengkap dengan pembahasan." />
+    <link rel="stylesheet" href="/styles.css" />
+    <!-- MathJax for mathematical notation -->
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+  </head>
+  <body class="clean-page-layout">
+    <!-- Top Header: Simple & Sleek, Exactly 4 Menus -->
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+
+        <!-- 4 Menus Only: TIU, TWK, TKP, Matematika (Dropdown) -->
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item">
+              <a href="/tiu.html" class="site-nav-link active"><i class="fas fa-brain"></i> TIU</a>
+            </li>
+            <li class="site-nav-item">
+              <a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a>
+            </li>
+            <li class="site-nav-item">
+              <a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a>
+            </li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="site-nav-actions">
+          <button id="themeToggle" class="theme-toggle-btn" aria-label="Ganti Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="content main-quiz-page">
+      <nav class="clean-breadcrumb" aria-label="breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i> Home</a>
+        <span class="breadcrumb-sep">&gt;</span>
+        <a href="/tiu.html">TIU</a>
+        <span class="breadcrumb-sep">&gt;</span>
+        <span class="breadcrumb-current">TIU Numerik Part 13</span>
+      </nav>
+
+      <header class="quiz-header">
+        <h1>TIU Numerik (Hitung Cepat Ribuan) Part 13</h1>
+        <div class="meta-info">
+          <span class="author"><i class="fas fa-user-edit"></i> Oleh: Tim Guru MathAlpha</span>
+          <span class="last-update"><i class="fas fa-clock"></i> Terakhir diperbarui: 2026</span>
+        </div>
+      </header>
+
+      <!-- TOP ADSENSE -->
+      <div class="clean-adsense-card quiz-top-ad">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+      </div>
+
+      <!-- Quiz Container -->
+      <div class="quiz-container">
+        <!-- Soal 1 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 1:</h3>
+          <p>Pasangan perkalian bilangan ribuan berikut yang hasilnya <strong>sama</strong> adalah ....</p>
+          <div class="pilihan">
+            <p>A. 1.200 &times; 3.500 dan 1.400 &times; 2.800</p>
+            <p>B. 1.500 &times; 2.400 dan 1.800 &times; 2.000</p>
+            <p>C. 1.600 &times; 2.200 dan 1.100 &times; 3.100</p>
+            <p>D. 2.500 &times; 1.400 dan 1.750 &times; 1.900</p>
+            <p>E. 1.300 &times; 2.600 dan 1.950 &times; 1.800</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. 1.500 &times; 2.400 dan 1.800 &times; 2.000</b><br /><br /><strong>Pembahasan:</strong><br />\( 1.500 \times 2.400 = (3 \times 500) \times (4 \times 600) = 12 \times 300.000 = 3.600.000 \).<br />\( 1.800 \times 2.000 = 3.600.000 \).<br />Keduanya bernilai sama, yaitu <b>3.600.000</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 2 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 2:</h3>
+          <p>Manakah pasangan perkalian berikut yang memiliki hasil <strong>sama</strong>?</p>
+          <div class="pilihan">
+            <p>A. 1.250 &times; 1.600 dan 2.500 &times; 900</p>
+            <p>B. 1.500 &times; 1.800 dan 1.350 &times; 2.100</p>
+            <p>C. 2.400 &times; 1.250 dan 1.500 &times; 2.000</p>
+            <p>D. 1.800 &times; 1.400 dan 1.600 &times; 1.550</p>
+            <p>E. 2.200 &times; 1.500 dan 1.650 &times; 2.100</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. 2.400 &times; 1.250 dan 1.500 &times; 2.000</b><br /><br /><strong>Pembahasan:</strong><br />\( 2.400 \times 1.250 = (3 \times 800) \times 1.250 = 3 \times 1.000.000 = 3.000.000 \).<br />\( 1.500 \times 2.000 = 3.000.000 \).<br />Keduanya bernilai <b>3.000.000</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 3 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 3:</h3>
+          <p>Pasangan perkalian yang hasilnya <strong>sama</strong> adalah ....</p>
+          <div class="pilihan">
+            <p>A. 3.200 &times; 1.250 dan 2.500 &times; 1.500</p>
+            <p>B. 1.400 &times; 3.500 dan 2.450 &times; 2.100</p>
+            <p>C. 1.800 &times; 2.500 dan 2.250 &times; 1.900</p>
+            <p>D. 2.800 &times; 1.500 dan 2.100 &times; 2.000</p>
+            <p>E. 1.600 &times; 2.750 dan 2.200 &times; 1.950</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. 2.800 &times; 1.500 dan 2.100 &times; 2.000</b><br /><br /><strong>Pembahasan:</strong><br />\( 2.800 \times 1.500 = (4 \times 700) \times (3 \times 500) = 12 \times 350.000 = 4.200.000 \).<br />\( 2.100 \times 2.000 = 4.200.000 \).<br />Keduanya bernilai <b>4.200.000</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 4 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 4:</h3>
+          <p>Pasangan perkalian yang hasilnya <strong>sama</strong> adalah ....</p>
+          <div class="pilihan">
+            <p>A. 1.200 &times; 4.500 dan 1.800 &times; 3.000</p>
+            <p>B. 1.600 &times; 3.500 dan 2.800 &times; 2.100</p>
+            <p>C. 1.400 &times; 4.200 dan 2.100 &times; 2.700</p>
+            <p>D. 2.400 &times; 2.500 dan 1.500 &times; 3.800</p>
+            <p>E. 3.600 &times; 1.500 dan 2.700 &times; 2.100</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. 1.200 &times; 4.500 dan 1.800 &times; 3.000</b><br /><br /><strong>Pembahasan:</strong><br />\( 1.200 \times 4.500 = (2 \times 600) \times (3 \times 1.500) = 6 \times 900.000 = 5.400.000 \).<br />\( 1.800 \times 3.000 = 5.400.000 \).<br />Keduanya bernilai <b>5.400.000</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 5 -->
+        <div class="soal" data-answer="E">
+          <h3>Soal 5:</h3>
+          <p>Pasangan perkalian yang hasilnya <strong>sama</strong> adalah ....</p>
+          <div class="pilihan">
+            <p>A. 1.750 &times; 2.400 dan 1.400 &times; 3.100</p>
+            <p>B. 1.600 &times; 3.750 dan 2.400 &times; 2.400</p>
+            <p>C. 2.250 &times; 1.600 dan 1.800 &times; 2.100</p>
+            <p>D. 3.500 &times; 1.800 dan 2.500 &times; 2.400</p>
+            <p>E. 1.250 &times; 3.600 dan 1.500 &times; 3.000</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>E. 1.250 &times; 3.600 dan 1.500 &times; 3.000</b><br /><br /><strong>Pembahasan:</strong><br />\( 1.250 \times 3.600 = 1.250 \times 4 \times 900 = 5.000 \times 900 = 4.500.000 \).<br />\( 1.500 \times 3.000 = 4.500.000 \).<br />Keduanya bernilai <b>4.500.000</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 6 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 6:</h3>
+          <p>Pasangan perkalian bilangan ribuan berikut yang nilainya <strong>sama</strong> adalah ....</p>
+          <div class="pilihan">
+            <p>A. 2.100 &times; 1.600 dan 1.400 &times; 2.500</p>
+            <p>B. 2.700 &times; 1.400 dan 1.800 &times; 2.200</p>
+            <p>C. 3.200 &times; 1.500 dan 2.400 &times; 2.000</p>
+            <p>D. 1.900 &times; 2.400 dan 1.600 &times; 2.800</p>
+            <p>E. 2.600 &times; 1.500 dan 1.300 &times; 3.100</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. 3.200 &times; 1.500 dan 2.400 &times; 2.000</b><br /><br /><strong>Pembahasan:</strong><br />\( 3.200 \times 1.500 = 1.600 \times 3.000 = 4.800.000 \).<br />\( 2.400 \times 2.000 = 4.800.000 \).<br />Keduanya bernilai <b>4.800.000</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 7 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 7:</h3>
+          <p>Pasangan perkalian yang hasilnya <strong>sama</strong> adalah ....</p>
+          <div class="pilihan">
+            <p>A. 1.350 &times; 2.200 dan 1.650 &times; 1.900</p>
+            <p>B. 1.800 &times; 3.200 dan 2.400 &times; 2.300</p>
+            <p>C. 2.500 &times; 2.800 dan 3.500 &times; 1.900</p>
+            <p>D. 1.600 &times; 4.500 dan 2.400 &times; 3.000</p>
+            <p>E. 2.100 &times; 3.400 dan 1.700 &times; 4.100</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. 1.600 &times; 4.500 dan 2.400 &times; 3.000</b><br /><br /><strong>Pembahasan:</strong><br />\( 1.600 \times 4.500 = 800 \times 9.000 = 7.200.000 \).<br />\( 2.400 \times 3.000 = 7.200.000 \).<br />Keduanya bernilai <b>7.200.000</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 8 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 8:</h3>
+          <p>Pasangan pembagian bilangan ribuan berikut yang hasilnya <strong>sama</strong> adalah ....</p>
+          <div class="pilihan">
+            <p>A. 12.600 : 1.800 dan 10.500 : 1.400</p>
+            <p>B. 14.400 : 1.600 dan 13.500 : 1.500</p>
+            <p>C. 16.800 : 2.400 dan 14.000 : 1.750</p>
+            <p>D. 18.000 : 1.500 dan 16.500 : 1.500</p>
+            <p>E. 15.600 : 1.300 dan 14.400 : 1.600</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. 14.400 : 1.600 dan 13.500 : 1.500</b><br /><br /><strong>Pembahasan:</strong><br />\( 14.400 : 1.600 = 144 : 16 = 9 \).<br />\( 13.500 : 1.500 = 135 : 15 = 9 \).<br />Keduanya menghasilkan nilai <b>9</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 9 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 9:</h3>
+          <p>Manakah pasangan pembagian bilangan ribuan berikut yang nilainya <strong>sama</strong>?</p>
+          <div class="pilihan">
+            <p>A. 18.000 : 1.200 dan 19.500 : 1.500</p>
+            <p>B. 21.000 : 1.500 dan 24.000 : 1.600</p>
+            <p>C. 22.500 : 1.500 dan 18.000 : 1.200</p>
+            <p>D. 25.200 : 1.800 dan 21.600 : 1.200</p>
+            <p>E. 27.000 : 1.500 dan 25.600 : 1.600</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. 22.500 : 1.500 dan 18.000 : 1.200</b><br /><br /><strong>Pembahasan:</strong><br />\( 22.500 : 1.500 = 225 : 15 = 15 \).<br />\( 18.000 : 1.200 = 180 : 12 = 15 \).<br />Keduanya bernilai <b>15</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 10 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 10:</h3>
+          <p>Pasangan pembagian berikut yang hasilnya <strong>sama</strong> adalah ....</p>
+          <div class="pilihan">
+            <p>A. 28.800 : 1.200 dan 31.200 : 1.200</p>
+            <p>B. 32.400 : 1.800 dan 28.800 : 1.600</p>
+            <p>C. 36.000 : 1.500 dan 33.600 : 1.600</p>
+            <p>D. 37.500 : 1.500 dan 35.000 : 1.750</p>
+            <p>E. 38.400 : 1.600 dan 32.000 : 1.600</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. 32.400 : 1.800 dan 28.800 : 1.600</b><br /><br /><strong>Pembahasan:</strong><br />\( 32.400 : 1.800 = 324 : 18 = 18 \).<br />\( 28.800 : 1.600 = 288 : 16 = 18 \).<br />Keduanya bernilai <b>18</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 11 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 11:</h3>
+          <p>Pasangan pembagian bilangan ribuan yang hasilnya <strong>sama</strong> adalah ....</p>
+          <div class="pilihan">
+            <p>A. 45.000 : 1.500 dan 42.000 : 1.400</p>
+            <p>B. 48.000 : 1.600 dan 45.000 : 1.800</p>
+            <p>C. 54.000 : 1.800 dan 50.000 : 2.500</p>
+            <p>D. 56.000 : 1.400 dan 49.000 : 1.400</p>
+            <p>E. 60.000 : 1.500 dan 54.000 : 1.200</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. 45.000 : 1.500 dan 42.000 : 1.400</b><br /><br /><strong>Pembahasan:</strong><br />\( 45.000 : 1.500 = 450 : 15 = 30 \).<br />\( 42.000 : 1.400 = 420 : 14 = 30 \).<br />Keduanya bernilai <b>30</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 12 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 12:</h3>
+          <p>Pasangan pembagian yang hasilnya <strong>sama</strong> adalah ....</p>
+          <div class="pilihan">
+            <p>A. 64.000 : 1.600 dan 72.000 : 2.400</p>
+            <p>B. 75.000 : 2.500 dan 60.000 : 1.500</p>
+            <p>C. 81.000 : 2.700 dan 72.000 : 1.800</p>
+            <p>D. 84.000 : 1.400 dan 96.000 : 1.600</p>
+            <p>E. 90.000 : 1.800 dan 88.000 : 2.200</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. 84.000 : 1.400 dan 96.000 : 1.600</b><br /><br /><strong>Pembahasan:</strong><br />\( 84.000 : 1.400 = 840 : 14 = 60 \).<br />\( 96.000 : 1.600 = 960 : 16 = 60 \).<br />Keduanya bernilai <b>60</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 13 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 13:</h3>
+          <p>Pasangan pembagian bilangan ribuan berikut yang hasilnya <strong>sama</strong> adalah ....</p>
+          <div class="pilihan">
+            <p>A. 42.000 : 1.200 dan 45.000 : 1.500</p>
+            <p>B. 52.500 : 1.500 dan 49.000 : 1.400</p>
+            <p>C. 57.600 : 1.600 dan 54.000 : 1.800</p>
+            <p>D. 62.500 : 2.500 dan 55.000 : 2.000</p>
+            <p>E. 67.500 : 1.500 dan 64.000 : 1.600</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. 52.500 : 1.500 dan 49.000 : 1.400</b><br /><br /><strong>Pembahasan:</strong><br />\( 52.500 : 1.500 = 525 : 15 = 35 \).<br />\( 49.000 : 1.400 = 490 : 14 = 35 \).<br />Keduanya bernilai <b>35</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 14 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 14:</h3>
+          <p>Pasangan pembagian bilangan ribuan yang hasilnya <strong>sama</strong> adalah ....</p>
+          <div class="pilihan">
+            <p>A. 72.000 : 1.200 dan 78.000 : 1.300</p>
+            <p>B. 84.000 : 1.200 dan 91.000 : 1.400</p>
+            <p>C. 96.000 : 1.200 dan 84.000 : 1.400</p>
+            <p>D. 98.000 : 1.400 dan 90.000 : 1.500</p>
+            <p>E. 99.000 : 1.100 dan 96.000 : 1.600</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. 72.000 : 1.200 dan 78.000 : 1.300</b><br /><br /><strong>Pembahasan:</strong><br />\( 72.000 : 1.200 = 720 : 12 = 60 \).<br />\( 78.000 : 1.300 = 780 : 13 = 60 \).<br />Keduanya bernilai <b>60</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 15 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 15:</h3>
+          <p>Pasangan operasi perkalian dan pembagian bilangan ribuan yang hasilnya <strong>sama</strong> adalah ....</p>
+          <div class="pilihan">
+            <p>A. 1.200 &times; 1.500 dan 5.400.000 : 3</p>
+            <p>B. 1.400 &times; 1.500 dan 8.000.000 : 4</p>
+            <p>C. 1.600 &times; 1.250 dan 7.500.000 : 3</p>
+            <p>D. 1.500 &times; 1.800 dan 9.600.000 : 4</p>
+            <p>E. 1.250 &times; 2.400 dan 9.000.000 : 2</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. 1.200 &times; 1.500 dan 5.400.000 : 3</b><br /><br /><strong>Pembahasan:</strong><br />\( 1.200 \times 1.500 = 1.800.000 \).<br />\( 5.400.000 : 3 = 1.800.000 \).<br />Keduanya bernilai <b>1.800.000</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 16 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 16:</h3>
+          <p>Manakah pasangan operasi perkalian dan pembagian berikut yang hasilnya <strong>sama</strong>?</p>
+          <div class="pilihan">
+            <p>A. 1.500 &times; 2.000 dan 9.000.000 : 4</p>
+            <p>B. 1.250 &times; 1.600 dan 8.000.000 : 4</p>
+            <p>C. 1.800 &times; 1.500 dan 9.600.000 : 3</p>
+            <p>D. 2.400 &times; 1.250 dan 9.000.000 : 2</p>
+            <p>E. 1.600 &times; 2.500 dan 9.600.000 : 3</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. 1.250 &times; 1.600 dan 8.000.000 : 4</b><br /><br /><strong>Pembahasan:</strong><br />\( 1.250 \times 1.600 = 2.000.000 \).<br />\( 8.000.000 : 4 = 2.000.000 \).<br />Keduanya bernilai <b>2.000.000</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 17 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 17:</h3>
+          <p>Pasangan operasi perkalian dan pembagian yang hasilnya <strong>sama</strong> adalah ....</p>
+          <div class="pilihan">
+            <p>A. 1.400 &times; 2.500 dan 9.800.000 : 2</p>
+            <p>B. 1.500 &times; 2.400 dan 10.800.000 : 4</p>
+            <p>C. 1.800 &times; 2.000 dan 14.400.000 : 4</p>
+            <p>D. 1.600 &times; 2.250 dan 12.000.000 : 3</p>
+            <p>E. 2.500 &times; 1.800 dan 13.500.000 : 2</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. 1.800 &times; 2.000 dan 14.400.000 : 4</b><br /><br /><strong>Pembahasan:</strong><br />\( 1.800 \times 2.000 = 3.600.000 \).<br />\( 14.400.000 : 4 = 3.600.000 \).<br />Keduanya bernilai <b>3.600.000</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 18 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 18:</h3>
+          <p>Pasangan operasi perkalian dan pembagian yang hasilnya <strong>sama</strong> adalah ....</p>
+          <div class="pilihan">
+            <p>A. 1.200 &times; 2.500 dan 12.000.000 : 3</p>
+            <p>B. 1.500 &times; 2.200 dan 11.000.000 : 4</p>
+            <p>C. 1.600 &times; 3.000 dan 14.400.000 : 4</p>
+            <p>D. 2.400 &times; 1.500 dan 18.000.000 : 5</p>
+            <p>E. 2.500 &times; 1.600 dan 15.000.000 : 3</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. 2.400 &times; 1.500 dan 18.000.000 : 5</b><br /><br /><strong>Pembahasan:</strong><br />\( 2.400 \times 1.500 = 3.600.000 \).<br />\( 18.000.000 : 5 = 3.600.000 \).<br />Keduanya bernilai <b>3.600.000</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 19 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 19:</h3>
+          <p>Pasangan operasi perkalian dan pembagian berikut yang nilainya <strong>sama</strong> adalah ....</p>
+          <div class="pilihan">
+            <p>A. 1.250 &times; 3.200 dan 16.000.000 : 4</p>
+            <p>B. 1.500 &times; 2.600 dan 15.000.000 : 4</p>
+            <p>C. 1.800 &times; 2.500 dan 18.000.000 : 3</p>
+            <p>D. 2.200 &times; 1.500 dan 13.200.000 : 3</p>
+            <p>E. 2.400 &times; 2.000 dan 19.200.000 : 5</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. 1.250 &times; 3.200 dan 16.000.000 : 4</b><br /><br /><strong>Pembahasan:</strong><br />\( 1.250 \times 3.200 = 1.250 \times 8 \times 400 = 10.000 \times 400 = 4.000.000 \).<br />\( 16.000.000 : 4 = 4.000.000 \).<br />Keduanya bernilai <b>4.000.000</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 20 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 20:</h3>
+          <p>Pasangan operasi perkalian dan pembagian yang hasilnya <strong>sama</strong> adalah ....</p>
+          <div class="pilihan">
+            <p>A. 1.400 &times; 3.000 dan 16.800.000 : 3</p>
+            <p>B. 1.600 &times; 2.500 dan 12.000.000 : 4</p>
+            <p>C. 1.750 &times; 2.400 dan 16.800.000 : 4</p>
+            <p>D. 2.100 &times; 2.000 dan 14.000.000 : 4</p>
+            <p>E. 2.500 &times; 1.900 dan 19.000.000 : 5</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. 1.750 &times; 2.400 dan 16.800.000 : 4</b><br /><br /><strong>Pembahasan:</strong><br />\( 1.750 \times 2.400 = 3.500 \times 1.200 = 4.200.000 \).<br />\( 16.800.000 : 4 = 4.200.000 \).<br />Keduanya bernilai <b>4.200.000</b>.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- BOTTOM ADSENSE -->
+      <div class="clean-adsense-card quiz-bottom-ad">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+      </div>
+
+      <!-- RELATED TOPICS -->
+      <section class="related-topics-section">
+        <h3 class="related-topics-title"><i class="fas fa-layer-group"></i> Rekomendasi Topik Lainnya</h3>
+        <div class="related-topics-grid">
+          <a href="/tiu/numerik-part-12.html" class="related-topic-card">
+            <h4>TIU Numerik Part 12</h4>
+            <span class="topic-meta">20 Soal &bull; Pasangan senilai kali = kali, bagi = bagi, kali = bagi</span>
+          </a>
+          <a href="/tiu/numerik-part-11.html" class="related-topic-card">
+            <h4>TIU Numerik Part 11</h4>
+            <span class="topic-meta">20 Soal &bull; Operasi hitung campuran: kali, bagi, tambah, kurang, persen &amp; desimal</span>
+          </a>
+          <a href="/tiu/numerik-part-1.html" class="related-topic-card">
+            <h4>TIU Numerik Part 1</h4>
+            <span class="topic-meta">20 Soal &bull; Operasi pecahan, aljabar, persentase, dan hitung cepat</span>
+          </a>
+          <a href="/tiu/numerik-part-10.html" class="related-topic-card">
+            <h4>TIU Numerik Part 10</h4>
+            <span class="topic-meta">20 Soal &bull; Pola bilangan dan perbandingan senilai &amp; tak senilai HOTS</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Clean Modern Footer -->
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika.html">Matematika</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
