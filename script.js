@@ -633,8 +633,8 @@
     section.innerHTML = `
       <h3>Topik Lainnya</h3>
       <div class="related-topics-grid">
-        <a href="${basePath}tiu/persamaan-kata-bagian-1a-1.html" class="related-topic-card">
-          <h4>Persamaan Kata (Sinonim) Bagian 1A-1</h4>
+        <a href="${basePath}tiu/numerik-part-1.html" class="related-topic-card">
+          <h4>TIU Numerik Part 1</h4>
           <p>20 soal tersedia</p>
         </a>
         <a href="${basePath}tiu.html" class="related-topic-card">
