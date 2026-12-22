@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TIU Numerik Part 17 - MathAlpha</title>
+    <meta name="description" content="Latihan soal TIU Kecukupan Data Part 17 (tabel kontekstual dan aljabar dasar) sebanyak 20 soal lengkap dengan pembahasan." />
+    <link rel="stylesheet" href="/styles.css" />
+    <!-- MathJax for mathematical notation -->
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+  </head>
+  <body class="clean-page-layout">
+    <!-- Top Header: Simple & Sleek, Exactly 4 Menus -->
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+
+        <!-- 4 Menus Only: TIU, TWK, TKP, Matematika (Dropdown) -->
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item">
+              <a href="/tiu.html" class="site-nav-link active"><i class="fas fa-brain"></i> TIU</a>
+            </li>
+            <li class="site-nav-item">
+              <a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a>
+            </li>
+            <li class="site-nav-item">
+              <a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a>
+            </li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="site-nav-actions">
+          <button id="themeToggle" class="theme-toggle-btn" aria-label="Ganti Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="content main-quiz-page">
+      <nav class="clean-breadcrumb" aria-label="breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i> Home</a>
+        <span class="breadcrumb-sep">&gt;</span>
+        <a href="/tiu.html">TIU</a>
+        <span class="breadcrumb-sep">&gt;</span>
+        <span class="breadcrumb-current">TIU Numerik Part 17</span>
+      </nav>
+
+      <header class="quiz-header">
+        <h1>TIU Numerik (Kecukupan Data) Part 17</h1>
+        <div class="meta-info">
+          <span class="author"><i class="fas fa-user-edit"></i> Oleh: Tim Guru MathAlpha</span>
+          <span class="last-update"><i class="fas fa-clock"></i> Terakhir diperbarui: 2026</span>
+        </div>
+      </header>
+
+      <!-- TOP ADSENSE -->
+      <div class="clean-adsense-card quiz-top-ad">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+      </div>
+
+      <!-- Quiz Container -->
+      <div class="quiz-container">
+        <!-- Soal 1 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 1:</h3>
+          <p><div style="overflow-x:auto;margin:10px 0;"><table style="width:100%;border-collapse:collapse;font-size:0.92rem;"><thead><tr><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Barang</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Harga Beli</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Harga Jual</th></tr></thead><tbody><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Buku</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Rp60.000</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Rp75.000</td></tr><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Jaket</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>P</i></td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>Q</i></td></tr></tbody></table></div><br /><strong>Pertanyaan:</strong> Berapakah keuntungan yang diperoleh dari penjualan jaket?<br /><strong>Pernyataan (1):</strong> Harga beli jaket Rp200.000 dan harga jualnya Rp240.000.<br /><strong>Pernyataan (2):</strong> Harga jual jaket Rp125.000 lebih tinggi daripada harga jual buku.</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</p>
+            <p>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Diketahui P = Rp200.000 dan Q = Rp240.000, sehingga keuntungan = Rp240.000 &minus; Rp200.000 = Rp40.000. <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Q = Rp75.000 + Rp125.000 = Rp200.000, tetapi harga beli (P) tidak diketahui. <b>(Tidak cukup)</b><br /><strong>Kesimpulan:</strong> Pernyataan (1) SAJA cukup.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 2 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 2:</h3>
+          <p><strong>Pertanyaan:</strong> Berapakah nilai \( x \)?<br /><strong>Pernyataan (1):</strong> \( 4x - 2 = 18 \)<br /><strong>Pernyataan (2):</strong> \( x \) adalah bilangan ganjil antara 4 dan 6.</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</p>
+            <p>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Uji Pernyataan (1):</strong> \( 4x = 20 \Rightarrow x = 5 \) (nilai tunggal). <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Satu-satunya bilangan ganjil antara 4 dan 6 adalah 5. <b>(Cukup)</b><br /><strong>Kesimpulan:</strong> Pernyataan (1) SAJA cukup DAN Pernyataan (2) SAJA cukup.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 3 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 3:</h3>
+          <p><div style="overflow-x:auto;margin:10px 0;"><table style="width:100%;border-collapse:collapse;font-size:0.92rem;"><thead><tr><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Kotak</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Kelereng Merah</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Kelereng Biru</th></tr></thead><tbody><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Kotak A</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">20 butir</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">15 butir</td></tr><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Kotak B</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>m</i></td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>b</i></td></tr></tbody></table></div><br /><strong>Pertanyaan:</strong> Berapakah banyak kelereng biru di Kotak B?<br /><strong>Pernyataan (1):</strong> Perbandingan kelereng merah dan biru di Kotak B sama dengan Kotak A.<br /><strong>Pernyataan (2):</strong> Kotak B berisi 24 butir kelereng merah.</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</p>
+            <p>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Diketahui \( m : b = 20 : 15 = 4 : 3 \), tetapi jumlah pasti belum diketahui. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Diketahui \( m = 24 \), namun rasio terhadap \( b \) belum diketahui. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> \( 24 : b = 4 : 3 \Rightarrow b = 18 \) butir. <b>(Cukup)</b>
+            </p>
+          </div>
+        </div>
+        <!-- Soal 4 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 4:</h3>
+          <p>Sebuah pabrik garmen membandingkan kemampuan dua tim dalam menjahit pakaian.<div style="overflow-x:auto;margin:10px 0;"><table style="width:100%;border-collapse:collapse;font-size:0.92rem;"><thead><tr><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Tim</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Jumlah Pekerja</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Pakaian Dijahit</th></tr></thead><tbody><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Tim A</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">5 orang</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">500 pakaian/hari</td></tr><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Tim B</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>p</i> orang</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>q</i> pakaian/hari</td></tr></tbody></table></div><br /><strong>Pertanyaan:</strong> Apakah Tim B mampu menjahit minimal 650 pakaian per hari?<br /><strong>Pernyataan (1):</strong> Setiap pekerja pada Tim A dan Tim B memiliki kemampuan menjahit pakaian yang sama.<br /><strong>Pernyataan (2):</strong> Jumlah seluruh pekerja Tim A dan Tim B adalah 12 orang.</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</p>
+            <p>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Kemampuan tiap pekerja = 500 / 5 = 100 pakaian/hari, tetapi jumlah pekerja Tim B (<i>p</i>) belum diketahui. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( p = 12 - 5 = 7 \) orang, tetapi kecepatan kerja Tim B belum tentu sama dengan Tim A. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> Tim B menghasilkan \( 7 \times 100 = 700 \) pakaian/hari (&ge; 650, jawabannya <b>Ya</b>). <b>(Cukup)</b>
+            </p>
+          </div>
+        </div>
+        <!-- Soal 5 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 5:</h3>
+          <p><div style="overflow-x:auto;margin:10px 0;"><table style="width:100%;border-collapse:collapse;font-size:0.92rem;"><thead><tr><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Kendaraan</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Jarak</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Kecepatan</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Waktu Tempuh</th></tr></thead><tbody><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Bus</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">240 km</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">60 km/jam</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">4 jam</td></tr><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Truk</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">180 km</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>v</i></td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>t</i></td></tr></tbody></table></div><br /><strong>Pertanyaan:</strong> Berapakah waktu tempuh truk (<i>t</i>)?<br /><strong>Pernyataan (1):</strong> Kecepatan truk adalah 45 km/jam.<br /><strong>Pernyataan (2):</strong> Kecepatan truk 15 km/jam lebih rendah daripada kecepatan bus.</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</p>
+            <p>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Uji Pernyataan (1):</strong> \( v = 45 \) km/jam \(\Rightarrow t = 180 / 45 = 4 \) jam. <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( v = 60 - 15 = 45 \) km/jam \(\Rightarrow t = 180 / 45 = 4 \) jam. <b>(Cukup)</b><br /><strong>Kesimpulan:</strong> Masing-masing pernyataan SAJA cukup.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 6 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 6:</h3>
+          <p><strong>Pertanyaan:</strong> Apakah \( x \) merupakan bilangan positif?<br /><strong>Pernyataan (1):</strong> \( x^2 = 25 \)<br /><strong>Pernyataan (2):</strong> \( x > 0 \)</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</p>
+            <p>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> \( x^2 = 25 \Rightarrow x = 5 \) (positif) atau \( x = -5 \) (negatif). Jawaban tidak tunggal. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( x > 0 \) berarti \( x \) pasti bilangan positif. <b>(Cukup)</b>
+            </p>
+          </div>
+        </div>
+        <!-- Soal 7 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 7:</h3>
+          <p><strong>Pertanyaan:</strong> Berapakah nilai dari \( 2p - q \)?<br /><strong>Pernyataan (1):</strong> Diketahui \( p = 5 \).<br /><strong>Pernyataan (2):</strong> Diketahui \( q = 4 \).</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</p>
+            <p>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Hanya \( p = 5 \) yang diketahui, \( q \) bebas. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Hanya \( q = 4 \) yang diketahui, \( p \) bebas. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> \( 2(5) - 4 = 6 \). <b>(Cukup)</b>
+            </p>
+          </div>
+        </div>
+        <!-- Soal 8 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 8:</h3>
+          <p>Sebuah toko alat tulis menjual buku tulis seharga \( x \) dan buku gambar seharga \( y \). Jika Dika dan Rina masing-masing melakukan pembelian di toko tersebut:<br /><strong>Pertanyaan:</strong> Berapa nilai dari \( x \)?<br /><strong>Pernyataan (1):</strong> Dika membayar Rp65.000 untuk 2 buku tulis dan 1 buku gambar.<br /><strong>Pernyataan (2):</strong> Rina membayar Rp45.000 untuk 5 buku tulis.</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</p>
+            <p>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> \( 2x + y = 65.000 \) memiliki 2 variabel dan 1 persamaan. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( 5x = 45.000 \Rightarrow x = 9.000 \). <b>(Cukup)</b>
+            </p>
+          </div>
+        </div>
+        <!-- Soal 9 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 9:</h3>
+          <p>Misalkan \( p, q, \) dan \( r \) menyatakan bilangan real yang memenuhi persamaan \( p^2 - q^2 + r = 24 \).<br /><strong>Pertanyaan:</strong> Berapakah nilai \( r \)?<br /><strong>Pernyataan (1):</strong> \( p + q = 8 \)<br /><strong>Pernyataan (2):</strong> \( p - q = 2 \)</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</p>
+            <p>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br />Ingat identitas \( p^2 - q^2 = (p + q)(p - q) \).<br /><strong>Uji Pernyataan (1):</strong> Hanya diketahui \( p + q = 8 \). <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Hanya diketahui \( p - q = 2 \). <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> \( 8 \times 2 + r = 24 \Rightarrow r = 8 \). <b>(Cukup)</b>
+            </p>
+          </div>
+        </div>
+        <!-- Soal 10 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 10:</h3>
+          <p>Diketahui \( 3a + 2b = 18 \).<br /><strong>Pertanyaan:</strong> Berapakah nilai \( b \)?<br /><strong>Pernyataan (1):</strong> \( 3a = 4b \)<br /><strong>Pernyataan (2):</strong> \( b \) merupakan bilangan bulat positif.</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</p>
+            <p>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Substitusi \( 3a = 4b \) ke \( 3a + 2b = 18 \Rightarrow 6b = 18 \Rightarrow b = 3 \). <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( b \) bilangan bulat positif bisa bernilai 3, 6, atau lainnya (karena \( a \) tidak dibatasi bulat). <b>(Tidak cukup)</b>
+            </p>
+          </div>
+        </div>
+        <!-- Soal 11 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 11:</h3>
+          <p><strong>Pertanyaan:</strong> Berapakah nilai dari \( 2^x \)?<br /><strong>Pernyataan (1):</strong> \( 4^x = 16 \)<br /><strong>Pernyataan (2):</strong> \( 2^{x+1} = 8 \)</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</p>
+            <p>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Uji Pernyataan (1):</strong> \( 4^x = 4^2 \Rightarrow x = 2 \Rightarrow 2^x = 4 \). <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( 2^{x+1} = 2^3 \Rightarrow x + 1 = 3 \Rightarrow x = 2 \Rightarrow 2^x = 4 \). <b>(Cukup)</b>
+            </p>
+          </div>
+        </div>
+        <!-- Soal 12 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 12:</h3>
+          <p>Perhatikan tabel berikut. Jenis mesin jahit kedua konveksi identik, biaya operasional mesin Rp80.000/jam, dan harga jual baju Rp30.000/pcs.<div style="overflow-x:auto;margin:10px 0;"><table style="width:100%;border-collapse:collapse;font-size:0.92rem;"><thead><tr><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Nama Konveksi</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Lama Mesin Bekerja (Jam)</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Banyak Baju (Pcs)</th></tr></thead><tbody><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Maju Jaya</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">15</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">90</td></tr><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Bintang Mas</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>X</i></td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>Y</i></td></tr></tbody></table></div><br /><strong>Pertanyaan:</strong> Berapa total pendapatan dari konveksi Bintang Mas?<br /><strong>Pernyataan (1):</strong> Lama mesin bekerja di konveksi Bintang Mas adalah 150 jam.<br /><strong>Pernyataan (2):</strong> Banyak baju yang diproduksi konveksi Bintang Mas sebanyak 900 pcs.</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</p>
+            <p>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Kecepatan produksi = 90/15 = 6 pcs/jam. Jika <i>X</i> = 150 jam, maka <i>Y</i> = 900 pcs, sehingga pendapatan = \( 900 \times 30.000 = \text{Rp}27.000.000 \). <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Langsung diketahui <i>Y</i> = 900 pcs, sehingga pendapatan = \( 900 \times 30.000 = \text{Rp}27.000.000 \). <b>(Cukup)</b>
+            </p>
+          </div>
+        </div>
+        <!-- Soal 13 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 13:</h3>
+          <p>Sebuah toko buah menjual dua jenis paket buah segar.<div style="overflow-x:auto;margin:10px 0;"><table style="width:100%;border-collapse:collapse;font-size:0.92rem;"><thead><tr><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Jenis Paket</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Harga per Paket</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Jumlah Terjual</th></tr></thead><tbody><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Paket Apel</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Rp25.000</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>X</i></td></tr><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Paket Jeruk</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Rp30.000</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>Y</i></td></tr></tbody></table></div><br /><strong>Pertanyaan:</strong> Berapakah total pendapatan toko tersebut dari penjualan kedua jenis paket buah?<br /><strong>Pernyataan (1):</strong> Total seluruh paket buah yang terjual adalah 60 paket.<br /><strong>Pernyataan (2):</strong> Jumlah paket jeruk yang terjual adalah 2 kali lipat dari jumlah paket apel.</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</p>
+            <p>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> \( X + Y = 60 \) belum menentukan nilai \( X \) dan \( Y \) masing-masing. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( Y = 2X \) belum menentukan nilai pastinya. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> \( X + 2X = 60 \Rightarrow X = 20, Y = 40 \), sehingga total pendapatan pasti dapat dihitung. <b>(Cukup)</b>
+            </p>
+          </div>
+        </div>
+        <!-- Soal 14 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 14:</h3>
+          <p>Diketahui \( a, b, \) dan \( c \) adalah bilangan real yang memenuhi persamaan \( 2a + b + 3c = 12 \).<br /><strong>Pertanyaan:</strong> Berapakah nilai \( c \)?<br /><strong>Pernyataan (1):</strong> \( 2a + b = 6 \)<br /><strong>Pernyataan (2):</strong> \( 4a + 2b = 12 \)</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</p>
+            <p>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Substitusi \( 2a + b = 6 \) ke persamaan: \( 6 + 3c = 12 \Rightarrow c = 2 \). <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Bagi 2 kedua ruas pada \( 4a + 2b = 12 \) menghasilkan \( 2a + b = 6 \), sehingga \( c = 2 \). <b>(Cukup)</b>
+            </p>
+          </div>
+        </div>
+        <!-- Soal 15 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 15:</h3>
+          <p>Seorang koki mencampurkan dua jenis larutan gula murni tanpa ada cairan yang terbuang.<div style="overflow-x:auto;margin:10px 0;"><table style="width:100%;border-collapse:collapse;font-size:0.92rem;"><thead><tr><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Jenis Larutan</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Konsentrasi Gula</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Volume</th></tr></thead><tbody><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Larutan P</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">70%</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>a</i> liter</td></tr><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Larutan Q</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">30%</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>b</i> liter</td></tr></tbody></table></div><br /><strong>Pertanyaan:</strong> Berapakah persentase konsentrasi gula pada campuran sirup tersebut secara pasti?<br /><strong>Pernyataan (1):</strong> Total volume kedua larutan adalah 60 liter dan selisih volume larutan P dan Q adalah 20 liter (\( a + b = 60 \) dan \( a - b = 20 \)).<br /><strong>Pernyataan (2):</strong> Hasil kali volume kedua larutan adalah 800, sehingga \( a \cdot b = 800 \).</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</p>
+            <p>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Dari \( a + b = 60 \) dan \( a - b = 20 \) diperoleh nilai tunggal \( a = 40 \) liter dan \( b = 20 \) liter, sehingga konsentrasi campuran pasti dapat dihitung. <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( a \cdot b = 800 \) memiliki banyak pasangan (misal \( a=40, b=20 \) atau \( a=20, b=40 \)) yang menghasilkan konsentrasi berbeda. <b>(Tidak cukup)</b>
+            </p>
+          </div>
+        </div>
+        <!-- Soal 16 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 16:</h3>
+          <p>Setiap campuran buah pada tabel hanya terdiri atas mangga dan naga (rasio berdasarkan massa).<div style="overflow-x:auto;margin:10px 0;"><table style="width:100%;border-collapse:collapse;font-size:0.92rem;"><thead><tr><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Campuran</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Rasio Mangga : Naga</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Massa</th></tr></thead><tbody><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">X</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">4 : 1</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>a</i> kg</td></tr><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Y</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">3 : 2</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>b</i> kg</td></tr></tbody></table></div><br /><strong>Pertanyaan:</strong> Berapakah massa mangga seluruhnya dalam kedua campuran tersebut?<br /><strong>Pernyataan (1):</strong> \( a = 40 \) dan \( b = 75 \)<br /><strong>Pernyataan (2):</strong> \( a + b = 115 \)</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</p>
+            <p>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</b><br /><br />Massa mangga total = \( \frac{4}{5}a + \frac{3}{5}b \).<br /><strong>Uji Pernyataan (1):</strong> Nilai \( a \) dan \( b \) diketahui secara spesifik sehingga massa mangga dapat dihitung. <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Hanya diketahui \( a + b = 115 \), padahal koefisien \( a \) dan \( b \) berbeda (\(\frac{4}{5}\) dan \(\frac{3}{5}\)). <b>(Tidak cukup)</b>
+            </p>
+          </div>
+        </div>
+        <!-- Soal 17 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 17:</h3>
+          <p>Perhatikan tabel deposito bunga sederhana tanpa pajak berikut.<div style="overflow-x:auto;margin:10px 0;"><table style="width:100%;border-collapse:collapse;font-size:0.92rem;"><thead><tr><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Deposito</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Modal</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Jangka Waktu</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Tingkat Bunga</th></tr></thead><tbody><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">X</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Rp15.000.000</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">3 tahun</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>p</i>% per tahun</td></tr><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Y</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Rp10.000.000</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">3 tahun</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">6% per tahun</td></tr></tbody></table></div><br /><strong>Pertanyaan:</strong> Berapakah bunga total Deposito X?<br /><strong>Pernyataan (1):</strong> \( 4 < p < 8 \)<br /><strong>Pernyataan (2):</strong> Tingkat bunga Deposito X adalah \( \frac{5}{6} \) tingkat bunga Deposito Y.</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</p>
+            <p>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Nilai \( p \) berupa rentang sehingga bunga tidak tunggal. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( p = \frac{5}{6} \times 6\% = 5\% \) per tahun, sehingga bunga total X dapat dihitung pasti. <b>(Cukup)</b>
+            </p>
+          </div>
+        </div>
+        <!-- Soal 18 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 18:</h3>
+          <p>Perhatikan tabel transaksi pembayaran internasional berikut.<div style="overflow-x:auto;margin:10px 0;"><table style="width:100%;border-collapse:collapse;font-size:0.92rem;"><thead><tr><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Pembayaran</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Nominal</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Kurs ke Rupiah</th></tr></thead><tbody><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">X</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>m</i> yen Jepang</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Rp100 per yen</td></tr><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Y</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>n</i> pound sterling</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Rp20.000 per pound</td></tr></tbody></table></div><br /><strong>Pertanyaan:</strong> Apakah informasi yang tersedia cukup untuk menentukan total nilai rupiah kedua pembayaran, yaitu \( 100m + 20.000n \)?<br /><strong>Pernyataan (1):</strong> \( m + n = 1.000 \)<br /><strong>Pernyataan (2):</strong> \( m - 2n = 400 \)</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</p>
+            <p>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> 1 persamaan dengan 2 variabel. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> 1 persamaan dengan 2 variabel. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> Eliminasi menghasilkan \( 3n = 600 \Rightarrow n = 200 \) dan \( m = 800 \), sehingga total rupiah dapat ditentukan. <b>(Cukup)</b>
+            </p>
+          </div>
+        </div>
+        <!-- Soal 19 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 19:</h3>
+          <p>Dua buah roda gigi saling bertautan dan berputar tanpa selip. Banyak gigi merupakan bilangan bulat positif.<div style="overflow-x:auto;margin:10px 0;"><table style="width:100%;border-collapse:collapse;font-size:0.92rem;"><thead><tr><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Roda Gigi</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Banyak Gigi</th></tr></thead><tbody><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">P</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>m</i></td></tr><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Q</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>n</i></td></tr></tbody></table></div><br /><strong>Pertanyaan:</strong> Berapakah banyak gigi roda P (<i>m</i>) dan roda Q (<i>n</i>) masing-masing?<br /><strong>Pernyataan (1):</strong> Total gigi kedua roda tersebut adalah 84, sehingga \( m + n = 84 \).<br /><strong>Pernyataan (2):</strong> Dalam jangka waktu yang sama, roda P berputar 4 kali sedangkan roda Q berputar 3 kali.</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</p>
+            <p>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Hanya diketahui \( m + n = 84 \). <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Karena tanpa selip, \( 4m = 3n \Rightarrow m : n = 3 : 4 \), belum cukup menentukan nilai pasti. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> \( 3k + 4k = 84 \Rightarrow k = 12 \Rightarrow m = 36, n = 48 \). <b>(Cukup)</b>
+            </p>
+          </div>
+        </div>
+        <!-- Soal 20 -->
+        <div class="soal" data-answer="E">
+          <h3>Soal 20:</h3>
+          <p>Toko Kerajinan memproduksi dua jenis produk kayu.<div style="overflow-x:auto;margin:10px 0;"><table style="width:100%;border-collapse:collapse;font-size:0.92rem;"><thead><tr><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Produk</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Jumlah Produksi</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Persentase Produk Cacat</th></tr></thead><tbody><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Aksesoris (A)</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">1.200 unit</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">3%</td></tr><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Bingkai Foto (B)</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>m</i> unit (kelipatan 25 positif)</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">4%</td></tr></tbody></table></div><br /><strong>Pertanyaan:</strong> Apakah total unit produk cacat dari kedua jenis produk tersebut tidak lebih dari 60 unit?<br /><strong>Pernyataan (1):</strong> Nilai \( m = 500 \) atau \( m = 650 \).<br /><strong>Pernyataan (2):</strong> Nilai \( 550 \le m \le 625 \) atau \( m = 700 \).</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</p>
+            <p>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</b><br /><br />Produk cacat A = \( 3\% \times 1.200 = 36 \) unit. Syarat total &le; 60 berarti cacat B \( \le 24 \), yaitu \( 4\%m \le 24 \Rightarrow m \le 600 \).<br /><strong>Uji Pernyataan (1):</strong> \( m = 500 \) (Ya) dan \( m = 650 \) (Tidak). <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( m = 550 \) (Ya) dan \( m = 700 \) (Tidak). <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> Tidak ada nilai \( m \) yang memenuhi kedua himpunan sekaligus (irisan kosong), sehingga pernyataan tidak konsisten/tidak cukup menentukan jawaban pasti. <b>(Tidak cukup)</b>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- BOTTOM ADSENSE -->
+      <div class="clean-adsense-card quiz-bottom-ad">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+      </div>
+
+      <!-- RELATED TOPICS -->
+      <section class="related-topics-section">
+        <h3 class="related-topics-title"><i class="fas fa-layer-group"></i> Rekomendasi Topik Lainnya</h3>
+        <div class="related-topics-grid">
+          <a href="/tiu/numerik-part-18.html" class="related-topic-card">
+            <h4>TIU Numerik Part 18</h4>
+            <span class="topic-meta">20 Soal &bull; Kecukupan Data</span>
+          </a>
+          <a href="/tiu/numerik-part-19.html" class="related-topic-card">
+            <h4>TIU Numerik Part 19</h4>
+            <span class="topic-meta">20 Soal &bull; Kecukupan Data</span>
+          </a>
+          <a href="/tiu/numerik-part-20.html" class="related-topic-card">
+            <h4>TIU Numerik Part 20</h4>
+            <span class="topic-meta">20 Soal &bull; Kecukupan Data</span>
+          </a>
+          <a href="/tiu/numerik-part-16.html" class="related-topic-card">
+            <h4>TIU Numerik Part 16</h4>
+            <span class="topic-meta">20 Soal &bull; Hitung Cepat Pendekatan</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Clean Modern Footer -->
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika.html">Matematika</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
