@@ -634,7 +634,7 @@
       <h3>Topik Lainnya</h3>
       <div class="related-topics-grid">
         <a href="${basePath}tiu/numerik-part-1.html" class="related-topic-card">
-          <h4>TIU Numerik Part 1</h4>
+          <h4>TIU Part 1: Silogisme 1</h4>
           <p>20 soal tersedia</p>
         </a>
         <a href="${basePath}tiu.html" class="related-topic-card">
