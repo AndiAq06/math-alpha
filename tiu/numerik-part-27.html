@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>TIU Part 27: Kecukupan Data 4 - MathAlpha</title>
-    <meta name="description" content="Latihan soal TIU Kecukupan Data Part 27 (geometri, himpunan, peluang, dan barisan) sebanyak 20 soal lengkap dengan pembahasan." />
+    <meta name="description" content="Latihan soal TIU Kecukupan Data HOTS Part 27 bertabel (jebakan statistika, himpunan, geometri, bilangan prima, pangkat &amp; sistem 3 variabel) 20 soal + pembahasan." />
     <link rel="stylesheet" href="/styles.css" />
     <!-- MathJax for mathematical notation -->
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
@@ -86,9 +86,11 @@
       <!-- Quiz Container -->
       <div class="quiz-container">
         <!-- Soal 1 -->
-        <div class="soal" data-answer="C">
+        <div class="soal" data-answer="E">
           <h3>Soal 1:</h3>
-          <p>Sebuah persegi panjang memiliki panjang \( p \) cm dan lebar \( l \) cm.<br /><strong>Pertanyaan:</strong> Berapakah luas persegi panjang tersebut?<br /><strong>Pernyataan (1):</strong> Keliling persegi panjang adalah 36 cm.<br /><strong>Pernyataan (2):</strong> Panjang persegi panjang 4 cm lebih panjang daripada lebarnya.</p>
+          <p>Tabel nilai ujian matematika tiga siswa (masing-masing bilangan bulat dari 50 sampai 100):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Siswa</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Nilai Ujian</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Andi</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( a \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Budi</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( b \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Citra</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( c \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah nilai median dari ketiga siswa tersebut?<br /><br /><strong>PERNYATAAN (1):</strong><br />Rata-rata nilai ketiga siswa adalah 80.<br /><br /><strong>PERNYATAAN (2):</strong><br />Nilai tertinggi dikurangi nilai terendah adalah 20.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -99,14 +101,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> \( 2(p+l) = 36 \Rightarrow p + l = 18 \) (banyak pasangan \( p,l \)). <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( p = l + 4 \) saja tidak cukup. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> \( l = 7, p = 11 \Rightarrow \text{Luas} = 77\text{ cm}^2 \). <b>(Cukup)</b>
+              <b>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Jebakan Mean + Jangkauan Belum Menentukan Median!</strong><br /><strong>Uji (1):</strong> \( a + b + c = 240 \) jelas banyak kemungkinan median. <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> Jangkauan \( = 20 \) saja tidak menentukan posisi nilai. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> Bandingkan dua tripel valid:<br />&bull; \( (70, 80, 90) \Rightarrow \text{mean} = 80 \), jangkauan \( = 20 \), median \( = 80 \).<br />&bull; \( (72, 76, 92) \Rightarrow \text{mean} = 80 \), jangkauan \( = 20 \), median \( = 76 \).<br />Karena median tidak tunggal, kedua pernyataan bersama-sama tetap <b>(Tidak cukup)</b>.
             </p>
           </div>
         </div>
         <!-- Soal 2 -->
-        <div class="soal" data-answer="D">
+        <div class="soal" data-answer="B">
           <h3>Soal 2:</h3>
-          <p>Sebuah segitiga siku-siku memiliki sisi miring (hipotenusa) 13 cm.<br /><strong>Pertanyaan:</strong> Berapakah luas segitiga tersebut?<br /><strong>Pernyataan (1):</strong> Salah satu sisi siku-sikunya adalah 5 cm.<br /><strong>Pernyataan (2):</strong> Keliling segitiga tersebut adalah 30 cm.</p>
+          <p>Tabel nilai kuis 5 siswa yang telah diurutkan dari terkecil ke terbesar (bilangan bulat 50–100):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Urutan</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Nilai</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Data ke-1 &amp; ke-2</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">60, 70</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Data ke-3 (Median)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( m \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Data ke-4 &amp; ke-5</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">85, \( y \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah nilai median \( m \)?<br /><br /><strong>PERNYATAAN (1):</strong><br />Rata-rata kelima nilai tersebut adalah 76.<br /><br /><strong>PERNYATAAN (2):</strong><br />Modus tunggal dari kelima nilai tersebut adalah 70.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -117,14 +121,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Sisi lain = \( \sqrt{13^2 - 5^2} = 12 \) cm \(\Rightarrow \text{Luas} = \frac{1}{2}(5)(12) = 30\text{ cm}^2 \). <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( a + b = 30 - 13 = 17 \) dan \( a^2 + b^2 = 169 \Rightarrow 2ab = 17^2 - 169 = 120 \Rightarrow \text{Luas} = \frac{1}{2}ab = 30\text{ cm}^2 \). <b>(Cukup)</b>
+              <b>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</b><br /><br /><strong>Jebakan Modus Tunggal pada Data Terurut!</strong><br />Karena data sudah terurut, berlaku \( 70 \le m \le 85 \le y \le 100 \).<br /><strong>Uji (1):</strong> \( 60 + 70 + m + 85 + y = 380 \Rightarrow m + y = 165 \). Bisa \( (m=70, y=95) \), \( (m=75, y=90) \), atau \( (m=80, y=85) \). <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> Agar 70 menjadi modus tunggal, 70 harus muncul minimal 2 kali. Karena data ke-1 = 60, data ke-4 = 85, dan \( y \ge 85 \), satu-satunya posisi yang dapat bernilai 70 hanyalah \( m = 70 \)! <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 3 -->
-        <div class="soal" data-answer="D">
+        <div class="soal" data-answer="A">
           <h3>Soal 3:</h3>
-          <p>Sebuah lingkaran memiliki pusat di O.<br /><strong>Pertanyaan:</strong> Berapakah luas lingkaran tersebut? (\( \pi = \frac{22}{7} \))<br /><strong>Pernyataan (1):</strong> Keliling lingkaran tersebut adalah 44 cm.<br /><strong>Pernyataan (2):</strong> Diameter lingkaran tersebut adalah 14 cm.</p>
+          <p>Dimensi sebuah kolam renang berbentuk persegi panjang (dalam meter):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Sisi</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Ukuran</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Panjang</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( p \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Lebar</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( p - 5 \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah keliling kolam renang tersebut?<br /><br /><strong>PERNYATAAN (1):</strong><br />Luas permukaan kolam renang adalah 84 m&sup2;.<br /><br /><strong>PERNYATAAN (2):</strong><br />Panjang kolam kurang dari dua kali lebarnya.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -135,14 +141,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Uji Pernyataan (1):</strong> \( 2\pi r = 44 \Rightarrow r = 7 \) cm \(\Rightarrow \text{Luas} = 154\text{ cm}^2 \). <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( d = 14 \Rightarrow r = 7 \) cm \(\Rightarrow \text{Luas} = 154\text{ cm}^2 \). <b>(Cukup)</b>
+              <b>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</b><br /><br /><strong>Jebakan Akar Negatif pada Geometri (Panjang Pasti Positif!):</strong><br /><strong>Uji (1):</strong> \( p(p - 5) = 84 \Rightarrow p^2 - 5p - 84 = 0 \Rightarrow (p - 12)(p + 7) = 0 \). Karena \( p > 5 \), hanya \( p = 12 \) yang valid! Maka lebar = 7 m dan keliling \( = 2(12 + 7) = 38 \) m. <b>(Cukup)</b><br /><strong>Uji (2):</strong> \( p < 2(p - 5) \Rightarrow p > 10 \), masih banyak nilai \( p \) (\( 11, 12, 13, \ldots \)). <b>(Tidak cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 4 -->
-        <div class="soal" data-answer="D">
+        <div class="soal" data-answer="C">
           <h3>Soal 4:</h3>
-          <p>Diketahui sebuah kubus memiliki panjang rusuk \( s \) cm.<br /><strong>Pertanyaan:</strong> Berapakah volume kubus tersebut?<br /><strong>Pernyataan (1):</strong> Luas permukaan kubus tersebut adalah 150 cm&sup2;.<br /><strong>Pernyataan (2):</strong> Panjang diagonal ruang kubus adalah \( 5\sqrt{3} \) cm.</p>
+          <p>Dimensi sebidang tanah persegi panjang (dalam meter, bilangan bulat positif):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Besaran</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Simbol</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Panjang</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( p \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Lebar</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( l \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah panjang \( p \) tanah tersebut?<br /><br /><strong>PERNYATAAN (1):</strong><br />Keliling tanah adalah 32 m dan luasnya 60 m&sup2;.<br /><br /><strong>PERNYATAAN (2):</strong><br />Panjang tanah lebih besar daripada lebarnya.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -153,14 +161,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Uji Pernyataan (1):</strong> \( 6s^2 = 150 \Rightarrow s = 5 \Rightarrow V = 125\text{ cm}^3 \). <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Diagonal ruang = \( s\sqrt{3} = 5\sqrt{3} \Rightarrow s = 5 \Rightarrow V = 125\text{ cm}^3 \). <b>(Cukup)</b>
+              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br /><strong>Jebakan Dua Akar Positif (Tanpa Syarat \( p > l \)):</strong><br /><strong>Uji (1):</strong> \( p + l = 16 \) dan \( pl = 60 \Rightarrow (p, l) \) bisa \( (10, 6) \) <b>atau</b> \( (6, 10) \). Meskipun lazimnya panjang &gt; lebar, secara matematis variabel \( p \) belum dinyatakan lebih besar dari \( l \). <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> \( p > l \) saja tidak cukup. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> Diperoleh tunggal \( p = 10 \) m. <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 5 -->
-        <div class="soal" data-answer="C">
+        <div class="soal" data-answer="D">
           <h3>Soal 5:</h3>
-          <p>Dalam sebuah kelas yang terdiri dari 36 siswa, setiap siswa menyukai minimal satu dari pelajaran Matematika atau Fisika.<br /><strong>Pertanyaan:</strong> Berapa banyak siswa yang menyukai keduanya?<br /><strong>Pernyataan (1):</strong> Banyak siswa yang menyukai Matematika adalah 24 orang.<br /><strong>Pernyataan (2):</strong> Banyak siswa yang menyukai Fisika adalah 20 orang.</p>
+          <p>Tabel dua bilangan positif \( x \) dan \( y \):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Variabel</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Keterangan</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">\( x \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">Bilangan real positif</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">\( y \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">Bilangan real positif</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah nilai dari \( x^2 + y^2 \)?<br /><br /><strong>PERNYATAAN (1):</strong><br />\( x + y = 10 \) dan \( xy = 21 \).<br /><br /><strong>PERNYATAAN (2):</strong><br />\( x - y = 4 \) dan \( xy = 21 \).<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -171,14 +181,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br />Rumus himpunan: \( n(M \cup F) = n(M) + n(F) - n(M \cap F) \).<br /><strong>Uji Pernyataan (1):</strong> \( n(F) \) belum diketahui. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( n(M) \) belum diketahui. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> \( 36 = 24 + 20 - n(M \cap F) \Rightarrow n(M \cap F) = 8 \) orang. <b>(Cukup)</b>
+              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Tidak Perlu Tahu \( x \) dan \( y \) Secara Terpisah!</strong><br /><strong>Uji (1):</strong> \( x^2 + y^2 = (x + y)^2 - 2xy = 10^2 - 2(21) = 58 \). <b>(Cukup)</b><br /><strong>Uji (2):</strong> \( x^2 + y^2 = (x - y)^2 + 2xy = 4^2 + 2(21) = 58 \). <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 6 -->
-        <div class="soal" data-answer="B">
+        <div class="soal" data-answer="C">
           <h3>Soal 6:</h3>
-          <p>Sebuah kantong berisi bola merah dan bola biru.<br /><strong>Pertanyaan:</strong> Berapakah peluang terambilnya 1 bola merah secara acak?<br /><strong>Pernyataan (1):</strong> Banyak bola merah adalah 6 buah.<br /><strong>Pernyataan (2):</strong> Perbandingan banyak bola merah dan biru adalah 3 : 5.</p>
+          <p>Komposisi bola di dalam sebuah kotak tertutup:</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Warna Bola</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Jumlah Bola</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Merah</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( m \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Biru</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( b \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Hijau</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">6</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah jumlah bola merah di dalam kotak tersebut?<br /><br /><strong>PERNYATAAN (1):</strong><br />Jika diambil 1 bola secara acak, peluang terambilnya bola hijau adalah \( \frac{1}{4} \).<br /><br /><strong>PERNYATAAN (2):</strong><br />Jika diambil 1 bola secara acak, peluang terambilnya bola merah adalah \( \frac{1}{3} \).<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -189,14 +201,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Banyak bola biru belum diketahui. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( P(\text{Merah}) = \dfrac{3}{3+5} = \dfrac{3}{8} \). <b>(Cukup)</b>
+              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br /><strong>Analisis Peluang &amp; Total Ruang Sampel:</strong><br /><strong>Uji (1):</strong> \( \frac{6}{m + b + 6} = \frac{1}{4} \Rightarrow \text{Total bola} = 24 \), tetapi \( m \) dan \( b \) belum terpisah. <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> \( \frac{m}{m + b + 6} = \frac{1}{3} \Rightarrow 2m = b + 6 \) (banyak pasangan). <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> \( m = \frac{1}{3} \times 24 = 8 \) bola merah! <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 7 -->
-        <div class="soal" data-answer="C">
+        <div class="soal" data-answer="A">
           <h3>Soal 7:</h3>
-          <p>Sebuah barisan aritmatika memiliki suku-suku bilangan real.<br /><strong>Pertanyaan:</strong> Berapakah nilai suku ke-10 barisan tersebut?<br /><strong>Pernyataan (1):</strong> Suku pertama adalah 4.<br /><strong>Pernyataan (2):</strong> Suku ke-5 adalah 20.</p>
+          <p>Komposisi kartu bernomor di dalam sebuah kotak undian:</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Warna Kartu</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Jumlah Kartu</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Emas</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( e \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Perak</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( p \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah peluang terambilnya 1 kartu Emas secara acak?<br /><br /><strong>PERNYATAAN (1):</strong><br />Jumlah kartu Perak adalah 3 kali jumlah kartu Emas.<br /><br /><strong>PERNYATAAN (2):</strong><br />Selisih jumlah kartu Perak dan kartu Emas adalah 24 lembar.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -207,14 +221,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Beda (<i>b</i>) belum diketahui. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( a + 4b = 20 \) memiliki 2 variabel. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> \( 4 + 4b = 20 \Rightarrow b = 4 \Rightarrow U_{10} = 4 + 9(4) = 40 \). <b>(Cukup)</b>
+              <b>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</b><br /><br /><strong>Peluang Cukup dari Rasio (Tidak Butuh Jumlah Total):</strong><br /><strong>Uji (1):</strong> \( p = 3e \Rightarrow P(\text{Emas}) = \frac{e}{e + 3e} = \frac{1}{4} \). <b>(Cukup)</b><br /><strong>Uji (2):</strong> \( p - e = 24 \). Jika \( (12, 36) \Rightarrow P = \frac{1}{4} \); jika \( (6, 30) \Rightarrow P = \frac{1}{6} \). <b>(Tidak cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 8 -->
-        <div class="soal" data-answer="C">
+        <div class="soal" data-answer="E">
           <h3>Soal 8:</h3>
-          <p>Sebuah tabung memiliki jari-jari alas \( r \) dan tinggi \( t \).<br /><strong>Pertanyaan:</strong> Berapakah volume tabung tersebut?<br /><strong>Pernyataan (1):</strong> Luas alas tabung adalah 154 cm&sup2;.<br /><strong>Pernyataan (2):</strong> Tinggi tabung sama dengan dua kali jari-jarinya.</p>
+          <p>Hasil survei hobi olahraga 40 mahasiswa (setiap mahasiswa bisa menyukai keduanya atau tidak keduanya):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Kategori</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Banyak Mahasiswa</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Suka Futsal</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">22</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Suka Basket</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">18</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Suka Keduanya</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( x \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Tidak Suka Keduanya</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( y \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah banyak mahasiswa yang menyukai kedua olahraga tersebut (\( x \))?<br /><br /><strong>PERNYATAAN (1):</strong><br />Banyak mahasiswa yang menyukai keduanya sama dengan banyak mahasiswa yang tidak menyukai keduanya.<br /><br /><strong>PERNYATAAN (2):</strong><br />Banyak mahasiswa yang hanya menyukai futsal ditambah yang hanya menyukai basket adalah \( 40 - 2x \).<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -225,14 +241,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Tinggi tabung (<i>t</i>) belum diketahui. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( t = 2r \), tetapi nilai \( r \) belum diketahui. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> Dari luas alas 154 diperoleh \( r = 7 \), maka \( t = 14 \), sehingga volume dapat dihitung. <b>(Cukup)</b>
+              <b>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Jebakan Identitas Himpunan (Kedua Pernyataan Sudah Otomatis Benar dari Tabel!):</strong><br />Dari tabel: \( 22 + 18 - x + y = 40 \Rightarrow 40 - x + y = 40 \Rightarrow y = x \)!<br /><strong>Uji (1):</strong> \( x = y \) sudah pasti benar untuk <b>semua</b> \( x \in \{0, 1, \ldots, 18\} \). <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> \( (22 - x) + (18 - x) = 40 - 2x \) juga selalu identitas benar untuk semua \( x \). <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> Tidak ada informasi baru yang membatasi nilai \( x \)! <b>(Tidak cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 9 -->
-        <div class="soal" data-answer="B">
+        <div class="soal" data-answer="C">
           <h3>Soal 9:</h3>
-          <p>Pada segitiga ABC, besar sudut A adalah \( 50^\circ \).<br /><strong>Pertanyaan:</strong> Berapakah besar sudut B?<br /><strong>Pernyataan (1):</strong> Segitiga ABC adalah segitiga sama kaki.<br /><strong>Pernyataan (2):</strong> Sudut C adalah \( 80^\circ \).</p>
+          <p>Data jumlah anggota tiga divisi (bilangan bulat positif) pada sebuah panitia acara:</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Divisi</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Jumlah Anggota</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Acara</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( a \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Logistik</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( a + 3 \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Dokumentasi</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( a - 2 \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah jumlah anggota Divisi Acara (\( a \))?<br /><br /><strong>PERNYATAAN (1):</strong><br />Total seluruh anggota ketiga divisi berada di antara 42 dan 54 orang (eksklusif).<br /><br /><strong>PERNYATAAN (2):</strong><br />Jumlah anggota Divisi Acara merupakan bilangan kelipatan 5.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -243,14 +261,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Segitiga sama kaki dengan sudut A = 50&deg; bisa memiliki sudut B = 50&deg; (jika B=A) atau B = 65&deg; (jika B=C) atau B = 80&deg; (jika A=C). <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( B = 180^\circ - 50^\circ - 80^\circ = 50^\circ \). <b>(Cukup)</b>
+              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br /><strong>Jebakan Terjepit Pertidaksamaan + Kelipatan:</strong><br />Total anggota \( = a + (a + 3) + (a - 2) = 3a + 1 \).<br /><strong>Uji (1):</strong> \( 42 < 3a + 1 < 54 \Rightarrow 41 < 3a < 53 \Rightarrow 13{,}67 < a < 17{,}67 \Rightarrow a \in \{14, 15, 16, 17\} \). <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> \( a \) kelipatan 5 (5, 10, 15, 20, ...). <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> Satu-satunya kelipatan 5 dalam \( \{14, 15, 16, 17\} \) adalah \( a = 15 \)! <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 10 -->
-        <div class="soal" data-answer="C">
+        <div class="soal" data-answer="D">
           <h3>Soal 10:</h3>
-          <p>Sebuah balok memiliki panjang \( p \), lebar \( l \), dan tinggi \( t \).<br /><strong>Pertanyaan:</strong> Berapakah volume balok tersebut?<br /><strong>Pernyataan (1):</strong> Luas alas balok adalah 40 cm&sup2;.<br /><strong>Pernyataan (2):</strong> Tinggi balok adalah 6 cm.</p>
+          <p>Produksi harian pabrik selama 5 hari berturut-turut membentuk <b>barisan aritmatika</b>:</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Hari ke-</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">1</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">2</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">3</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">4</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">5</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Produksi (unit)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( U_1 \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( U_2 \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( U_3 \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( U_4 \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( U_5 \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah banyak produksi pada Hari ke-3 (\( U_3 \))?<br /><br /><strong>PERNYATAAN (1):</strong><br />Total produksi selama 5 hari tersebut adalah 450 unit.<br /><br /><strong>PERNYATAAN (2):</strong><br />Jumlah produksi Hari ke-2 dan Hari ke-4 adalah 180 unit.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -261,14 +281,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br />Volume balok = Luas alas &times; tinggi.<br /><strong>Uji Pernyataan (1):</strong> Tinggi belum diketahui. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Luas alas belum diketahui. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> \( V = 40 \times 6 = 240\text{ cm}^3 \). <b>(Cukup)</b>
+              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Sifat Suku Tengah Barisan Aritmatika (Tidak Perlu Cari \( U_1 \) dan \( b \)!):</strong><br /><strong>Uji (1):</strong> \( S_5 = 5 \cdot U_3 = 450 \Rightarrow U_3 = 90 \) unit. <b>(Cukup)</b><br /><strong>Uji (2):</strong> \( U_2 + U_4 = (U_3 - b) + (U_3 + b) = 2U_3 = 180 \Rightarrow U_3 = 90 \) unit. <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 11 -->
-        <div class="soal" data-answer="A">
+        <div class="soal" data-answer="B">
           <h3>Soal 11:</h3>
-          <p>Sebuah trapesium sama kaki memiliki tinggi 8 cm.<br /><strong>Pertanyaan:</strong> Berapakah luas trapesium tersebut?<br /><strong>Pernyataan (1):</strong> Jumlah panjang kedua sisi sejajarnya adalah 24 cm.<br /><strong>Pernyataan (2):</strong> Panjang sisi miring trapesium adalah 10 cm.</p>
+          <p>Tabel dua bilangan bulat \( x \) dan \( y \):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Variabel</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Domain</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">\( x \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">Bilangan bulat</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">\( y \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">Bilangan bulat</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Apakah \( x \cdot y > 0 \)?<br /><br /><strong>PERNYATAAN (1):</strong><br />\( x^2 y^2 > 0 \)<br /><br /><strong>PERNYATAAN (2):</strong><br />\( x^3 y > 0 \)<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -279,14 +301,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</b><br /><br />Luas trapesium = \( \frac{1}{2} \times (a + b) \times t \).<br /><strong>Uji Pernyataan (1):</strong> \( a + b = 24 \) dan \( t = 8 \), sehingga Luas = \( \frac{1}{2}(24)(8) = 96\text{ cm}^2 \). <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Sisi miring 10 cm dan tinggi 8 cm hanya memberi proyeksi alas 6 cm, panjang sisi atas tidak diketahui. <b>(Tidak cukup)</b>
+              <b>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</b><br /><br /><strong>Jebakan Pangkat Genap vs Pangkat Ganjil:</strong><br /><strong>Uji (1):</strong> \( x^2 y^2 > 0 \) hanya menjamin \( x \ne 0 \) dan \( y \ne 0 \). Jika \( x=2, y=3 \Rightarrow xy=6 > 0 \) (YA); jika \( x=2, y=-3 \Rightarrow xy=-6 < 0 \) (TIDAK). <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> \( x^3 y = x^2 (xy) > 0 \). Karena \( x^2 > 0 \) selalu positif (untuk \( x \ne 0 \)), maka wajib \( xy > 0 \) (<b>PASTI YA</b>)! <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 12 -->
         <div class="soal" data-answer="A">
           <h3>Soal 12:</h3>
-          <p>Dua buah dadu bersisi enam (1–6) dilempar bersamaan satu kali.<br /><strong>Pertanyaan:</strong> Berapakah peluang munculnya jumlah mata dadu kurang dari 5?<br /><strong>Pernyataan (1):</strong> Dadu yang digunakan adalah dadu setimbang (jujur).<br /><strong>Pernyataan (2):</strong> Banyak ruang sampel pelemparan dua dadu adalah 36.</p>
+          <p>Tabel luas sisi-sisi yang saling berdekatan pada sebuah balok dengan ukuran panjang \( p \), lebar \( l \), dan tinggi \( t \) (positif):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Sisi Balok</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Luas</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Sisi Alas</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( p \cdot l \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Sisi Depan</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( p \cdot t \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Sisi Samping</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( l \cdot t \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah volume balok tersebut?<br /><br /><strong>PERNYATAAN (1):</strong><br />Luas sisi alas = 24 cm&sup2;, luas sisi depan = 30 cm&sup2;, dan luas sisi samping = 20 cm&sup2;.<br /><br /><strong>PERNYATAAN (2):</strong><br />Luas permukaan total balok adalah 148 cm&sup2;.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -297,14 +321,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Jika dadu setimbang, setiap pasangan memiliki peluang sama 1/36, sehingga peluang jumlah &lt; 5 (yaitu (1,1),(1,2),(2,1),(1,3),(3,1),(2,2) = 6 kejadian) = 6/36 = 1/6. <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Ruang sampel 36 tidak menjamin dadu setimbang/jujur. <b>(Tidak cukup)</b>
+              <b>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</b><br /><br /><strong>Trik Cepat Volume Balok \( V = \sqrt{(pl)(pt)(lt)} \):</strong><br /><strong>Uji (1):</strong> \( (pl)(pt)(lt) = (plt)^2 = V^2 = 24 \times 30 \times 20 = 14.400 \Rightarrow V = 120\text{ cm}^3 \). <b>(Cukup)</b><br /><strong>Uji (2):</strong> \( 2(pl + pt + lt) = 148 \Rightarrow pl + pt + lt = 74 \). Balok \( (6, 4, 5) \) punya \( V = 120 \), sedangkan \( (1, 12, \frac{62}{13}) \) atau \( (2, 7, 6) \) (\( 14+12+42=68 \)), \( (2, 3, 13{,}6) \) punya volume berbeda (cek bulat: \( (1, 2, 24) \) &rarr; \( 2+24+48 = 74, V = 48 \))! <b>(Tidak cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 13 -->
-        <div class="soal" data-answer="A">
+        <div class="soal" data-answer="E">
           <h3>Soal 13:</h3>
-          <p>Diketahui garis \( g \) memiliki persamaan \( y = mx + c \).<br /><strong>Pertanyaan:</strong> Berapakah gradien (<i>m</i>) garis \( g \)?<br /><strong>Pernyataan (1):</strong> Garis \( g \) sejajar dengan garis \( 2x - y = 5 \).<br /><strong>Pernyataan (2):</strong> Garis \( g \) melalui titik (0, 3).</p>
+          <p>Tabel koordinat dua titik pada garis bilangan real:</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Titik</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Koordinat</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Titik A</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( a \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Titik B</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( b \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah nilai dari \( a - b \)?<br /><br /><strong>PERNYATAAN (1):</strong><br />Jarak antara Titik A dan Titik B pada garis bilangan adalah 6 satuan.<br /><br /><strong>PERNYATAAN (2):</strong><br />\( (a - b)^2 = 36 \)<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -315,14 +341,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Garis \( 2x - y = 5 \iff y = 2x - 5 \) bergradien 2; karena sejajar, maka \( m = 2 \). <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Hanya melalui 1 titik (0, 3) tidak menentukan gradien. <b>(Tidak cukup)</b>
+              <b>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Jebakan Nilai Mutlak = Akar Kuadrat (Identik &amp; Bertanda Ganda!):</strong><br /><strong>Uji (1):</strong> \( |a - b| = 6 \Rightarrow a - b = 6 \) atau \( a - b = -6 \). <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> \( (a - b)^2 = 36 \Leftrightarrow |a - b| = 6 \), <b>identik</b> dengan (1)! <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> Tetap menghasilkan dua nilai: \( 6 \) atau \( -6 \). <b>(Tidak cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 14 -->
         <div class="soal" data-answer="C">
           <h3>Soal 14:</h3>
-          <p>Suatu barisan geometri memiliki semua suku positif.<br /><strong>Pertanyaan:</strong> Berapakah rasio (<i>r</i>) barisan tersebut?<br /><strong>Pernyataan (1):</strong> Suku ke-3 adalah 36.<br /><strong>Pernyataan (2):</strong> Suku ke-5 adalah 324.</p>
+          <p>Tabel usia kakak dan adik saat ini (dalam tahun, bilangan bulat positif):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Nama</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Usia Saat Ini</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Kakak</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( k \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Adik</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( a \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah usia Kakak saat ini?<br /><br /><strong>PERNYATAAN (1):</strong><br />Lima tahun yang lalu, usia Kakak adalah dua kali usia Adik saat itu.<br /><br /><strong>PERNYATAAN (2):</strong><br />Lima tahun yang akan datang, perbandingan usia Kakak dan Adik adalah 3 : 2.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -333,14 +361,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> \( ar^2 = 36 \) memiliki 2 variabel. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( ar^4 = 324 \) memiliki 2 variabel. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> \( r^2 = 324/36 = 9 \); karena semua suku positif, maka \( r = 3 \) (tunggal). <b>(Cukup)</b>
+              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br /><strong>Analisis Sistem Persamaan Usia Dua Waktu:</strong><br /><strong>Uji (1):</strong> \( k - 5 = 2(a - 5) \Rightarrow k - 2a = -5 \) (banyak pasangan). <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> \( 2(k + 5) = 3(a + 5) \Rightarrow 2k - 3a = 5 \) (banyak pasangan). <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> Dari (1) \( k = 2a - 5 \), substitusi ke (2): \( 2(2a - 5) - 3a = 5 \Rightarrow a = 15 \Rightarrow k = 25 \) tahun! <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 15 -->
-        <div class="soal" data-answer="D">
+        <div class="soal" data-answer="B">
           <h3>Soal 15:</h3>
-          <p>Dalam sebuah rapat, beberapa orang saling berjabat tangan tepat satu kali.<br /><strong>Pertanyaan:</strong> Berapa banyak orang yang hadir dalam rapat tersebut?<br /><strong>Pernyataan (1):</strong> Total jabat tangan yang terjadi adalah 28 kali.<br /><strong>Pernyataan (2):</strong> Setiap orang berjabat tangan dengan 7 orang lainnya.</p>
+          <p>Tabel ukuran dua lingkaran sepusat (konsentris) dengan jari-jari besar \( R \) dan jari-jari kecil \( r \) (cm):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Lingkaran</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Jari-jari</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Lingkaran Luar</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( R \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Lingkaran Dalam</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( r \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah luas daerah cincin (di antara kedua lingkaran tersebut) dalam \( \pi \)?<br /><br /><strong>PERNYATAAN (1):</strong><br />Selisih jari-jari kedua lingkaran adalah \( R - r = 4 \) cm.<br /><br /><strong>PERNYATAAN (2):</strong><br />Panjang tali busur lingkaran luar yang tepat menyinggung lingkaran dalam adalah 16 cm.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -351,14 +381,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Uji Pernyataan (1):</strong> \( \frac{n(n-1)}{2} = 28 \Rightarrow n(n-1) = 56 \Rightarrow n = 8 \). <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Jika tiap orang berjabat tangan dengan 7 orang lain, maka \( n = 7 + 1 = 8 \). <b>(Cukup)</b>
+              <b>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</b><br /><br /><strong>Jebakan Geometri Klasik (Tali Busur Singgung &rarr; Pythagoras!):</strong><br />Luas cincin \( = \pi(R^2 - r^2) \).<br /><strong>Uji (1):</strong> \( R - r = 4 \). Jika \( (6, 2) \Rightarrow R^2 - r^2 = 32 \); jika \( (10, 6) \Rightarrow R^2 - r^2 = 64 \). <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> Jari-jari dalam \( r \) tegak lurus tepat di tengah tali busur 16 cm (membagi dua jadi 8 cm). Dengan Pythagoras: \( R^2 - r^2 = 8^2 = 64 \Rightarrow \text{Luas cincin} = 64\pi\text{ cm}^2 \)! <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 16 -->
-        <div class="soal" data-answer="A">
+        <div class="soal" data-answer="D">
           <h3>Soal 16:</h3>
-          <p>Sebuah belah ketupat memiliki panjang diagonal \( d_1 \) dan \( d_2 \).<br /><strong>Pertanyaan:</strong> Berapakah keliling belah ketupat tersebut?<br /><strong>Pernyataan (1):</strong> \( d_1 = 12 \) cm dan \( d_2 = 16 \) cm.<br /><strong>Pernyataan (2):</strong> Luas belah ketupat adalah 96 cm&sup2;.</p>
+          <p>Tabel sifat bilangan bulat positif \( n \):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Bilangan</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Keterangan</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">\( n \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">Bilangan bulat positif</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Apakah \( n \) habis dibagi 6?<br /><br /><strong>PERNYATAAN (1):</strong><br />\( n \) habis dibagi 12.<br /><br /><strong>PERNYATAAN (2):</strong><br />\( n \) adalah hasil kali tiga bilangan bulat positif berurutan.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -369,14 +401,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Setengah diagonalnya 6 cm dan 8 cm, sehingga sisi = \( \sqrt{6^2 + 8^2} = 10 \) cm \(\Rightarrow \text{Keliling} = 40 \) cm. <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( \frac{1}{2} d_1 d_2 = 96 \) memiliki banyak kombinasi diagonal yang menghasilkan keliling berbeda. <b>(Tidak cukup)</b>
+              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Teori Bilangan (Hasil Kali 3 Bilangan Berurutan):</strong><br /><strong>Uji (1):</strong> Setiap kelipatan 12 pasti kelipatan 6 (<b>PASTI YA</b>). <b>(Cukup)</b><br /><strong>Uji (2):</strong> Dari tiga bilangan berurutan \( k(k+1)(k+2) \), minimal satu pasti genap (habis dibagi 2) dan tepat satu pasti kelipatan 3 (habis dibagi 3), sehingga hasil kalinya <b>selalu habis dibagi 6</b> (<b>PASTI YA</b>)! <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 17 -->
-        <div class="soal" data-answer="D">
+        <div class="soal" data-answer="A">
           <h3>Soal 17:</h3>
-          <p>Dua sudut \( \alpha \) dan \( \beta \) saling berpenyiku (komplemen, \( \alpha + \beta = 90^\circ \)).<br /><strong>Pertanyaan:</strong> Berapakah besar sudut \( \alpha \)?<br /><strong>Pernyataan (1):</strong> \( \alpha - \beta = 20^\circ \)<br /><strong>Pernyataan (2):</strong> \( \alpha : \beta = 11 : 7 \)</p>
+          <p>Tabel rata-rata nilai tiga kelompok belajar dengan jumlah siswa masing-masing sama (10 siswa per kelompok):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Kelompok</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Jumlah Siswa</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Rata-rata Nilai</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Kelompok A</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">10</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( a \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Kelompok B</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">10</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( b \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Kelompok C</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">10</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( c \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah rata-rata nilai Kelompok C (\( c \))?<br /><br /><strong>PERNYATAAN (1):</strong><br />Rata-rata gabungan ketiga kelompok adalah 82, dan rata-rata gabungan Kelompok A dan B adalah 79.<br /><br /><strong>PERNYATAAN (2):</strong><br />Rata-rata Kelompok C lebih tinggi 9 poin daripada rata-rata Kelompok A.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -387,14 +421,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Uji Pernyataan (1):</strong> \( \alpha + \beta = 90^\circ \) dan \( \alpha - \beta = 20^\circ \Rightarrow \alpha = 55^\circ \). <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( \alpha = \frac{11}{18} \times 90^\circ = 55^\circ \). <b>(Cukup)</b>
+              <b>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</b><br /><br /><strong>Analisis Rata-Rata Gabungan:</strong><br /><strong>Uji (1):</strong> Karena jumlah siswa tiap kelompok sama, \( \frac{a + b + c}{3} = 82 \Rightarrow a + b + c = 246 \) dan \( \frac{a + b}{2} = 79 \Rightarrow a + b = 158 \). Maka \( c = 246 - 158 = 88 \)! <b>(Cukup)</b><br /><strong>Uji (2):</strong> \( c - a = 9 \) saja tidak menentukan nilai \( c \). <b>(Tidak cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 18 -->
-        <div class="soal" data-answer="A">
+        <div class="soal" data-answer="E">
           <h3>Soal 18:</h3>
-          <p>Sebuah kerucut memiliki jari-jari alas 7 cm.<br /><strong>Pertanyaan:</strong> Berapakah volume kerucut tersebut?<br /><strong>Pernyataan (1):</strong> Tinggi kerucut adalah 12 cm.<br /><strong>Pernyataan (2):</strong> Luas selimut kerucut lebih besar dari 150 cm&sup2;.</p>
+          <p>Tabel bobot nilai tiga komponen seleksi masuk (bilangan bulat positif):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Komponen</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Bobot</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Tes Tulis</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( x \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Wawancara</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( y \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Portofolio</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( z \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah nilai bobot Portofolio (\( z \))?<br /><br /><strong>PERNYATAAN (1):</strong><br />\( x + 2y + 3z = 40 \)<br /><br /><strong>PERNYATAAN (2):</strong><br />\( x + y + z = 20 \) dan \( 2x + 4y + 6z = 80 \).<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -405,14 +441,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</b><br /><br />Volume kerucut = \( \frac{1}{3} \pi r^2 t \).<br /><strong>Uji Pernyataan (1):</strong> \( r = 7 \) dan \( t = 12 \), sehingga volume pasti dapat dihitung. <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Berupa pertidaksamaan sehingga tinggi dan volume tidak tunggal. <b>(Tidak cukup)</b>
+              <b>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Jebakan 3 Persamaan yang Terlihat Lengkap (Ternyata Bergantung Linear!):</strong><br /><strong>Uji (1):</strong> 1 persamaan dengan 3 variabel. <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> 2 persamaan dengan 3 variabel (\( y + 2z = 20 \)). <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> Perhatikan bahwa \( 2x + 4y + 6z = 80 \) hanyalah \( 2 \times \) persamaan (1)! Jadi hanya ada 2 persamaan bebas untuk 3 variabel: \( (x, y, z) \) bisa \( (2, 16, 2) \) atau \( (4, 12, 4) \). Nilai \( z \) tidak tunggal! <b>(Tidak cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 19 -->
-        <div class="soal" data-answer="E">
+        <div class="soal" data-answer="B">
           <h3>Soal 19:</h3>
-          <p>Suatu kode rahasia disusun dari 10 huruf yang berbeda-beda atau berulang.<br /><strong>Pertanyaan:</strong> Berapakah banyak susunan kode berbeda yang dapat dibuat?<br /><strong>Pernyataan (1):</strong> Terdapat tepat 3 huruf A di dalam kode tersebut.<br /><strong>Pernyataan (2):</strong> Terdapat tepat 2 huruf B di dalam kode tersebut.</p>
+          <p>Tabel dua bilangan prima berbeda \( p \) dan \( q \):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Bilangan</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Syarat</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">\( p \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">Bilangan prima</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">\( q \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">Bilangan prima, \( q \ne p \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah nilai \( p + q \)?<br /><br /><strong>PERNYATAAN (1):</strong><br />Hasil kali \( p \cdot q \) adalah bilangan genap.<br /><br /><strong>PERNYATAAN (2):</strong><br />\( p \cdot q < 15 \) dan selisih kedua bilangan tersebut lebih dari 3.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -423,14 +461,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Kemunculan huruf selain A tidak diketahui. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Kemunculan huruf selain B tidak diketahui. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> Baru 5 dari 10 posisi huruf yang diketahui jenis pengulangannya, 5 huruf lainnya belum diketahui apakah ada yang sama atau berbeda semua. <b>(Tidak cukup)</b>
+              <b>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</b><br /><br /><strong>Jebakan Batas Ketat ('Kurang dari 15' &amp; 'Lebih dari 3')!</strong><br /><strong>Uji (1):</strong> \( pq \) genap berarti salah satunya adalah 2, pasangan lainnya tak terbatas (\( (2,3), (2,5), (2,7), \ldots \)). <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> Cek semua pasangan prima berbeda dengan \( pq < 15 \):<br />&bull; \( \{2, 3\} \Rightarrow |3-2| = 1 \) (gugur)<br />&bull; \( \{2, 5\} \Rightarrow |5-2| = 3 \) (gugur karena tidak <b>lebih dari 3</b>!)<br />&bull; \( \{3, 5\} \Rightarrow pq = 15 \) (gugur karena tidak <b>kurang dari 15</b>!)<br />&bull; \( \{2, 7\} \Rightarrow pq = 14 < 15 \) dan \( |7-2| = 5 > 3 \) <b>(Satu-satunya yang memenuhi!)</b><br />Maka (2) SAJA cukup menentukan \( p + q = 9 \)! <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 20 -->
-        <div class="soal" data-answer="B">
+        <div class="soal" data-answer="D">
           <h3>Soal 20:</h3>
-          <p>Sebuah jajar genjang ABCD memiliki alas AB sepanjang 15 cm.<br /><strong>Pertanyaan:</strong> Berapakah luas jajar genjang tersebut?<br /><strong>Pernyataan (1):</strong> Panjang sisi miring AD adalah 10 cm.<br /><strong>Pernyataan (2):</strong> Tinggi jajar genjang adalah 8 cm.</p>
+          <p>Tabel dua bilangan real \( a \) dan \( b \) dengan syarat \( a > 0 \) dan \( b > 0 \):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Variabel</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Domain</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">\( a \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( a > 0 \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">\( b \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( b > 0 \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Apakah \( a > b \)?<br /><br /><strong>PERNYATAAN (1):</strong><br />\( \dfrac{a}{b} > 1 \)<br /><br /><strong>PERNYATAAN (2):</strong><br />\( a^2 - b^2 > 0 \)<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -441,7 +481,7 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</b><br /><br />Luas jajar genjang = alas &times; tinggi.<br /><strong>Uji Pernyataan (1):</strong> Panjang sisi miring 10 cm tidak menentukan tinggi tanpa sudut. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Alas = 15 cm dan tinggi = 8 cm \(\Rightarrow \text{Luas} = 15 \times 8 = 120\text{ cm}^2 \). <b>(Cukup)</b>
+              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Perhatikan Syarat \( a > 0, b > 0 \) di Tabel!</strong><br /><strong>Uji (1):</strong> Karena \( b > 0 \), mengalikan kedua ruas \( \frac{a}{b} > 1 \) dengan \( b \) tidak membalik tanda: \( a > b \) (<b>PASTI YA</b>). <b>(Cukup)</b><br /><strong>Uji (2):</strong> \( (a - b)(a + b) > 0 \). Karena \( a > 0 \) dan \( b > 0 \), maka \( a + b > 0 \), sehingga wajib \( a - b > 0 \Rightarrow a > b \) (<b>PASTI YA</b>). <b>(Cukup)</b>
             </p>
           </div>
         </div>

@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>TIU Part 26: Kecukupan Data 3 - MathAlpha</title>
-    <meta name="description" content="Latihan soal TIU Kecukupan Data Part 26 (aritmatika sosial, perbandingan, kecepatan, dan statistika) sebanyak 20 soal lengkap dengan pembahasan." />
+    <meta name="description" content="Latihan soal TIU Kecukupan Data HOTS Part 26 bertabel (jebakan persamaan identik, Diophantine bulat, eliminasi 3 variabel, diskon &amp; aritmatika sosial) 20 soal + pembahasan." />
     <link rel="stylesheet" href="/styles.css" />
     <!-- MathJax for mathematical notation -->
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
@@ -86,9 +86,11 @@
       <!-- Quiz Container -->
       <div class="quiz-container">
         <!-- Soal 1 -->
-        <div class="soal" data-answer="D">
+        <div class="soal" data-answer="E">
           <h3>Soal 1:</h3>
-          <p>Seorang pedagang membeli suatu barang seharga \( H \) dan menjualnya dengan keuntungan 20%.<br /><strong>Pertanyaan:</strong> Berapakah harga jual barang tersebut?<br /><strong>Pernyataan (1):</strong> Keuntungan yang diperoleh adalah Rp40.000.<br /><strong>Pernyataan (2):</strong> Harga beli barang tersebut adalah Rp200.000.</p>
+          <p>Harga satu porsi menu di sebuah warung makan (dalam ribu rupiah, bilangan bulat antara 1 dan 30):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Menu</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Harga per porsi</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Nasi ayam</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( n \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Es teh</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( e \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapa harga satu porsi es teh?<br /><br /><strong>PERNYATAAN (1):</strong><br />Harga 3 porsi nasi ayam dan 2 porsi es teh adalah Rp54.000.<br /><br /><strong>PERNYATAAN (2):</strong><br />Seorang pembeli membayar 3 porsi nasi ayam dan 2 porsi es teh dengan uang Rp100.000 dan menerima kembalian Rp46.000.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -99,14 +101,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Uji Pernyataan (1):</strong> 20% dari \( H = 40.000 \Rightarrow H = 200.000 \Rightarrow \text{Harga Jual} = 240.000 \). <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( H = 200.000 \Rightarrow \text{Harga Jual} = 120\% \times 200.000 = 240.000 \). <b>(Cukup)</b>
+              <b>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Jebakan Persamaan Identik Terselubung:</strong><br /><strong>Uji (1):</strong> \( 3n + 2e = 54 \). Banyak pasangan bilangan bulat \( (n, e) \) yang memenuhi, misal \( (16, 3) \), \( (14, 6) \), \( (12, 9) \). <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> \( 100 - (3n + 2e) = 46 \Rightarrow 3n + 2e = 54 \). Persamaan ini <b>sama persis</b> dengan (1)! <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> Tetap hanya menghasilkan satu persamaan \( 3n + 2e = 54 \), sehingga \( e \) tidak tunggal. <b>(Tidak cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 2 -->
         <div class="soal" data-answer="A">
           <h3>Soal 2:</h3>
-          <p>Rata-rata nilai matematika dari 5 siswa adalah 80.<br /><strong>Pertanyaan:</strong> Berapakah nilai rata-rata jika 1 siswa baru bergabung?<br /><strong>Pernyataan (1):</strong> Nilai siswa baru tersebut adalah 92.<br /><strong>Pernyataan (2):</strong> Jumlah nilai ke-5 siswa awal adalah 400.</p>
+          <p>Daftar harga camilan di sebuah kedai kopi (dalam ribu rupiah, bilangan bulat positif):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Produk</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Harga satuan (ribu Rp)</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Kopi susu</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( k \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Roti bakar</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( r \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah harga satu porsi roti bakar?<br /><br /><strong>PERNYATAAN (1):</strong><br />Total harga 13 gelas kopi susu dan 7 porsi roti bakar adalah Rp60.000.<br /><br /><strong>PERNYATAAN (2):</strong><br />Harga satu gelas kopi susu sama dengan harga satu porsi roti bakar.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -117,14 +121,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</b><br /><br />Jumlah nilai 5 siswa awal sudah dapat dihitung dari soal: \( 5 \times 80 = 400 \).<br /><strong>Uji Pernyataan (1):</strong> Rata-rata baru = \( (400 + 92) / 6 = 82 \). <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Mengulang informasi dari soal; nilai siswa baru tidak diketahui. <b>(Tidak cukup)</b>
+              <b>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</b><br /><br /><strong>Jebakan Diophantine (Solusi Bulat Positif Tunggal!):</strong><br /><strong>Uji (1):</strong> \( 13k + 7r = 60 \) dengan \( k, r \) bilangan bulat positif (\( \ge 1 \)). Cek semua nilai \( k \):<br />&bull; \( k = 1 \Rightarrow 7r = 47 \) (bukan bulat)<br />&bull; \( k = 2 \Rightarrow 7r = 34 \) (bukan bulat)<br />&bull; \( k = 3 \Rightarrow 7r = 21 \Rightarrow r = 3 \) <b>(Bulat!)</b><br />&bull; \( k = 4 \Rightarrow 7r = 8 \) (bukan bulat)<br />Hanya ada <b>satu</b> solusi, yaitu \( r = 3 \) (Rp3.000)! <b>(Cukup)</b><br /><strong>Uji (2):</strong> \( k = r \) tidak menentukan nominal harga. <b>(Tidak cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 3 -->
-        <div class="soal" data-answer="D">
+        <div class="soal" data-answer="C">
           <h3>Soal 3:</h3>
-          <p>Perbandingan umur Andi dan Budi saat ini adalah 3 : 4.<br /><strong>Pertanyaan:</strong> Berapakah umur Andi saat ini?<br /><strong>Pernyataan (1):</strong> Lima tahun yang akan datang, umur Budi adalah 25 tahun.<br /><strong>Pernyataan (2):</strong> Selisih umur Andi dan Budi adalah 5 tahun.</p>
+          <p>Daftar harga alat tulis di koperasi sekolah (dalam ribu rupiah, bilangan bulat positif):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Barang</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Harga per buah</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Buku tulis</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( a \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Pulpen</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( b \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Penghapus</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( c \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah harga 1 buah pulpen?<br /><br /><strong>PERNYATAAN (1):</strong><br />Harga 1 buku tulis, 2 pulpen, dan 1 penghapus adalah Rp26.000.<br /><br /><strong>PERNYATAAN (2):</strong><br />Harga 2 buku tulis, 3 pulpen, dan 2 penghapus adalah Rp47.000.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -135,14 +141,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Umur Budi saat ini = \( 25 - 5 = 20 \) tahun, sehingga umur Andi = \( \frac{3}{4} \times 20 = 15 \) tahun. <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Selisih rasio \( 4 - 3 = 1 \) bagian = 5 tahun, sehingga umur Andi = \( 3 \times 5 = 15 \) tahun. <b>(Cukup)</b>
+              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br /><strong>Jebakan 3 Variabel Cukup 2 Persamaan (Eliminasi Tersembunyi!):</strong><br /><strong>Uji (1):</strong> \( a + 2b + c = 26 \) (banyak kemungkinan). <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> \( 2a + 3b + 2c = 47 \) (banyak kemungkinan). <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> Kalikan (1) dengan 2 menjadi \( 2a + 4b + 2c = 52 \), lalu kurangi dengan (2):<br />\( (2a + 4b + 2c) - (2a + 3b + 2c) = 52 - 47 \Rightarrow b = 5 \) (Rp5.000). Meskipun \( a \) dan \( c \) tak diketahui sendiri-sendiri, \( b \) pasti tunggal! <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 4 -->
-        <div class="soal" data-answer="D">
+        <div class="soal" data-answer="B">
           <h3>Soal 4:</h3>
-          <p>Suatu pekerjaan dapat diselesaikan oleh 12 pekerja dalam waktu tertentu.<br /><strong>Pertanyaan:</strong> Berapa hari pekerjaan tersebut selesai jika dikerjakan oleh 8 pekerja dengan kecepatan sama?<br /><strong>Pernyataan (1):</strong> 12 pekerja dapat menyelesaikan pekerjaan tersebut dalam 10 hari.<br /><strong>Pernyataan (2):</strong> Jika dikerjakan 6 pekerja, pekerjaan selesai dalam 20 hari.</p>
+          <p>Tarif tiket masuk wahana di taman hiburan (dalam ribu rupiah):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Jenis Tiket</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Harga Satuan</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Dewasa</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( d \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Anak-anak</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( a \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah total harga untuk 2 tiket dewasa dan 3 tiket anak-anak?<br /><br /><strong>PERNYATAAN (1):</strong><br />Selisih harga 1 tiket dewasa dan 1 tiket anak-anak adalah Rp30.000.<br /><br /><strong>PERNYATAAN (2):</strong><br />Dengan diskon 20%, harga 4 tiket dewasa dan 6 tiket anak-anak menjadi Rp256.000.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -153,14 +161,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Beban kerja = \( 12 \times 10 = 120 \) hari-orang, sehingga 8 pekerja selesai dalam \( 120/8 = 15 \) hari. <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Beban kerja = \( 6 \times 20 = 120 \) hari-orang, sehingga 8 pekerja selesai dalam \( 120/8 = 15 \) hari. <b>(Cukup)</b>
+              <b>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</b><br /><br /><strong>Jebakan Kelipatan Paket (Tidak Perlu Cari d dan a Terpisah!):</strong><br /><strong>Uji (1):</strong> \( d - a = 30 \) tidak menentukan nilai \( 2d + 3a \). <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> Setelah diskon 20%, pembeli membayar 80%: \( 0{,}8(4d + 6a) = 256 \Rightarrow 4d + 6a = 320 \). Bagi 2 kedua ruas: \( 2d + 3a = 160 \) (Rp160.000)! <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 5 -->
-        <div class="soal" data-answer="C">
+        <div class="soal" data-answer="E">
           <h3>Soal 5:</h3>
-          <p>Sebuah mobil menempuh perjalanan dari Kota A ke Kota B.<br /><strong>Pertanyaan:</strong> Berapakah kecepatan rata-rata mobil tersebut?<br /><strong>Pernyataan (1):</strong> Jarak Kota A ke Kota B adalah 180 km.<br /><strong>Pernyataan (2):</strong> Mobil berangkat pukul 08.00 dan tiba pukul 11.00 tanpa berhenti.</p>
+          <p>Harga dua jenis buah per kilogram di pasar induk (dalam ribu rupiah, bilangan bulat positif):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Jenis Buah</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Harga per kg</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Apel</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( p \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Mangga</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( m \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah harga 1 kg apel?<br /><br /><strong>PERNYATAAN (1):</strong><br />Jumlah harga 1 kg apel dan 1 kg mangga adalah Rp35.000.<br /><br /><strong>PERNYATAAN (2):</strong><br />Hasil kali angka harga (dalam ribu rupiah) 1 kg apel dan 1 kg mangga adalah 300.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -171,14 +181,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Hanya jarak yang diketahui. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Hanya waktu tempuh (3 jam) yang diketahui. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> Kecepatan = 180 / 3 = 60 km/jam. <b>(Cukup)</b>
+              <b>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Jebakan Simetri Tukar Variabel:</strong><br /><strong>Uji (1):</strong> \( p + m = 35 \) (banyak pasangan). <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> \( p \cdot m = 300 \) (banyak pasangan). <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> Akar dari \( t^2 - 35t + 300 = 0 \) adalah \( 15 \) dan \( 20 \). Karena tidak diketahui mana yang lebih mahal, \( (p, m) \) bisa \( (15, 20) \) <b>atau</b> \( (20, 15) \). Harga apel bisa Rp15.000 atau Rp20.000! <b>(Tidak cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 6 -->
         <div class="soal" data-answer="D">
           <h3>Soal 6:</h3>
-          <p>Harga sebuah baju setelah mendapat diskon \( d\% \) adalah Rp160.000.<br /><strong>Pertanyaan:</strong> Berapakah besar persentase diskon \( d\% \)?<br /><strong>Pernyataan (1):</strong> Harga awal baju sebelum diskon adalah Rp200.000.<br /><strong>Pernyataan (2):</strong> Besar potongan harga adalah Rp40.000.</p>
+          <p>Data gaji bulanan karyawan tetap dan kontrak di sebuah perusahaan rintisan:</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Status Karyawan</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Jumlah Orang</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Rata-rata Gaji</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Karyawan Tetap</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( x \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">Rp10 juta</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Karyawan Kontrak</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( y \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">Rp6 juta</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah rata-rata gaji seluruh karyawan di perusahaan tersebut?<br /><br /><strong>PERNYATAAN (1):</strong><br />Jumlah karyawan kontrak adalah 150% dari jumlah karyawan tetap.<br /><br /><strong>PERNYATAAN (2):</strong><br />Karyawan tetap mencakup 40% dari total seluruh karyawan perusahaan.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -189,14 +201,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Diskon = \( (200.000 - 160.000)/200.000 = 20\% \). <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Harga awal = \( 160.000 + 40.000 = 200.000 \), sehingga diskon = \( 40.000/200.000 = 20\% \). <b>(Cukup)</b>
+              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Jebakan Rata-Rata Gabungan (Hanya Butuh Rasio, Bukan Total Orang!):</strong><br /><strong>Uji (1):</strong> \( y = 1{,}5x \Rightarrow x : y = 2 : 3 \). Rata-rata gabungan \( = \frac{2(10) + 3(6)}{2 + 3} = \frac{38}{5} = 7{,}6 \) juta. <b>(Cukup)</b><br /><strong>Uji (2):</strong> Tetap 40%, maka kontrak 60% \(\Rightarrow x : y = 2 : 3 \). Rata-rata gabungan \( = 7{,}6 \) juta. <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 7 -->
-        <div class="soal" data-answer="E">
+        <div class="soal" data-answer="A">
           <h3>Soal 7:</h3>
-          <p>Sebuah tangki air berkapasitas 600 liter yang mula-mula sudah terisi sebagian air akan diisi hingga penuh menggunakan keran A dan keran B.<br /><strong>Pertanyaan:</strong> Berapa menit waktu yang dibutuhkan hingga tangki penuh?<br /><strong>Pernyataan (1):</strong> Debit keran A adalah 20 liter/menit.<br /><strong>Pernyataan (2):</strong> Debit keran B adalah 30 liter/menit.</p>
+          <p>Tabel persentase diskon dan harga jual akhir dua kemeja di sebuah butik:</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Produk</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Harga Awal</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Diskon</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Kemeja A</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( A \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">20%</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Kemeja B</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( B \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">30%</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Apakah harga akhir (setelah diskon) Kemeja A lebih murah daripada harga akhir Kemeja B?<br /><br /><strong>PERNYATAAN (1):</strong><br />Harga awal Kemeja A sama dengan harga awal Kemeja B.<br /><br /><strong>PERNYATAAN (2):</strong><br />Besar potongan harga (dalam rupiah) Kemeja B lebih besar daripada Kemeja A.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -207,14 +221,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Hanya debit keran A yang diketahui. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Hanya debit keran B yang diketahui. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> Total debit = 50 liter/menit, tetapi volume air mula-mula di dalam tangki tidak diketahui. <b>(Tidak cukup)</b>
+              <b>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</b><br /><br /><strong>Jebakan Jawaban PASTI 'TIDAK' = CUKUP!</strong><br />Harga akhir \( A' = 0{,}8A \) dan \( B' = 0{,}7B \).<br /><strong>Uji (1):</strong> Jika \( A = B > 0 \), maka \( 0{,}8A > 0{,}7A \), sehingga jawaban pertanyaan adalah <b>PASTI TIDAK</b>. Karena pasti tunggal, pernyataan (1) <b>(Cukup)</b>.<br /><strong>Uji (2):</strong> \( 0{,}3B > 0{,}2A \Rightarrow B > \frac{2}{3}A \). Jika \( A = 100, B = 100 \Rightarrow A'=80 > B'=70 \) (TIDAK); jika \( A = 100, B = 200 \Rightarrow A'=80 < B'=140 \) (YA). <b>(Tidak cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 8 -->
-        <div class="soal" data-answer="D">
+        <div class="soal" data-answer="C">
           <h3>Soal 8:</h3>
-          <p>Budi menabung uang di bank dengan bunga tunggal 6% per tahun.<br /><strong>Pertanyaan:</strong> Berapakah besar bunga yang diterima Budi setelah 2 tahun?<br /><strong>Pernyataan (1):</strong> Tabungan awal Budi adalah Rp5.000.000.<br /><strong>Pernyataan (2):</strong> Total tabungan Budi setelah 2 tahun menjadi Rp5.600.000.</p>
+          <p>Harga tiket pertunjukan teater (dalam puluhan ribu rupiah, bilangan bulat positif):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Kategori</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Harga Tiket (puluh ribu Rp)</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">VIP</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( v \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Reguler</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( r \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah harga satu tiket VIP?<br /><br /><strong>PERNYATAAN (1):</strong><br />Total harga 7 tiket VIP dan 5 tiket Reguler adalah Rp520.000.<br /><br /><strong>PERNYATAAN (2):</strong><br />Harga satu tiket VIP lebih mahal daripada harga satu tiket Reguler.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -225,14 +241,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Bunga = \( 2 \times 6\% \times 5.000.000 = \text{Rp}600.000 \). <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Total = \( M(1 + 2 \times 6\%) = 1{,}12M = 5.600.000 \Rightarrow M = 5.000.000 \), sehingga bunga = Rp600.000. <b>(Cukup)</b>
+              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br /><strong>Jebakan Diophantine Ganda + Eliminasi Pertidaksamaan:</strong><br /><strong>Uji (1):</strong> \( 7v + 5r = 52 \) (dalam puluhan ribu). Cek semua \( v \) bulat positif:<br />&bull; \( v = 1 \Rightarrow 5r = 45 \Rightarrow r = 9 \) &rarr; \( (1, 9) \)<br />&bull; \( v = 6 \Rightarrow 5r = 10 \Rightarrow r = 2 \) &rarr; \( (6, 2) \)<br />Ada <b>dua</b> solusi bulat positif! <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> \( v > r \) saja tidak cukup. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> Karena \( v > r \), hanya \( (v=6, r=2) \) yang memenuhi, sehingga VIP = Rp60.000. <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 9 -->
-        <div class="soal" data-answer="D">
+        <div class="soal" data-answer="B">
           <h3>Soal 9:</h3>
-          <p>Dalam sebuah kelas terdapat 40 siswa. Rata-rata berat badan siswa laki-laki adalah 60 kg dan perempuan adalah 50 kg.<br /><strong>Pertanyaan:</strong> Berapakah banyak siswa laki-laki di kelas tersebut?<br /><strong>Pernyataan (1):</strong> Rata-rata berat badan seluruh siswa di kelas adalah 54 kg.<br /><strong>Pernyataan (2):</strong> Selisih banyak siswa perempuan dan laki-laki adalah 8 orang.</p>
+          <p>Data penjualan dua unit barang elektronik di Toko Maju:</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Unit</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Harga Beli</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Persentase Laba/Rugi</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Laptop X</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( P \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">+25% (Laba)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Laptop Y</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( Q \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">&minus;20% (Rugi)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Apakah secara keseluruhan toko mengalami keuntungan dari penjualan kedua laptop tersebut?<br /><br /><strong>PERNYATAAN (1):</strong><br />Harga beli Laptop X adalah Rp8.000.000.<br /><br /><strong>PERNYATAAN (2):</strong><br />Harga jual Laptop X sama dengan harga jual Laptop Y.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -243,14 +261,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Dengan rata-rata gabungan 54 kg, perbandingan \( L : P = (54-50) : (60-54) = 4 : 6 = 2 : 3 \), sehingga \( L = \frac{2}{5} \times 40 = 16 \). <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( P + L = 40 \) dan \( P - L = 8 \Rightarrow L = 16 \). <b>(Cukup)</b>
+              <b>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</b><br /><br /><strong>Jebakan Harga Jual Sama (Laba 25% vs Rugi 20%):</strong><br />Total laba/rugi \( = 0{,}25P - 0{,}20Q \).<br /><strong>Uji (1):</strong> Hanya tahu \( P = 8 \) juta; jika \( Q \) kecil maka untung, jika \( Q \) besar maka rugi. <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> Harga jual sama berarti \( 1{,}25P = 0{,}80Q \Rightarrow \frac{P}{Q} = \frac{16}{25} \).<br />Substitusi \( P = 16k, Q = 25k \): Total laba \( = 0{,}25(16k) - 0{,}20(25k) = 4k - 5k = -k < 0 \) (<b>PASTI RUGI</b>, jawaban pertanyaan PASTI TIDAK!). <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 10 -->
-        <div class="soal" data-answer="A">
+        <div class="soal" data-answer="E">
           <h3>Soal 10:</h3>
-          <p>Sebuah toko menjual 2 jenis kopi, yaitu Kopi Arabika dan Kopi Robusta.<div style="overflow-x:auto;margin:10px 0;"><table style="width:100%;border-collapse:collapse;font-size:0.92rem;"><thead><tr><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Jenis Kopi</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Harga per kg</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Jumlah Terjual</th></tr></thead><tbody><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Arabika</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Rp120.000</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>x</i> kg</td></tr><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Robusta</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Rp80.000</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>y</i> kg</td></tr></tbody></table></div><br /><strong>Pertanyaan:</strong> Berapakah rata-rata harga per kg dari seluruh kopi yang terjual?<br /><strong>Pernyataan (1):</strong> \( x : y = 3 : 5 \)<br /><strong>Pernyataan (2):</strong> \( x + y = 80 \)</p>
+          <p>Daftar tarif sewa per hari dua jenis kendaraan di rental mobil (dalam ribu rupiah, kelipatan 50):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Kendaraan</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Tarif Harian</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">City Car</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( c \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Minibus</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( m \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah tarif sewa harian sebuah minibus?<br /><br /><strong>PERNYATAAN (1):</strong><br />Biaya sewa 2 City Car dan 3 Minibus selama 1 hari adalah Rp2.300.000.<br /><br /><strong>PERNYATAAN (2):</strong><br />Dengan pajak layanan 10%, total biaya sewa 4 City Car dan 6 Minibus selama 1 hari menjadi Rp5.060.000.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -261,14 +281,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</b><br /><br />Rata-rata harga = \( \dfrac{120.000x + 80.000y}{x + y} \).<br /><strong>Uji Pernyataan (1):</strong> Substitusi \( x = 3k, y = 5k \) membuat \( k \) saling mencoret, sehingga rata-rata pasti diperoleh. <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( x + y = 80 \) tidak menentukan rasio \( x \) dan \( y \). <b>(Tidak cukup)</b>
+              <b>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Jebakan Kelipatan + Pajak 10%:</strong><br /><strong>Uji (1):</strong> \( 2c + 3m = 2300 \) memiliki banyak pasangan, misal \( (250, 600) \) dan \( (400, 500) \). <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> \( 1{,}1(4c + 6m) = 5060 \Rightarrow 4c + 6m = 4600 \Rightarrow 2c + 3m = 2300 \). Ternyata identik dengan (1)! <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> Tetap hanya satu persamaan. <b>(Tidak cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 11 -->
-        <div class="soal" data-answer="C">
+        <div class="soal" data-answer="D">
           <h3>Soal 11:</h3>
-          <p>Jarak antara rumah Ani dan sekolah adalah 6 km.<br /><strong>Pertanyaan:</strong> Pukul berapa Ani tiba di sekolah?<br /><strong>Pernyataan (1):</strong> Ani berangkat dari rumah pukul 06.30.<br /><strong>Pernyataan (2):</strong> Kecepatan rata-rata Ani bersepeda adalah 12 km/jam.</p>
+          <p>Dua tangki berisi larutan garam dengan komposisi berikut dicampur seluruhnya ke dalam satu wadah besar:</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Tangki</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Volume Larutan</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Kadar Garam</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Tangki A</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( V_A \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">10%</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Tangki B</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( V_B \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">25%</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah persentase kadar garam larutan campuran tersebut?<br /><br /><strong>PERNYATAAN (1):</strong><br />Volume larutan di Tangki B adalah dua kali volume larutan di Tangki A.<br /><br /><strong>PERNYATAAN (2):</strong><br />Tangki A menyumbang tepat sepertiga dari total volume campuran.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -279,14 +301,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Waktu tempuh belum diketahui. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Waktu tempuh = 6/12 = 0,5 jam (30 menit), tetapi jam berangkat belum diketahui. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> Tiba pukul 06.30 + 30 menit = 07.00. <b>(Cukup)</b>
+              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Kadar Campuran Hanya Bergantung pada Rasio Volume:</strong><br /><strong>Uji (1):</strong> \( V_A : V_B = 1 : 2 \Rightarrow \text{Kadar} = \frac{1(10\%) + 2(25\%)}{1 + 2} = \frac{60\%}{3} = 20\% \). <b>(Cukup)</b><br /><strong>Uji (2):</strong> \( V_A = \frac{1}{3}(V_A + V_B) \Rightarrow V_A : V_B = 1 : 2 \Rightarrow \text{Kadar} = 20\% \). <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 12 -->
         <div class="soal" data-answer="C">
           <h3>Soal 12:</h3>
-          <p>Gaji bulanan Pak Eko terdiri atas gaji pokok dan tunjangan.<br /><strong>Pertanyaan:</strong> Berapakah besar gaji pokok Pak Eko?<br /><strong>Pernyataan (1):</strong> Total gaji bulanan Pak Eko adalah Rp8.000.000.<br /><strong>Pernyataan (2):</strong> Besar tunjangan adalah 25% dari gaji pokok.</p>
+          <p>Data kecepatan pengisian air dua pompa pada sebuah tandon berkapasitas \( K \) liter:</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Pompa</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Debit Pengisian</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Pompa P</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( p \) liter/menit</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Pompa Q</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( q \) liter/menit</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapa menit waktu yang dibutuhkan Pompa P seorang diri untuk mengisi penuh tandon tersebut?<br /><br /><strong>PERNYATAAN (1):</strong><br />Jika Pompa P dan Pompa Q dinyalakan bersama-sama, tandon penuh dalam 12 menit.<br /><br /><strong>PERNYATAAN (2):</strong><br />Debit Pompa P adalah 1,5 kali debit Pompa Q.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -297,14 +321,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> \( G + T = 8.000.000 \) belum cukup. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( T = 0{,}25G \) belum cukup. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> \( 1{,}25G = 8.000.000 \Rightarrow G = 6.400.000 \). <b>(Cukup)</b>
+              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br /><strong>Analisis Debit &amp; Kapasitas:</strong><br />Waktu P sendiri \( t_P = \frac{K}{p} \).<br /><strong>Uji (1):</strong> \( \frac{K}{p + q} = 12 \), tidak diketahui perbandingan \( p \) dan \( q \). <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> \( p = 1{,}5q \), tidak diketahui kapasitas \( K \) maupun waktu total. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> \( K = 12(1{,}5q + q) = 30q \), sehingga \( t_P = \frac{30q}{1{,}5q} = 20 \) menit! <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 13 -->
         <div class="soal" data-answer="A">
           <h3>Soal 13:</h3>
-          <p>Tiga bilangan berurutan memiliki jumlah tertentu.<br /><strong>Pertanyaan:</strong> Berapakah bilangan terbesar dari ketiga bilangan tersebut?<br /><strong>Pernyataan (1):</strong> Rata-rata ketiga bilangan tersebut adalah 15.<br /><strong>Pernyataan (2):</strong> Selisih bilangan terbesar dan terkecil adalah 2.</p>
+          <p>Tabel tarif parkir harian (dalam ribu rupiah, bilangan bulat positif) di sebuah gedung perkantoran:</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Jenis Kendaraan</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Tarif Harian (ribu Rp)</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Mobil</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( m \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Motor</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( s \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah tarif parkir harian untuk satu unit mobil?<br /><br /><strong>PERNYATAAN (1):</strong><br />Total penerimaan dari 11 mobil dan 5 motor adalah Rp113.000, dengan tarif mobil lebih mahal daripada tarif motor.<br /><br /><strong>PERNYATAAN (2):</strong><br />Total penerimaan dari 2 mobil dan 4 motor adalah Rp36.000.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -315,14 +341,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</b><br /><br />Misal tiga bilangan berurutan adalah \( n-1, n, n+1 \).<br /><strong>Uji Pernyataan (1):</strong> Rata-rata = \( n = 15 \), sehingga bilangan terbesar = 16. <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Untuk sembarang tiga bilangan berurutan, selisih terbesar dan terkecil selalu 2 (tidak memberi informasi nilai). <b>(Tidak cukup)</b>
+              <b>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</b><br /><br /><strong>Jebakan Diophantine + Syarat Urutan Harga:</strong><br /><strong>Uji (1):</strong> \( 11m + 5s = 113 \) dengan \( m > s \ge 1 \). Agar \( 113 - 11m \) habis dibagi 5, angka satuan \( 11m \) harus 3 atau 8, sehingga kandidat \( m \in \{3, 8\} \):<br />&bull; \( m = 3 \Rightarrow 5s = 80 \Rightarrow s = 16 \) (gugur karena melanggar \( m > s \))<br />&bull; \( m = 8 \Rightarrow 5s = 25 \Rightarrow s = 5 \) <b>(Memenuhi \( 8 > 5 \)!)</b><br />Solusi tunggal: \( m = 8 \) (Rp8.000)! <b>(Cukup)</b><br /><strong>Uji (2):</strong> \( 2m + 4s = 36 \Rightarrow m + 2s = 18 \) memiliki banyak pasangan bulat positif (misal \( (8,5), (10,4), (12,3) \)). <b>(Tidak cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 14 -->
         <div class="soal" data-answer="B">
           <h3>Soal 14:</h3>
-          <p>Seorang peternak memiliki persediaan pakan untuk sejumlah ayam selama beberapa hari.<br /><strong>Pertanyaan:</strong> Berapa hari persediaan pakan akan habis jika ia membeli 20 ekor ayam lagi?<br /><strong>Pernyataan (1):</strong> Saat ini ia memiliki 80 ekor ayam.<br /><strong>Pernyataan (2):</strong> Persediaan pakan tersebut cukup untuk 80 ekor ayam selama 15 hari.</p>
+          <p>Catatan perjalanan pulang-pergi kurir dari Kota A ke Kota B melalui lintasan yang sama:</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Arah Perjalanan</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Jarak</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Kecepatan Rata-rata</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Berangkat (A &rarr; B)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( d \) km</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( v_1 \) km/jam</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Pulang (B &rarr; A)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( d \) km</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( v_2 \) km/jam</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah kecepatan rata-rata keseluruhan perjalanan pulang-pergi kurir tersebut?<br /><br /><strong>PERNYATAAN (1):</strong><br />Jarak antara Kota A dan Kota B adalah 120 km dan \( v_1 + v_2 = 100 \) km/jam.<br /><br /><strong>PERNYATAAN (2):</strong><br />Kecepatan berangkat \( v_1 = 40 \) km/jam dan kecepatan pulang \( v_2 = 60 \) km/jam.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -333,14 +361,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Lama persediaan pakan saat ini belum diketahui. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Diketahui 80 ekor cukup 15 hari; jika ditambah 20 ekor menjadi 100 ekor, maka habis dalam \( (80 \times 15)/100 = 12 \) hari. <b>(Cukup)</b>
+              <b>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</b><br /><br /><strong>Jebakan Rata-Rata Harmonik (Jarak \( d \) Saling Coret!):</strong><br />Kecepatan rata-rata pulang-pergi \( = \frac{2d}{\frac{d}{v_1} + \frac{d}{v_2}} = \frac{2v_1 v_2}{v_1 + v_2} \) (tidak bergantung pada \( d \)).<br /><strong>Uji (1):</strong> Hanya tahu \( v_1 + v_2 = 100 \); jika \( (50, 50) \) hasilnya 50 km/jam, jika \( (40, 60) \) hasilnya 48 km/jam. <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> \( v_1 = 40, v_2 = 60 \Rightarrow v_{\text{rata}} = \frac{2(40)(60)}{40 + 60} = 48 \) km/jam! <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 15 -->
-        <div class="soal" data-answer="D">
+        <div class="soal" data-answer="E">
           <h3>Soal 15:</h3>
-          <p>Perbandingan uang Rina dan Sinta adalah 5 : 3.<br /><strong>Pertanyaan:</strong> Berapakah jumlah uang mereka berdua?<br /><strong>Pernyataan (1):</strong> Selisih uang Rina dan Sinta adalah Rp40.000.<br /><strong>Pernyataan (2):</strong> Uang Sinta adalah Rp60.000.</p>
+          <p>Laporan margin penjualan dua cabang toko buku pada bulan ini:</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Cabang</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Omzet Penjualan</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Margin Laba Bersih</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Cabang Utara</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( U \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">15%</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Cabang Selatan</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( S \)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">20%</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Apakah laba bersih (dalam rupiah) Cabang Utara lebih besar daripada Cabang Selatan?<br /><br /><strong>PERNYATAAN (1):</strong><br />Omzet Cabang Utara lebih besar daripada omzet Cabang Selatan.<br /><br /><strong>PERNYATAAN (2):</strong><br />Total omzet kedua cabang adalah Rp140 juta.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -351,14 +381,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Selisih 2 bagian = 40.000 \(\Rightarrow\) 1 bagian = 20.000 \(\Rightarrow\) total 8 bagian = Rp160.000. <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> 3 bagian = 60.000 \(\Rightarrow\) 1 bagian = 20.000 \(\Rightarrow\) total = Rp160.000. <b>(Cukup)</b>
+              <b>E. Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Jebakan Perbandingan Rasio Ambang (\( 3U \) vs \( 4S \)):</strong><br />Laba Utara &gt; Laba Selatan \( \Leftrightarrow 0{,}15U > 0{,}20S \Leftrightarrow U > \frac{4}{3}S \).<br /><strong>Uji (1):</strong> \( U > S \) belum menjamin \( U > \frac{4}{3}S \). <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> \( U + S = 140 \) saja tidak cukup. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> Uji \( (U=80, S=60) \Rightarrow 12 = 12 \) (TIDAK); uji \( (U=100, S=40) \Rightarrow 15 > 8 \) (YA). Masih dua kemungkinan! <b>(Tidak cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 16 -->
-        <div class="soal" data-answer="B">
+        <div class="soal" data-answer="D">
           <h3>Soal 16:</h3>
-          <p>Sebuah toko menjual paket buku dan pulpen.<div style="overflow-x:auto;margin:10px 0;"><table style="width:100%;border-collapse:collapse;font-size:0.92rem;"><thead><tr><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Paket</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Isi</th><th style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Harga</th></tr></thead><tbody><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Paket 1</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">3 buku + 2 pulpen</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Rp31.000</td></tr><tr><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">Paket 2</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;">6 buku + 4 pulpen</td><td style="border:1px solid var(--border-color);padding:6px 10px;text-align:center;"><i>P</i></td></tr></tbody></table></div><br /><strong>Pertanyaan:</strong> Berapakah harga 1 buah buku?<br /><strong>Pernyataan (1):</strong> Harga Paket 2 adalah Rp62.000.<br /><strong>Pernyataan (2):</strong> Harga 1 pulpen adalah Rp3.500.</p>
+          <p>Daftar harga paket langganan aplikasi bulanan (dalam ribu rupiah):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Paket</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Tarif Bulanan</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Musik</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( x \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Film</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( y \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Cloud</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( z \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah rata-rata tarif bulanan ketiga paket tersebut?<br /><br /><strong>PERNYATAAN (1):</strong><br />Membeli 2 paket Musik, 2 paket Film, dan 2 paket Cloud memerlukan biaya Rp330.000.<br /><br /><strong>PERNYATAAN (2):</strong><br />Jika masing-masing tarif dinaikkan Rp15.000, maka total biaya berlangganan ketiga paket menjadi Rp210.000.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -369,14 +401,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</b><br /><br /><strong>Uji Pernyataan (1):</strong> \( 6B + 4P = 62.000 \) adalah kelipatan 2 dari \( 3B + 2P = 31.000 \), tidak memberi informasi baru. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Substitusi pulpen = 3.500 ke Paket 1: \( 3B + 7.000 = 31.000 \Rightarrow B = 8.000 \). <b>(Cukup)</b>
+              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Rata-Rata Hanya Butuh Jumlah \( x + y + z \):</strong><br /><strong>Uji (1):</strong> \( 2(x + y + z) = 330 \Rightarrow x + y + z = 165 \Rightarrow \text{Rata-rata} = \frac{165}{3} = 55 \) ribu. <b>(Cukup)</b><br /><strong>Uji (2):</strong> \( (x + 15) + (y + 15) + (z + 15) = 210 \Rightarrow x + y + z = 165 \Rightarrow \text{Rata-rata} = 55 \) ribu. <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 17 -->
-        <div class="soal" data-answer="D">
+        <div class="soal" data-answer="C">
           <h3>Soal 17:</h3>
-          <p>Sebuah kereta api melaju dengan kecepatan konstan.<br /><strong>Pertanyaan:</strong> Berapa km jarak yang ditempuh kereta tersebut dalam 2 jam?<br /><strong>Pernyataan (1):</strong> Dalam 30 menit kereta menempuh jarak 40 km.<br /><strong>Pernyataan (2):</strong> Kecepatan kereta adalah 80 km/jam.</p>
+          <p>Tabel skema promo dua toko elektronik untuk barang dengan harga awal sama sebesar Rp2.000.000:</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Toko</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Skema Diskon</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Toko P</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">Diskon tunggal \( x\% \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Toko Q</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">Diskon bertingkat \( 20\% + y\% \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Apakah harga akhir di Toko P lebih murah daripada di Toko Q?<br /><br /><strong>PERNYATAAN (1):</strong><br />\( x = 35 \)<br /><br /><strong>PERNYATAAN (2):</strong><br />\( y = 20 \)<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -387,14 +421,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Uji Pernyataan (1):</strong> 2 jam = 4 &times; 30 menit \(\Rightarrow 4 \times 40 = 160 \) km. <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Jarak = \( 80 \times 2 = 160 \) km. <b>(Cukup)</b>
+              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br /><strong>Jebakan Diskon Bertingkat (Bukan Dijumlah Langsung!):</strong><br />Harga bayar Toko P \( = (100 - x)\% \) dan Toko Q \( = 0{,}8(100 - y)\% \).<br /><strong>Uji (1):</strong> \( x = 35 \) (bayar 65%), tetapi \( y \) bebas (bisa lebih mahal atau murah). <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> \( y = 20 \) (bayar \( 0{,}8 \times 80\% = 64\% \), diskon efektif 36%!), tetapi \( x \) bebas. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> P bayar 65% &gt; Q bayar 64%, sehingga jawaban <b>PASTI TIDAK</b>. <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 18 -->
-        <div class="soal" data-answer="D">
+        <div class="soal" data-answer="B">
           <h3>Soal 18:</h3>
-          <p>Dari 50 peserta ujian, sebagian dinyatakan lulus.<br /><strong>Pertanyaan:</strong> Berapa persentase peserta yang tidak lulus?<br /><strong>Pernyataan (1):</strong> Banyak peserta yang lulus adalah 35 orang.<br /><strong>Pernyataan (2):</strong> Perbandingan peserta lulus dan tidak lulus adalah 7 : 3.</p>
+          <p>Catatan simpanan tabungan berjangka tanpa bunga majemuk di sebuah koperasi:</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Komponen</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Nilai</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Modal Awal</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( M \) juta rupiah</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Bunga Tunggal per Tahun</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( r\% \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Lama Menabung</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">2 tahun</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah besar bunga tunggal (dalam juta rupiah) yang diterima setelah 2 tahun?<br /><br /><strong>PERNYATAAN (1):</strong><br />Setelah 2 tahun, saldo akhir menjadi 112% dari modal awal.<br /><br /><strong>PERNYATAAN (2):</strong><br />Hasil kali modal awal (dalam juta rupiah) dan angka persentase bunga per tahun \( r \) adalah 150.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -405,14 +441,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Tidak lulus = 50 &minus; 35 = 15 orang \(\Rightarrow 15/50 = 30\% \). <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> Tidak lulus = \( \frac{3}{7+3} \times 100\% = 30\% \). <b>(Cukup)</b>
+              <b>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</b><br /><br /><strong>Jebakan Produk Variabel \( M \cdot r \):</strong><br />Bunga 2 tahun \( = M \times \frac{r}{100} \times 2 = \frac{2Mr}{100} \). Kita hanya butuh nilai \( Mr \)!<br /><strong>Uji (1):</strong> \( 2r = 12 \Rightarrow r = 6\% \), tetapi \( M \) tidak diketahui. <b>(Tidak cukup)</b><br /><strong>Uji (2):</strong> \( Mr = 150 \Rightarrow \text{Bunga} = \frac{2(150)}{100} = 3 \) juta rupiah! <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 19 -->
         <div class="soal" data-answer="D">
           <h3>Soal 19:</h3>
-          <p>Sebuah barang mengalami kenaikan harga sebesar 10% pada bulan Januari, lalu turun 10% pada bulan Februari.<br /><strong>Pertanyaan:</strong> Berapakah harga akhir barang tersebut pada bulan Februari?<br /><strong>Pernyataan (1):</strong> Harga awal barang tersebut adalah Rp500.000.<br /><strong>Pernyataan (2):</strong> Besar kenaikan harga pada bulan Januari adalah Rp50.000.</p>
+          <p>Tabel stok kemasan kopi di gudang distributor (total seluruh kemasan adalah 120 bungkus):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Varian</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Jumlah Kemasan</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Arabika</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( a \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Robusta</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( b \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Liberika</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">30</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah jumlah kemasan varian Arabika di gudang tersebut?<br /><br /><strong>PERNYATAAN (1):</strong><br />Jumlah kemasan Arabika adalah 20 bungkus lebih banyak daripada varian Robusta.<br /><br /><strong>PERNYATAAN (2):</strong><br />Perbandingan jumlah kemasan Arabika terhadap total kemasan Robusta dan Liberika adalah 11 : 13.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -423,14 +461,16 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Uji Pernyataan (1):</strong> Harga akhir = \( 500.000 \times 1{,}1 \times 0{,}9 = \text{Rp}495.000 \). <b>(Cukup)</b><br /><strong>Uji Pernyataan (2):</strong> 10% dari harga awal = 50.000 \(\Rightarrow\) harga awal = 500.000 \(\Rightarrow\) harga akhir = Rp495.000. <b>(Cukup)</b>
+              <b>D. Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup untuk menjawab pertanyaan.</b><br /><br /><strong>Manfaatkan Info Total di Soal (\( a + b = 90 \)):</strong><br /><strong>Uji (1):</strong> \( a + b = 90 \) dan \( a - b = 20 \Rightarrow 2a = 110 \Rightarrow a = 55 \). <b>(Cukup)</b><br /><strong>Uji (2):</strong> \( \frac{a}{b + 30} = \frac{11}{13} \). Karena \( a + (b + 30) = 120 \), maka \( a = \frac{11}{11 + 13} \times 120 = 55 \). <b>(Cukup)</b>
             </p>
           </div>
         </div>
         <!-- Soal 20 -->
-        <div class="soal" data-answer="C">
+        <div class="soal" data-answer="A">
           <h3>Soal 20:</h3>
-          <p>Median dari 5 bilangan terurut \( a, b, 12, d, e \) adalah 12.<br /><strong>Pertanyaan:</strong> Berapakah rata-rata kelima bilangan tersebut?<br /><strong>Pernyataan (1):</strong> \( a + e = 24 \)<br /><strong>Pernyataan (2):</strong> \( b + d = 24 \)</p>
+          <p>Struktur tarif pengiriman paket ekspres (dalam ribu rupiah, \( p \) dan \( q \) bilangan bulat positif):</p>
+          <div style="overflow-x:auto;margin:12px 0 14px;"><table style="border-collapse:collapse;width:100%;max-width:560px;font-size:0.98rem;margin:0;"><thead><tr><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Komponen Biaya</th><th style="border:1.5px solid var(--border-color);background:var(--bg-accent-subtle);color:var(--primary-color);padding:9px 14px;text-align:center;font-weight:700;">Tarif</th></tr></thead><tbody><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Biaya dasar (1 kg pertama)</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( p \)</td></tr><tr><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:left;font-weight:500;">Biaya per kg berikutnya</td><td style="border:1.5px solid var(--border-color);padding:9px 14px;text-align:center;font-weight:600;">\( q \)</td></tr></tbody></table></div>
+          <p><strong>PERTANYAAN:</strong><br />Berapakah total biaya pengiriman satu paket seberat 6 kg (tanpa voucher)?<br /><br /><strong>PERNYATAAN (1):</strong><br />Total biaya pengiriman 2 paket yang masing-masing seberat 6 kg setelah dipotong voucher Rp10.000 adalah Rp80.000.<br /><br /><strong>PERNYATAAN (2):</strong><br />Selisih biaya pengiriman paket 5 kg dan paket 2 kg adalah Rp18.000.<br /><br />Apakah pernyataan tersebut cukup untuk menjawab pertanyaan?</p>
           <div class="pilihan">
             <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
             <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
@@ -441,7 +481,7 @@
           <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
           <div class="pembahasan">
             <p>
-              <b>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br />Rata-rata = \( (a + b + 12 + d + e) / 5 \).<br /><strong>Uji Pernyataan (1):</strong> \( b + d \) belum diketahui. <b>(Tidak cukup)</b><br /><strong>Uji Pernyataan (2):</strong> \( a + e \) belum diketahui. <b>(Tidak cukup)</b><br /><strong>Gabungan (1) &amp; (2):</strong> Rata-rata = \( (24 + 24 + 12)/5 = 12 \). <b>(Cukup)</b>
+              <b>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</b><br /><br /><strong>Jebakan Tidak Perlu Mencari \( p \) dan \( q \) Secara Terpisah!</strong><br />Biaya 1 paket 6 kg \( = p + 5q \).<br /><strong>Uji (1):</strong> \( 2(p + 5q) - 10 = 80 \Rightarrow 2(p + 5q) = 90 \Rightarrow p + 5q = 45 \) (Rp45.000)! <b>(Cukup)</b><br /><strong>Uji (2):</strong> \( (p + 4q) - (p + q) = 18 \Rightarrow 3q = 18 \Rightarrow q = 6 \), namun \( p \) belum diketahui. <b>(Tidak cukup)</b>
             </p>
           </div>
         </div>
