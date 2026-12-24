@@ -3014,3 +3014,220 @@ mjx-container {
 [data-theme="dark"] .clean-breadcrumb .current {
   color: #f1f5f9 !important;
 }
+
+/* ==========================================================================
+   Eye-Catching Aesthetic Top Donation Banner (Right Below Header, Permanent)
+   ========================================================================== */
+@keyframes donationHeartBeat {
+  0%, 100% { transform: scale(1); }
+  25% { transform: scale(1.22); }
+  50% { transform: scale(1); }
+  75% { transform: scale(1.15); }
+}
+
+@keyframes donationShimmer {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.top-donation-bar {
+  display: block !important;
+  width: 100%;
+  background: linear-gradient(100deg, #d97706 0%, #f59e0b 35%, #ea580c 70%, #d97706 100%);
+  background-size: 220% 220%;
+  animation: donationShimmer 10s ease infinite;
+  border-bottom: 2px solid #b45309;
+  color: #ffffff;
+  font-size: 0.88rem;
+  position: relative;
+  z-index: 900;
+  box-shadow: 0 4px 14px rgba(217, 119, 6, 0.28);
+}
+
+.top-donation-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+}
+
+.top-donation-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 0.1px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.18);
+}
+
+.top-donation-label i {
+  color: #fef08a;
+  font-size: 1rem;
+  animation: donationHeartBeat 1.8s ease-in-out infinite;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.2));
+}
+
+.top-donation-chips {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.top-donation-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  border-radius: 9999px;
+  padding: 5px 14px 5px 8px;
+  font-size: 0.82rem;
+  color: #1e293b;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 600;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.14);
+}
+
+.top-donation-provider {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 9999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 0.3px;
+}
+
+.top-donation-provider.dana {
+  background: #008ce6;
+}
+
+.top-donation-provider.shopeepay {
+  background: #ee4d2d;
+}
+
+.top-donation-chip strong {
+  color: #0f172a;
+  font-weight: 800;
+  font-size: 0.86rem;
+  letter-spacing: 0.3px;
+}
+
+.top-donation-chip .copy-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.72rem;
+  color: #15803d;
+  font-weight: 700;
+  background: #dcfce7;
+  padding: 2px 7px;
+  border-radius: 9999px;
+}
+
+.top-donation-chip:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22);
+  background: #fffbeb;
+}
+
+.top-donation-chip.copied {
+  background: #15803d !important;
+  border-color: #bbf7d0 !important;
+  color: #ffffff !important;
+}
+
+.top-donation-chip.copied strong,
+.top-donation-chip.copied i {
+  color: #ffffff !important;
+}
+
+/* Dark Mode Overrides for Eye-Catching Top Donation Bar & Footer Badge */
+[data-theme="dark"] .top-donation-bar,
+body.theme-dark .top-donation-bar {
+  background: linear-gradient(100deg, #b45309 0%, #d97706 40%, #c2410c 75%, #b45309 100%) !important;
+  background-size: 220% 220% !important;
+  border-bottom-color: #f59e0b !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 18px rgba(245, 158, 11, 0.25) !important;
+}
+
+[data-theme="dark"] .top-donation-label,
+body.theme-dark .top-donation-label {
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .top-donation-chip,
+body.theme-dark .top-donation-chip {
+  background: #18261b !important;
+  border-color: #fbbf24 !important;
+  color: #f8fafc !important;
+}
+
+[data-theme="dark"] .top-donation-chip strong,
+body.theme-dark .top-donation-chip strong {
+  color: #fde68a !important;
+}
+
+[data-theme="dark"] .top-donation-chip .copy-hint,
+body.theme-dark .top-donation-chip .copy-hint {
+  background: rgba(74, 222, 128, 0.16) !important;
+  color: #4ade80 !important;
+}
+
+[data-theme="dark"] .top-donation-chip:hover,
+body.theme-dark .top-donation-chip:hover {
+  background: #1f3324 !important;
+  border-color: #fde68a !important;
+}
+
+[data-theme="dark"] .top-donation-chip.copied,
+body.theme-dark .top-donation-chip.copied {
+  background: #15803d !important;
+  border-color: #4ade80 !important;
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .top-donation-chip.copied strong,
+body.theme-dark .top-donation-chip.copied strong,
+[data-theme="dark"] .top-donation-chip.copied i,
+body.theme-dark .top-donation-chip.copied i {
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .donation-badge strong,
+body.theme-dark .donation-badge strong {
+  color: #4ade80 !important;
+}
+
+@media (max-width: 640px) {
+  .top-donation-inner {
+    padding: 9px 12px;
+    gap: 7px 8px;
+  }
+
+  .top-donation-label {
+    font-size: 0.8rem;
+    text-align: center;
+  }
+
+  .top-donation-chip {
+    padding: 4px 10px 4px 6px;
+    font-size: 0.76rem;
+    gap: 5px;
+  }
+
+  .top-donation-chip strong {
+    font-size: 0.78rem;
+  }
+}

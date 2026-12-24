@@ -62,6 +62,7 @@
     // --- Global Platform Modernization (Auto-Upgrade All Legacy Question Pages) ---
     ensureAdSenseScript();
     ensureModernNavbar();
+    injectTopDonationBar();
     modernizeFooters();
     initQuestionViewer();
     document.querySelectorAll(".soal").forEach((soal) => {
@@ -254,6 +255,72 @@
       `;
       content.prepend(breadcrumb);
     }
+  }
+
+  // --- Eye-Catching Aesthetic Top Donation Bar (Right Below Site Header, Permanent) ---
+  function injectTopDonationBar() {
+    if (document.querySelector(".top-donation-bar")) return;
+    try {
+      sessionStorage.removeItem("mathalpha_hide_top_donation");
+    } catch (e) {}
+
+    const header = document.querySelector(".site-header");
+    if (!header) return;
+
+    const bar = document.createElement("div");
+    bar.className = "top-donation-bar";
+    bar.setAttribute("role", "region");
+    bar.setAttribute("aria-label", "Dukungan Donasi MathAlpha");
+    bar.innerHTML = `
+      <div class="top-donation-inner">
+        <span class="top-donation-label">
+          <i class="fas fa-heart"></i>
+          Bantu MathAlpha Tetap Gratis &amp; Update Soal Baru!
+        </span>
+        <div class="top-donation-chips">
+          <button type="button" class="top-donation-chip" data-copy="081524190409" title="Klik untuk menyalin nomor DANA">
+            <span class="top-donation-provider dana">DANA</span>
+            <strong>081524190409</strong>
+            <span class="copy-hint"><i class="far fa-copy"></i> Salin</span>
+          </button>
+          <button type="button" class="top-donation-chip" data-copy="081524190409" title="Klik untuk menyalin nomor ShopeePay">
+            <span class="top-donation-provider shopeepay">ShopeePay</span>
+            <strong>081524190409</strong>
+            <span class="copy-hint"><i class="far fa-copy"></i> Salin</span>
+          </button>
+        </div>
+      </div>
+    `;
+
+    header.after(bar);
+
+    bar.querySelectorAll(".top-donation-chip").forEach((chip) => {
+      const originalHtml = chip.innerHTML;
+      chip.addEventListener("click", function () {
+        const num = chip.getAttribute("data-copy") || "081524190409";
+        const showCopied = () => {
+          chip.classList.add("copied");
+          chip.innerHTML = `<i class="fas fa-check"></i> <strong>Nomor Tersalin! (${num})</strong>`;
+          setTimeout(() => {
+            chip.classList.remove("copied");
+            chip.innerHTML = originalHtml;
+          }, 2000);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(num).then(showCopied).catch(showCopied);
+        } else {
+          const ta = document.createElement("textarea");
+          ta.value = num;
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand("copy"); } catch (e) {}
+          document.body.removeChild(ta);
+          showCopied();
+        }
+      });
+    });
   }
 
   // --- Automatic Footer Modernization (Matches Home Footer Exactly + Donasi) ---
