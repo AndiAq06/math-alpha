@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TIU Part 35: Penalaran Analitis 2 - MathAlpha</title>
+    <meta name="description" content="Latihan soal TIU CPNS Part 35: Penalaran Analitis (meja bundar, posisi bertingkat, perbandingan bertingkat) (20 soal)." />
+    <link rel="stylesheet" href="/styles.css" />
+    <!-- MathJax for mathematical notation -->
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+  </head>
+  <body class="clean-page-layout">
+    <!-- Top Header: Simple & Sleek, Exactly 4 Menus -->
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+
+        <!-- 4 Menus Only: TIU, TWK, TKP, Matematika (Dropdown) -->
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item">
+              <a href="/tiu.html" class="site-nav-link active"><i class="fas fa-brain"></i> TIU</a>
+            </li>
+            <li class="site-nav-item">
+              <a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a>
+            </li>
+            <li class="site-nav-item">
+              <a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a>
+            </li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="site-nav-actions">
+          <button id="themeToggle" class="theme-toggle-btn" aria-label="Ganti Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="content main-quiz-page">
+      <nav class="clean-breadcrumb" aria-label="breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i> Home</a>
+        <span class="breadcrumb-sep">&gt;</span>
+        <a href="/tiu.html">TIU</a>
+        <span class="breadcrumb-sep">&gt;</span>
+        <span class="breadcrumb-current">TIU Part 35</span>
+      </nav>
+
+      <header class="quiz-header">
+        <h1>TIU Part 35: Penalaran Analitis 2</h1>
+        <div class="meta-info">
+          <span class="author"><i class="fas fa-user-edit"></i> Oleh: Tim Guru MathAlpha</span>
+          <span class="last-update"><i class="fas fa-clock"></i> Terakhir diperbarui: 2026</span>
+        </div>
+      </header>
+
+      <!-- TOP ADSENSE -->
+      <div class="clean-adsense-card quiz-top-ad">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+      </div>
+
+      <!-- Quiz Container -->
+      <div class="quiz-container">
+        <!-- Soal 1 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 1:</h3>
+          <p>Enam orang direktur (A, B, C, D, E, F) duduk mengelilingi meja bundar dengan 6 kursi berjarak sama.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>A duduk berhadapan langsung dengan D.</li><li>B duduk di antara A dan C.</li><li>E duduk berhadapan langsung dengan B.</li><li>F duduk di antara E dan A.</li></ul><strong>Siapakah yang duduk berhadapan langsung dengan C?</strong></p>
+          <div class="pilihan">
+            <p>A. F</p>
+            <p>B. A</p>
+            <p>C. B</p>
+            <p>D. C</p>
+            <p>E. D</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. F</b><br /><br /><strong>Pemetaan Kursi Melingkar (6 Kursi):</strong><br />Pasangan berhadapan: A &harr; D, B &harr; E, dan C &harr; F.<br />Urutan melingkar: A &ndash; B &ndash; C &ndash; D &ndash; E &ndash; F.<br />Jadi jawabannya adalah <b>F</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 2 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 2:</h3>
+          <p>Enam mahasiswa (Andi, Budi, Citra, Dewi, Eko, Fani) duduk mengelilingi meja bundar.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Andi duduk berhadapan langsung dengan Dewi.</li><li>Budi duduk di antara Andi dan Citra.</li><li>Eko duduk berhadapan langsung dengan Budi.</li><li>Fani duduk di antara Eko dan Andi.</li></ul><strong>Siapakah yang duduk berhadapan langsung dengan Citra?</strong></p>
+          <div class="pilihan">
+            <p>A. Andi</p>
+            <p>B. Fani</p>
+            <p>C. Budi</p>
+            <p>D. Citra</p>
+            <p>E. Dewi</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. Fani</b><br /><br /><strong>Pemetaan Kursi Melingkar (6 Kursi):</strong><br />Pasangan berhadapan: Andi &harr; Dewi, Budi &harr; Eko, dan Citra &harr; Fani.<br />Urutan melingkar: Andi &ndash; Budi &ndash; Citra &ndash; Dewi &ndash; Eko &ndash; Fani.<br />Jadi jawabannya adalah <b>Fani</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 3 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 3:</h3>
+          <p>Enam peserta diskusi (P, Q, R, S, T, U) duduk di meja melingkar.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>P duduk berhadapan langsung dengan S.</li><li>Q duduk di antara P dan R.</li><li>T duduk berhadapan langsung dengan Q.</li><li>U duduk di antara T dan P.</li></ul><strong>Siapakah yang duduk berhadapan langsung dengan R?</strong></p>
+          <div class="pilihan">
+            <p>A. P</p>
+            <p>B. Q</p>
+            <p>C. U</p>
+            <p>D. R</p>
+            <p>E. S</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. U</b><br /><br /><strong>Pemetaan Kursi Melingkar (6 Kursi):</strong><br />Pasangan berhadapan: P &harr; S, Q &harr; T, dan R &harr; U.<br />Urutan melingkar: P &ndash; Q &ndash; R &ndash; S &ndash; T &ndash; U.<br />Jadi jawabannya adalah <b>U</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 4 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 4:</h3>
+          <p>Enam anggota keluarga (Ayah, Ibu, Kakak, Adik, Paman, Bibi) duduk mengelilingi meja makan bundar.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Ayah duduk berhadapan langsung dengan Adik.</li><li>Ibu duduk di antara Ayah dan Kakak.</li><li>Paman duduk berhadapan langsung dengan Ibu.</li><li>Bibi duduk di antara Paman dan Ayah.</li></ul><strong>Siapakah yang duduk berhadapan langsung dengan Kakak?</strong></p>
+          <div class="pilihan">
+            <p>A. Ayah</p>
+            <p>B. Ibu</p>
+            <p>C. Kakak</p>
+            <p>D. Bibi</p>
+            <p>E. Adik</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. Bibi</b><br /><br /><strong>Pemetaan Kursi Melingkar (6 Kursi):</strong><br />Pasangan berhadapan: Ayah &harr; Adik, Ibu &harr; Paman, dan Kakak &harr; Bibi.<br />Urutan melingkar: Ayah &ndash; Ibu &ndash; Kakak &ndash; Adik &ndash; Paman &ndash; Bibi.<br />Jadi jawabannya adalah <b>Bibi</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 5 -->
+        <div class="soal" data-answer="E">
+          <h3>Soal 5:</h3>
+          <p>Enam perwakilan negara (Jepang, Korea, Tiongkok, India, Thailand, Indonesia) duduk di meja konferensi bundar.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Jepang duduk berhadapan langsung dengan India.</li><li>Korea duduk di antara Jepang dan Tiongkok.</li><li>Thailand duduk berhadapan langsung dengan Korea.</li><li>Indonesia duduk di antara Thailand dan Jepang.</li></ul><strong>Siapakah yang duduk berhadapan langsung dengan Tiongkok?</strong></p>
+          <div class="pilihan">
+            <p>A. Jepang</p>
+            <p>B. Korea</p>
+            <p>C. Tiongkok</p>
+            <p>D. India</p>
+            <p>E. Indonesia</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>E. Indonesia</b><br /><br /><strong>Pemetaan Kursi Melingkar (6 Kursi):</strong><br />Pasangan berhadapan: Jepang &harr; India, Korea &harr; Thailand, dan Tiongkok &harr; Indonesia.<br />Urutan melingkar: Jepang &ndash; Korea &ndash; Tiongkok &ndash; India &ndash; Thailand &ndash; Indonesia.<br />Jadi jawabannya adalah <b>Indonesia</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 6 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 6:</h3>
+          <p>Enam teman (Gita, Hadi, Irma, Joni, Kiki, Lina) duduk mengelilingi api unggun berbentuk lingkaran.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Gita duduk berhadapan langsung dengan Joni.</li><li>Hadi duduk di antara Gita dan Irma.</li><li>Kiki duduk berhadapan langsung dengan Hadi.</li><li>Lina duduk di antara Kiki dan Gita.</li></ul><strong>Siapakah yang duduk berhadapan langsung dengan Irma?</strong></p>
+          <div class="pilihan">
+            <p>A. Lina</p>
+            <p>B. Gita</p>
+            <p>C. Hadi</p>
+            <p>D. Irma</p>
+            <p>E. Joni</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. Lina</b><br /><br /><strong>Pemetaan Kursi Melingkar (6 Kursi):</strong><br />Pasangan berhadapan: Gita &harr; Joni, Hadi &harr; Kiki, dan Irma &harr; Lina.<br />Urutan melingkar: Gita &ndash; Hadi &ndash; Irma &ndash; Joni &ndash; Kiki &ndash; Lina.<br />Jadi jawabannya adalah <b>Lina</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 7 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 7:</h3>
+          <p>Sebuah gedung perkantoran memiliki 5 lantai (Lantai 1 sampai 5 dari bawah ke atas) yang ditempati 5 divisi berbeda: Keuangan, IT, HRD, Pemasaran, dan Hukum.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Divisi IT berada tepat di atas Divisi Keuangan.</li><li>Divisi Hukum berada di lantai paling bawah.</li><li>Divisi HRD tidak bersebelahan dengan Divisi Hukum.</li><li>Divisi Pemasaran berada di antara Keuangan dan HRD.</li></ul><strong>Divisi manakah yang menempati Lantai 4?</strong></p>
+          <div class="pilihan">
+            <p>A. Keuangan</p>
+            <p>B. IT</p>
+            <p>C. HRD</p>
+            <p>D. Pemasaran</p>
+            <p>E. Hukum</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. Pemasaran</b><br /><br />Urutan dari bawah (1–5): Hukum(1), Keuangan(2), IT(3)... tunggu: jika Pemasaran antara Keuangan(2) dan HRD(5) &rarr; Keuangan(2), IT(3), Pemasaran(4), HRD(5)! Semua syarat terpenuhi.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 8 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 8:</h3>
+          <p>Lima buah rumah (Merah, Biru, Hijau, Kuning, Putih) berdiri berjajar dari barat ke timur (posisi 1–5).<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Rumah Kuning berada di paling barat.</li><li>Rumah Biru berada tepat di sebelah timur Rumah Merah.</li><li>Rumah Hijau tidak bersebelahan dengan Rumah Kuning.</li><li>Rumah Putih berada di antara Rumah Biru dan Rumah Hijau.</li></ul><strong>Rumah manakah yang berada di posisi tengah (posisi 3)?</strong></p>
+          <div class="pilihan">
+            <p>A. Kuning</p>
+            <p>B. Merah</p>
+            <p>C. Biru</p>
+            <p>D. Putih</p>
+            <p>E. Hijau</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. Biru</b><br /><br />Urutan dari barat ke timur: Kuning(1), Merah(2), <b>Biru(3)</b>, Putih(4), Hijau(5).
+            </p>
+          </div>
+        </div>
+        <!-- Soal 9 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 9:</h3>
+          <p>Enam siswa (Arif, Bagas, Candra, Doni, Eka, Farhan) memiliki tinggi badan yang berbeda-beda.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Arif lebih tinggi daripada Bagas, tetapi lebih pendek daripada Candra.</li><li>Doni lebih tinggi daripada Candra.</li><li>Eka lebih pendek daripada Bagas, tetapi lebih tinggi daripada Farhan.</li></ul><strong>Siapakah siswa yang memiliki tinggi badan urutan keempat dari yang tertinggi?</strong></p>
+          <div class="pilihan">
+            <p>A. Candra</p>
+            <p>B. Arif</p>
+            <p>C. Bagas</p>
+            <p>D. Eka</p>
+            <p>E. Farhan</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. Bagas</b><br /><br />Urutan tertinggi ke terpendek: Doni(1) &gt; Candra(2) &gt; Arif(3) &gt; <b>Bagas(4)</b> &gt; Eka(5) &gt; Farhan(6).
+            </p>
+          </div>
+        </div>
+        <!-- Soal 10 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 10:</h3>
+          <p>Lima merk ponsel (P, Q, R, S, T) dibandingkan kapasitas baterainya.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Baterai P lebih besar daripada Q, namun lebih kecil daripada R.</li><li>Baterai S lebih besar daripada T, namun lebih kecil daripada Q.</li></ul><strong>Ponsel manakah yang memiliki kapasitas baterai terbesar kedua?</strong></p>
+          <div class="pilihan">
+            <p>A. P</p>
+            <p>B. Q</p>
+            <p>C. R</p>
+            <p>D. S</p>
+            <p>E. T</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. P</b><br /><br />Urutan terbesar: R &gt; <b>P</b> &gt; Q &gt; S &gt; T.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 11 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 11:</h3>
+          <p>Enam pegawai (A, B, C, D, E, F) menerima gaji bulanan yang berbeda.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Gaji A lebih besar daripada B dan C.</li><li>Gaji D lebih besar daripada A, tetapi lebih kecil daripada E.</li><li>Gaji B lebih besar daripada F, dan gaji C lebih kecil daripada F.</li></ul><strong>Siapakah pegawai yang menerima gaji paling kecil?</strong></p>
+          <div class="pilihan">
+            <p>A. A</p>
+            <p>B. B</p>
+            <p>C. C</p>
+            <p>D. E</p>
+            <p>E. F</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. C</b><br /><br />Urutan gaji: E &gt; D &gt; A &gt; B &gt; F &gt; <b>C</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 12 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 12:</h3>
+          <p>Lima cabang toko (Cabang 1 sampai 5) dievaluasi omzet penjualannya bulan ini.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Omzet Cabang 3 lebih tinggi daripada Cabang 1, tetapi lebih rendah daripada Cabang 5.</li><li>Omzet Cabang 2 lebih rendah daripada Cabang 1.</li><li>Omzet Cabang 4 lebih tinggi daripada Cabang 5.</li></ul><strong>Cabang manakah yang menempati peringkat ketiga omzet tertinggi?</strong></p>
+          <div class="pilihan">
+            <p>A. Cabang 1</p>
+            <p>B. Cabang 2</p>
+            <p>C. Cabang 3</p>
+            <p>D. Cabang 4</p>
+            <p>E. Cabang 5</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. Cabang 3</b><br /><br />Urutan omzet: Cabang 4 &gt; Cabang 5 &gt; <b>Cabang 3</b> &gt; Cabang 1 &gt; Cabang 2.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 13 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 13:</h3>
+          <p>Lima peserta ujian (Sari, Tari, Umi, Vera, Wati) memperoleh skor TIU yang berbeda.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Skor Tari lebih tinggi daripada Sari, tetapi lebih rendah daripada Vera.</li><li>Skor Umi lebih tinggi daripada Vera.</li><li>Skor Wati berada tepat di antara Tari dan Sari.</li></ul><strong>Siapakah yang memperoleh skor tertinggi kedua?</strong></p>
+          <div class="pilihan">
+            <p>A. Umi</p>
+            <p>B. Vera</p>
+            <p>C. Tari</p>
+            <p>D. Wati</p>
+            <p>E. Sari</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. Vera</b><br /><br />Urutan skor: Umi &gt; <b>Vera</b> &gt; Tari &gt; Wati &gt; Sari.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 14 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 14:</h3>
+          <p>Empat rak buku bertingkat (Rak 1 paling bawah hingga Rak 4 paling atas) menyimpan 4 jenis buku: Sains, Sejarah, Sastra, dan Seni.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Buku Sastra diletakkan tepat di bawah buku Sains.</li><li>Buku Seni diletakkan di rak paling bawah.</li><li>Buku Sejarah tidak bersebelahan dengan buku Seni.</li></ul><strong>Buku apakah yang berada di Rak 2?</strong></p>
+          <div class="pilihan">
+            <p>A. Sains</p>
+            <p>B. Sejarah</p>
+            <p>C. Sastra</p>
+            <p>D. Seni</p>
+            <p>E. Tidak dapat ditentukan</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. Sastra</b><br /><br />Urutan dari bawah (1–4): Seni(1), <b>Sastra(2)</b>, Sains(3), Sejarah(4).
+            </p>
+          </div>
+        </div>
+        <!-- Soal 15 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 15:</h3>
+          <p>Enam kota (K, L, M, N, O, P) memiliki suhu rata-rata harian yang berbeda.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Kota K lebih dingin daripada Kota L, tetapi lebih hangat daripada Kota M.</li><li>Kota N lebih hangat daripada Kota L.</li><li>Kota O lebih dingin daripada Kota M, tetapi lebih hangat daripada Kota P.</li></ul><strong>Kota manakah yang memiliki suhu terdingin kedua?</strong></p>
+          <div class="pilihan">
+            <p>A. K</p>
+            <p>B. M</p>
+            <p>C. N</p>
+            <p>D. O</p>
+            <p>E. P</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. O</b><br /><br />Urutan terhangat ke terdingin: N &gt; L &gt; K &gt; M &gt; <b>O</b> &gt; P.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 16 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 16:</h3>
+          <p>Enam juri (J1, J2, J3, J4, J5, J6) duduk mengelilingi meja penilaian berbentuk lingkaran.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>J1 duduk berhadapan langsung dengan J4.</li><li>J2 duduk di antara J1 dan J3.</li><li>J5 duduk berhadapan langsung dengan J2.</li><li>J6 duduk di antara J5 dan J1.</li></ul><strong>Siapakah yang duduk berhadapan langsung dengan J6?</strong></p>
+          <div class="pilihan">
+            <p>A. J1</p>
+            <p>B. J2</p>
+            <p>C. J3</p>
+            <p>D. J4</p>
+            <p>E. J5</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. J3</b><br /><br /><strong>Pemetaan Kursi Melingkar (6 Kursi):</strong><br />Pasangan berhadapan: J1 &harr; J4, J2 &harr; J5, dan J3 &harr; J6.<br />Urutan melingkar: J1 &ndash; J2 &ndash; J3 &ndash; J4 &ndash; J5 &ndash; J6.<br />Jadi jawabannya adalah <b>J3</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 17 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 17:</h3>
+          <p>Enam atlet (Raka, Soni, Tono, Udin, Vino, Wawan) duduk melingkar saat jeda pertandingan.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Raka duduk berhadapan langsung dengan Udin.</li><li>Soni duduk di antara Raka dan Tono.</li><li>Vino duduk berhadapan langsung dengan Soni.</li><li>Wawan duduk di antara Vino dan Raka.</li></ul><strong>Siapakah yang duduk berhadapan langsung dengan Wawan?</strong></p>
+          <div class="pilihan">
+            <p>A. Raka</p>
+            <p>B. Tono</p>
+            <p>C. Soni</p>
+            <p>D. Udin</p>
+            <p>E. Vino</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. Tono</b><br /><br /><strong>Pemetaan Kursi Melingkar (6 Kursi):</strong><br />Pasangan berhadapan: Raka &harr; Udin, Soni &harr; Vino, dan Tono &harr; Wawan.<br />Urutan melingkar: Raka &ndash; Soni &ndash; Tono &ndash; Udin &ndash; Vino &ndash; Wawan.<br />Jadi jawabannya adalah <b>Tono</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 18 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 18:</h3>
+          <p>Lima buah paket (A, B, C, D, E) memiliki berat yang berbeda.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Paket C lebih berat daripada A, tetapi lebih ringan daripada D.</li><li>Paket B lebih ringan daripada A.</li><li>Paket E lebih berat daripada D.</li></ul><strong>Paket manakah yang paling ringan kedua?</strong></p>
+          <div class="pilihan">
+            <p>A. A</p>
+            <p>B. B</p>
+            <p>C. C</p>
+            <p>D. D</p>
+            <p>E. E</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. A</b><br /><br />Urutan terberat: E &gt; D &gt; C &gt; <b>A</b> &gt; B.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 19 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 19:</h3>
+          <p>Lima mahasiswa (Dina, Elsa, Fika, Gani, Hani) menyelesaikan ujian dengan durasi berbeda.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Dina selesai lebih cepat daripada Elsa, tetapi lebih lambat daripada Fika.</li><li>Gani selesai lebih cepat daripada Fika.</li><li>Hani selesai lebih lambat daripada Elsa.</li></ul><strong>Siapakah yang selesai pada urutan ketiga tercepat?</strong></p>
+          <div class="pilihan">
+            <p>A. Gani</p>
+            <p>B. Fika</p>
+            <p>C. Dina</p>
+            <p>D. Elsa</p>
+            <p>E. Hani</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. Dina</b><br /><br />Urutan tercepat: Gani(1), Fika(2), <b>Dina(3)</b>, Elsa(4), Hani(5).
+            </p>
+          </div>
+        </div>
+        <!-- Soal 20 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 20:</h3>
+          <p>Lima tingkat apartemen (Lantai 1 sampai 5) dihuni oleh 5 orang: Adi, Beni, Ciko, Dodo, Edi.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Adi tinggal di lantai paling atas.</li><li>Ciko tinggal tepat di bawah Adi.</li><li>Beni tinggal tepat di atas Dodo.</li><li>Edi tinggal di lantai paling bawah.</li></ul><strong>Siapakah yang tinggal di Lantai 3?</strong></p>
+          <div class="pilihan">
+            <p>A. Adi</p>
+            <p>B. Beni</p>
+            <p>C. Ciko</p>
+            <p>D. Dodo</p>
+            <p>E. Edi</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. Beni</b><br /><br />Urutan lantai 1–5: Edi(1), Dodo(2), <b>Beni(3)</b>, Ciko(4), Adi(5).
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- BOTTOM ADSENSE -->
+      <div class="clean-adsense-card quiz-bottom-ad">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+      </div>
+
+      <!-- RELATED TOPICS -->
+      <section class="related-topics-section">
+        <h3 class="related-topics-title"><i class="fas fa-layer-group"></i> Rekomendasi Topik Lainnya</h3>
+        <div class="related-topics-grid">
+          <a href="/tiu/numerik-part-34.html" class="related-topic-card">
+            <h4>TIU Part 34: Penalaran Analitis 1</h4>
+            <span class="topic-meta">20 Soal &bull; Penalaran Analitis</span>
+          </a>
+          <a href="/tiu/numerik-part-36.html" class="related-topic-card">
+            <h4>TIU Part 36: Penalaran Analitis 3</h4>
+            <span class="topic-meta">20 Soal &bull; Penalaran Analitis</span>
+          </a>
+          <a href="/tiu/numerik-part-37.html" class="related-topic-card">
+            <h4>TIU Part 37: Penalaran Analitis 4</h4>
+            <span class="topic-meta">20 Soal &bull; Penalaran Analitis</span>
+          </a>
+          <a href="/tiu/numerik-part-38.html" class="related-topic-card">
+            <h4>TIU Part 38: Penalaran Analitis 5</h4>
+            <span class="topic-meta">20 Soal &bull; Penalaran Analitis</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Clean Modern Footer -->
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika.html">Matematika</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

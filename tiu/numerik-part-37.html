@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TIU Part 37: Penalaran Analitis 4 - MathAlpha</title>
+    <meta name="description" content="Latihan soal HOTS TIU CPNS Part 37: Penalaran Analitis multi-atribut (grid logika dan syarat kompleks) (20 soal)." />
+    <link rel="stylesheet" href="/styles.css" />
+    <!-- MathJax for mathematical notation -->
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+  </head>
+  <body class="clean-page-layout">
+    <!-- Top Header: Simple & Sleek, Exactly 4 Menus -->
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+
+        <!-- 4 Menus Only: TIU, TWK, TKP, Matematika (Dropdown) -->
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item">
+              <a href="/tiu.html" class="site-nav-link active"><i class="fas fa-brain"></i> TIU</a>
+            </li>
+            <li class="site-nav-item">
+              <a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a>
+            </li>
+            <li class="site-nav-item">
+              <a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a>
+            </li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="site-nav-actions">
+          <button id="themeToggle" class="theme-toggle-btn" aria-label="Ganti Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="content main-quiz-page">
+      <nav class="clean-breadcrumb" aria-label="breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i> Home</a>
+        <span class="breadcrumb-sep">&gt;</span>
+        <a href="/tiu.html">TIU</a>
+        <span class="breadcrumb-sep">&gt;</span>
+        <span class="breadcrumb-current">TIU Part 37</span>
+      </nav>
+
+      <header class="quiz-header">
+        <h1>TIU Part 37: Penalaran Analitis 4</h1>
+        <div class="meta-info">
+          <span class="author"><i class="fas fa-user-edit"></i> Oleh: Tim Guru MathAlpha</span>
+          <span class="last-update"><i class="fas fa-clock"></i> Terakhir diperbarui: 2026</span>
+        </div>
+      </header>
+
+      <!-- TOP ADSENSE -->
+      <div class="clean-adsense-card quiz-top-ad">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+      </div>
+
+      <!-- Quiz Container -->
+      <div class="quiz-container">
+        <!-- Soal 1 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 1:</h3>
+          <p>Empat sahabat (Dian, Eka, Fajar, Gita) memiliki profesi dan asal kota yang berbeda.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Dian memiliki profesi Akuntan, tetapi tidak memiliki asal kota Surabaya.</li><li>Pemilik profesi Insinyur memiliki asal kota Surabaya.</li><li>Fajar tidak memiliki profesi Insinyur dan Fajar memiliki asal kota Medan.</li><li>Gita memiliki profesi Dokter dan tidak memiliki asal kota Bandung.</li></ul><strong>Pasangan profesi dan asal kota untuk Gita adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. Dokter dan Makassar</p>
+            <p>B. Dokter dan Bandung</p>
+            <p>C. Akuntan dan Makassar</p>
+            <p>D. Insinyur dan Surabaya</p>
+            <p>E. Guru dan Bandung</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. Dokter dan Makassar</b><br /><br /><strong>Pemetaan Lengkap:</strong><br />&bull; Dian: Akuntan (Bandung)<br />&bull; Eka: Insinyur (Surabaya)<br />&bull; Fajar: Guru (Medan)<br />&bull; Gita: Dokter (Makassar)<br />Jadi Gita adalah <b>Dokter dan Makassar</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 2 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 2:</h3>
+          <p>Empat pegawai (Andi, Bima, Caca, Dodi) menguasai bahasa asing dan cabang olahraga berbeda.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Andi memiliki bahasa Inggris, tetapi tidak memiliki olahraga Renang.</li><li>Pemilik bahasa Jepang memiliki olahraga Renang.</li><li>Caca tidak memiliki bahasa Jepang dan Caca memiliki olahraga Badminton.</li><li>Dodi memiliki bahasa Prancis dan tidak memiliki olahraga Tenis.</li></ul><strong>Pasangan bahasa dan olahraga untuk Andi adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. Inggris dan Renang</p>
+            <p>B. Inggris dan Tenis</p>
+            <p>C. Jepang dan Tenis</p>
+            <p>D. Jerman dan Badminton</p>
+            <p>E. Prancis dan Renang</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. Inggris dan Tenis</b><br /><br /><strong>Pemetaan Lengkap:</strong><br />&bull; Andi: Inggris (Tenis)<br />&bull; Bima: Jepang (Renang)<br />&bull; Caca: Jerman (Badminton)<br />&bull; Dodi: Prancis (Basket)<br />Jadi Andi adalah <b>Inggris dan Tenis</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 3 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 3:</h3>
+          <p>Empat peserta olimpiade (Kiki, Lala, Momo, Nana) meraih medali pada bidang dan tingkat berbeda.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Kiki memiliki bidang Matematika, tetapi tidak memiliki medali Perak.</li><li>Pemilik bidang Fisika memiliki medali Perak.</li><li>Momo tidak memiliki bidang Fisika dan Momo memiliki medali Perunggu.</li><li>Nana memiliki bidang Biologi dan tidak memiliki medali Emas.</li></ul><strong>Pasangan bidang dan medali untuk Momo adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. Kimia dan Harapan</p>
+            <p>B. Biologi dan Perunggu</p>
+            <p>C. Kimia dan Perunggu</p>
+            <p>D. Matematika dan Emas</p>
+            <p>E. Fisika dan Harapan</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. Kimia dan Perunggu</b><br /><br /><strong>Pemetaan Lengkap:</strong><br />&bull; Kiki: Matematika (Emas)<br />&bull; Lala: Fisika (Perak)<br />&bull; Momo: Kimia (Perunggu)<br />&bull; Nana: Biologi (Harapan)<br />Jadi Momo adalah <b>Kimia dan Perunggu</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 4 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 4:</h3>
+          <p>Empat wisatawan (Roni, Sinta, Tono, Udin) mengunjungi destinasi dan menaiki transportasi berbeda.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Roni memiliki destinasi Bali, tetapi tidak memiliki transportasi Kereta.</li><li>Pemilik destinasi Lombok memiliki transportasi Kereta.</li><li>Tono tidak memiliki destinasi Lombok dan Tono memiliki transportasi Kapal.</li><li>Udin memiliki destinasi Labuan Bajo dan tidak memiliki transportasi Pesawat.</li></ul><strong>Pasangan destinasi dan transportasi untuk Sinta adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. Lombok dan Kapal</p>
+            <p>B. Yogyakarta dan Kereta</p>
+            <p>C. Labuan Bajo dan Bus</p>
+            <p>D. Lombok dan Kereta</p>
+            <p>E. Bali dan Kapal</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. Lombok dan Kereta</b><br /><br /><strong>Pemetaan Lengkap:</strong><br />&bull; Roni: Bali (Pesawat)<br />&bull; Sinta: Lombok (Kereta)<br />&bull; Tono: Yogyakarta (Kapal)<br />&bull; Udin: Labuan Bajo (Bus)<br />Jadi Sinta adalah <b>Lombok dan Kereta</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 5 -->
+        <div class="soal" data-answer="E">
+          <h3>Soal 5:</h3>
+          <p>Empat koki (Chef A, Chef B, Chef C, Chef D) ahli dalam masakan dan minuman khas berbeda.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Chef A memiliki masakan Rendang, tetapi tidak memiliki minuman Teh.</li><li>Pemilik masakan Soto memiliki minuman Teh.</li><li>Chef C tidak memiliki masakan Soto dan Chef C memiliki minuman Jus.</li><li>Chef D memiliki masakan Gudeg dan tidak memiliki minuman Kopi.</li></ul><strong>Pasangan masakan dan minuman untuk Chef D adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. Gudeg dan Kopi</p>
+            <p>B. Rendang dan Wedang</p>
+            <p>C. Soto dan Teh</p>
+            <p>D. Sate dan Kopi</p>
+            <p>E. Gudeg dan Wedang</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>E. Gudeg dan Wedang</b><br /><br /><strong>Pemetaan Lengkap:</strong><br />&bull; Chef A: Rendang (Kopi)<br />&bull; Chef B: Soto (Teh)<br />&bull; Chef C: Sate (Jus)<br />&bull; Chef D: Gudeg (Wedang)<br />Jadi Chef D adalah <b>Gudeg dan Wedang</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 6 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 6:</h3>
+          <p>Empat penulis (P1, P2, P3, P4) menerbitkan buku dengan genre dan penerbit berbeda.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>P1 memiliki genre Fiksi, tetapi tidak memiliki penerbit Gramedia.</li><li>Pemilik genre Sejarah memiliki penerbit Gramedia.</li><li>P3 tidak memiliki genre Sejarah dan P3 memiliki penerbit Mizan.</li><li>P4 memiliki genre Biografi dan tidak memiliki penerbit Erlangga.</li></ul><strong>Pasangan genre dan penerbit untuk P1 adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. Fiksi dan Erlangga</p>
+            <p>B. Fiksi dan Gramedia</p>
+            <p>C. Sejarah dan Erlangga</p>
+            <p>D. Sains dan Mizan</p>
+            <p>E. Biografi dan Gramedia</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. Fiksi dan Erlangga</b><br /><br /><strong>Pemetaan Lengkap:</strong><br />&bull; P1: Fiksi (Erlangga)<br />&bull; P2: Sejarah (Gramedia)<br />&bull; P3: Sains (Mizan)<br />&bull; P4: Biografi (Kompas)<br />Jadi P1 adalah <b>Fiksi dan Erlangga</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 7 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 7:</h3>
+          <p>Empat atlet (Raka, Soni, Tari, Uli) bertanding di cabang dan hari berbeda.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Raka memiliki cabang Atletik, tetapi tidak memiliki hari Selasa.</li><li>Pemilik cabang Panahan memiliki hari Selasa.</li><li>Tari tidak memiliki cabang Panahan dan Tari memiliki hari Rabu.</li><li>Uli memiliki cabang Senam dan tidak memiliki hari Senin.</li></ul><strong>Pasangan cabang dan hari untuk Tari adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. Anggar dan Kamis</p>
+            <p>B. Anggar dan Rabu</p>
+            <p>C. Senam dan Rabu</p>
+            <p>D. Atletik dan Senin</p>
+            <p>E. Panahan dan Kamis</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. Anggar dan Rabu</b><br /><br /><strong>Pemetaan Lengkap:</strong><br />&bull; Raka: Atletik (Senin)<br />&bull; Soni: Panahan (Selasa)<br />&bull; Tari: Anggar (Rabu)<br />&bull; Uli: Senam (Kamis)<br />Jadi Tari adalah <b>Anggar dan Rabu</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 8 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 8:</h3>
+          <p>Empat perusahaan (PT A, PT B, PT C, PT D) bergerak di sektor dan kota kantor pusat berbeda.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>PT A memiliki sektor Teknologi, tetapi tidak memiliki kota Semarang.</li><li>Pemilik sektor Pangan memiliki kota Semarang.</li><li>PT C tidak memiliki sektor Pangan dan PT C memiliki kota Denpasar.</li><li>PT D memiliki sektor Keuangan dan tidak memiliki kota Jakarta.</li></ul><strong>Pasangan sektor dan kota untuk PT B adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. Pangan dan Denpasar</p>
+            <p>B. Energi dan Semarang</p>
+            <p>C. Pangan dan Semarang</p>
+            <p>D. Keuangan dan Balikpapan</p>
+            <p>E. Teknologi dan Denpasar</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. Pangan dan Semarang</b><br /><br /><strong>Pemetaan Lengkap:</strong><br />&bull; PT A: Teknologi (Jakarta)<br />&bull; PT B: Pangan (Semarang)<br />&bull; PT C: Energi (Denpasar)<br />&bull; PT D: Keuangan (Balikpapan)<br />Jadi PT B adalah <b>Pangan dan Semarang</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 9 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 9:</h3>
+          <p>Empat mahasiswa (Vino, Wawan, Xena, Yoga) mengambil peminatan dan dosen pembimbing berbeda.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Vino memiliki peminatan Statistika, tetapi tidak memiliki pembimbing Dr. Budi.</li><li>Pemilik peminatan Aktuaria memiliki pembimbing Dr. Budi.</li><li>Xena tidak memiliki peminatan Aktuaria dan Xena memiliki pembimbing Dr. Candra.</li><li>Yoga memiliki peminatan Komputasi dan tidak memiliki pembimbing Dr. Adi.</li></ul><strong>Pasangan peminatan dan pembimbing untuk Yoga adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. Komputasi dan Dr. Adi</p>
+            <p>B. Statistika dan Dr. Dedi</p>
+            <p>C. Aktuaria dan Dr. Budi</p>
+            <p>D. Komputasi dan Dr. Dedi</p>
+            <p>E. Aljabar dan Dr. Adi</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. Komputasi dan Dr. Dedi</b><br /><br /><strong>Pemetaan Lengkap:</strong><br />&bull; Vino: Statistika (Dr. Adi)<br />&bull; Wawan: Aktuaria (Dr. Budi)<br />&bull; Xena: Aljabar (Dr. Candra)<br />&bull; Yoga: Komputasi (Dr. Dedi)<br />Jadi Yoga adalah <b>Komputasi dan Dr. Dedi</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 10 -->
+        <div class="soal" data-answer="E">
+          <h3>Soal 10:</h3>
+          <p>Empat fotografer (F1, F2, F3, F4) menggunakan merek kamera dan lensa favorit berbeda.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>F1 memiliki kamera Canon, tetapi tidak memiliki lensa Tele.</li><li>Pemilik kamera Sony memiliki lensa Tele.</li><li>F3 tidak memiliki kamera Sony dan F3 memiliki lensa Makro.</li><li>F4 memiliki kamera Fujifilm dan tidak memiliki lensa Wide.</li></ul><strong>Pasangan kamera dan lensa untuk F3 adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. Nikon dan Fix</p>
+            <p>B. Fujifilm dan Makro</p>
+            <p>C. Canon dan Wide</p>
+            <p>D. Sony dan Fix</p>
+            <p>E. Nikon dan Makro</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>E. Nikon dan Makro</b><br /><br /><strong>Pemetaan Lengkap:</strong><br />&bull; F1: Canon (Wide)<br />&bull; F2: Sony (Tele)<br />&bull; F3: Nikon (Makro)<br />&bull; F4: Fujifilm (Fix)<br />Jadi F3 adalah <b>Nikon dan Makro</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 11 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 11:</h3>
+          <p>Dalam sebuah bus eksekutif terdapat 2 baris kursi (kiri dan kanan), masing-masing 4 kursi depan ke belakang, ditempati oleh A1, A2, A3, A4, B1, B2, B3, dan B4.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>A1 duduk berpasangan dengan A3.</li><li>A4 duduk tepat di belakang A1.</li><li>B1 duduk di depan A1 dan tepat di belakang A2.</li><li>B3 duduk di depan A3 dan tepat di belakang B4.</li><li>B2 duduk di baris kiri, tepat di belakang A3, serta bersebelahan dengan A4.</li></ul><strong>Urutan tempat duduk pada baris kanan dari depan ke belakang adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. B1&ndash;A2&ndash;A1&ndash;A4</p>
+            <p>B. A2&ndash;A1&ndash;B1&ndash;A4</p>
+            <p>C. A2&ndash;B1&ndash;A1&ndash;A4</p>
+            <p>D. B4&ndash;B3&ndash;A1&ndash;A4</p>
+            <p>E. A2&ndash;B1&ndash;A4&ndash;A1</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. A2&ndash;B1&ndash;A1&ndash;A4</b><br /><br /><strong>Pemetaan Kursi (Depan ke Belakang):</strong><br />Baris Kiri: B4 &ndash; B3 &ndash; A3 &ndash; B2<br />Baris Kanan: A2 &ndash; B1 &ndash; A1 &ndash; A4<br />Karena B2 di baris kiri paling belakang dan bersebelahan dengan A4, maka A4 di baris kanan paling belakang, diikuti A1, B1, dan A2 di depan.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 12 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 12:</h3>
+          <p>Delapan peserta diklat (D1, D2, D3, D4, D5, D6, D7, D8) duduk di 2 baris kursi ruang kelas (kiri dan kanan, 4 kursi depan ke belakang).<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>D1 duduk berpasangan dengan D3.</li><li>D4 duduk tepat di belakang D1.</li><li>D5 duduk di depan D1 dan tepat di belakang D2.</li><li>D7 duduk di depan D3 dan tepat di belakang D8.</li><li>D6 duduk di baris kiri, tepat di belakang D3, serta bersebelahan dengan D4.</li></ul><strong>Urutan tempat duduk pada baris kiri dari depan ke belakang adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. D7&ndash;D8&ndash;D3&ndash;D6</p>
+            <p>B. D8&ndash;D7&ndash;D3&ndash;D6</p>
+            <p>C. D8&ndash;D3&ndash;D7&ndash;D6</p>
+            <p>D. D2&ndash;D5&ndash;D3&ndash;D6</p>
+            <p>E. D8&ndash;D7&ndash;D6&ndash;D3</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. D8&ndash;D7&ndash;D3&ndash;D6</b><br /><br /><strong>Pemetaan Kursi (Depan ke Belakang):</strong><br />Baris Kiri: D8 &ndash; D7 &ndash; D3 &ndash; D6<br />Baris Kanan: D2 &ndash; D5 &ndash; D1 &ndash; D4<br />Karena D6 di baris kiri paling belakang dan bersebelahan dengan D4, maka D4 di baris kanan paling belakang, diikuti D1, D5, dan D2 di depan.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 13 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 13:</h3>
+          <p>Enam kepala bidang (P, Q, R, S, T, U) duduk mengelilingi meja rapat bundar.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>P duduk berhadapan langsung dengan S.</li><li>Q duduk di antara P dan R.</li><li>T duduk berhadapan langsung dengan Q.</li><li>U duduk di antara T dan P.</li></ul><strong>Siapakah yang duduk berhadapan langsung dengan P?</strong></p>
+          <div class="pilihan">
+            <p>A. P</p>
+            <p>B. Q</p>
+            <p>C. R</p>
+            <p>D. S</p>
+            <p>E. T</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. S</b><br /><br /><strong>Pemetaan Kursi Melingkar (6 Kursi):</strong><br />Pasangan berhadapan: P &harr; S, Q &harr; T, dan R &harr; U.<br />Urutan melingkar: P &ndash; Q &ndash; R &ndash; S &ndash; T &ndash; U.<br />Jadi jawabannya adalah <b>S</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 14 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 14:</h3>
+          <p>Enam jadwal praktikum (P1, P2, P3, P4, P5, P6) dilaksanakan Senin sampai Sabtu.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>P6 dijadwalkan pada hari Sabtu.</li><li>P3 dijadwalkan tepat sehari sebelum P4.</li><li>P1 dijadwalkan pada hari Senin.</li><li>P2 dijadwalkan di antara P1 dan P3.</li><li>P5 tidak dijadwalkan pada hari Selasa atau Rabu.</li></ul><strong>Kegiatan yang dijadwalkan pada hari Rabu adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. P3</p>
+            <p>B. P1</p>
+            <p>C. P2</p>
+            <p>D. P4</p>
+            <p>E. P5</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. P3</b><br /><br /><strong>Jadwal Pasti (Senin–Sabtu):</strong><br />Senin: P1, Selasa: P2, Rabu: P3, Kamis: P4, Jumat: P5, Sabtu: P6.<br />Jadi pada hari Rabu dijadwalkan <b>P3</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 15 -->
+        <div class="soal" data-answer="E">
+          <h3>Soal 15:</h3>
+          <p>Lima pelamar CPNS (Nia, Ola, Pia, Qia, Ria) mendapat giliran tes wawancara 1–5.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Pia menempati urutan tepat setelah Nia.</li><li>Ola menempati urutan sebelum Ria, tetapi bukan urutan pertama.</li><li>Qia menempati urutan paling akhir.</li></ul><strong>Siapakah yang menempati urutan keempat?</strong></p>
+          <div class="pilihan">
+            <p>A. Nia</p>
+            <p>B. Pia</p>
+            <p>C. Ola</p>
+            <p>D. Qia</p>
+            <p>E. Ria</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>E. Ria</b><br /><br /><strong>Urutan Pasti (1–5):</strong><br />Nia (1), Pia (2), Ola (3), Ria (4), Qia (5).<br />Jadi urutan keempat adalah <b>Ria</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 16 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 16:</h3>
+          <p>Enam relawan (R1, R2, R3, R4, R5, R6) diseleksi menjadi tim inti beranggotakan 4 orang.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Jika R1 dipilih, maka R2 wajib dipilih.</li><li>R3 dan R4 tidak dapat dipilih secara bersamaan.</li><li>R5 dan R6 tidak dapat dipilih secara bersamaan.</li><li>R1 dan R3 dipastikan terpilih dalam tim.</li><li>Jika R2 dipilih, maka R5 juga harus dipilih.</li></ul><strong>Siapakah dua relawan lain yang pasti terpilih?</strong></p>
+          <div class="pilihan">
+            <p>A. R2 dan R4</p>
+            <p>B. R2 dan R5</p>
+            <p>C. R4 dan R6</p>
+            <p>D. R5 dan R6</p>
+            <p>E. R2 dan R6</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. R2 dan R5</b><br /><br />Karena R1 terpilih &rarr; R2 wajib terpilih &rarr; R5 wajib terpilih. Karena R3 terpilih &rarr; R4 gugur; karena R5 terpilih &rarr; R6 gugur. Jadi dua anggota lainnya adalah <b>R2 dan R5</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 17 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 17:</h3>
+          <p>Tujuh siswa (A, B, C, D, E, F, G) berbaris dalam satu barisan lurus dari depan ke belakang (posisi 1–7).<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>D berada di posisi paling tengah (posisi 4).</li><li>A berada tepat di depan B, dan B tepat di depan D.</li><li>G berada di posisi paling belakang.</li><li>E berada di antara D dan F.</li></ul><strong>Siapakah yang berada di posisi kelima?</strong></p>
+          <div class="pilihan">
+            <p>A. C</p>
+            <p>B. E</p>
+            <p>C. F</p>
+            <p>D. B</p>
+            <p>E. G</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. E</b><br /><br />Posisi 1–7: A(1), B(2), C(3)? Tunggu: A tepat di depan B, B tepat di depan D(4) &rarr; B=3, A=2! Tersisa posisi 1 untuk C, dan posisi 5–6 untuk E dan F, G=7. Karena E di antara D(4) dan F(6), maka posisi 5 = <b>E</b>!
+            </p>
+          </div>
+        </div>
+        <!-- Soal 18 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 18:</h3>
+          <p>Enam kotak bertuliskan huruf K, L, M, N, O, P disusun bertumpuk dari bawah (1) ke atas (6).<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Kotak K berada di paling bawah.</li><li>Kotak M berada tepat di atas Kotak L.</li><li>Kotak P berada di paling atas.</li><li>Kotak O berada di antara M dan P.</li><li>Kotak N berada tepat di atas Kotak K.</li></ul><strong>Kotak manakah yang berada di posisi ke-4 dari bawah?</strong></p>
+          <div class="pilihan">
+            <p>A. L</p>
+            <p>B. M</p>
+            <p>C. N</p>
+            <p>D. O</p>
+            <p>E. P</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. M</b><br /><br />Urutan dari bawah (1–6): K(1), N(2), L(3), <b>M(4)</b>, O(5), P(6).
+            </p>
+          </div>
+        </div>
+        <!-- Soal 19 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 19:</h3>
+          <p>Empat orang (Siti, Tini, Umi, Vina) memiliki umur berbeda: 20, 22, 24, dan 26 tahun.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Siti lebih tua daripada Tini, tetapi lebih muda daripada Umi.</li><li>Vina bukan yang termuda dan bukan yang tertua.</li><li>Umi berumur 26 tahun, dan Vina lebih tua daripada Siti.</li></ul><strong>Berapakah umur Siti?</strong></p>
+          <div class="pilihan">
+            <p>A. 20 tahun</p>
+            <p>B. 22 tahun</p>
+            <p>C. 24 tahun</p>
+            <p>D. 26 tahun</p>
+            <p>E. Tidak dapat ditentukan</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. 22 tahun</b><br /><br />Urutan usia tertua ke termuda: Umi(26) &gt; Vina(24) &gt; <b>Siti(22)</b> &gt; Tini(20).
+            </p>
+          </div>
+        </div>
+        <!-- Soal 20 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 20:</h3>
+          <p>Lima buah gedung (G1, G2, G3, G4, G5) memiliki jumlah lantai berbeda.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>G2 memiliki lantai lebih banyak daripada G1, tetapi lebih sedikit daripada G4.</li><li>G3 memiliki lantai paling sedikit.</li><li>G5 memiliki lantai lebih banyak daripada G4.</li></ul><strong>Gedung manakah yang memiliki jumlah lantai terbanyak ketiga?</strong></p>
+          <div class="pilihan">
+            <p>A. G1</p>
+            <p>B. G2</p>
+            <p>C. G3</p>
+            <p>D. G4</p>
+            <p>E. G5</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. G2</b><br /><br />Urutan terbanyak: G5(1), G4(2), <b>G2(3)</b>, G1(4), G3(5).
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- BOTTOM ADSENSE -->
+      <div class="clean-adsense-card quiz-bottom-ad">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+      </div>
+
+      <!-- RELATED TOPICS -->
+      <section class="related-topics-section">
+        <h3 class="related-topics-title"><i class="fas fa-layer-group"></i> Rekomendasi Topik Lainnya</h3>
+        <div class="related-topics-grid">
+          <a href="/tiu/numerik-part-34.html" class="related-topic-card">
+            <h4>TIU Part 34: Penalaran Analitis 1</h4>
+            <span class="topic-meta">20 Soal &bull; Penalaran Analitis</span>
+          </a>
+          <a href="/tiu/numerik-part-35.html" class="related-topic-card">
+            <h4>TIU Part 35: Penalaran Analitis 2</h4>
+            <span class="topic-meta">20 Soal &bull; Penalaran Analitis</span>
+          </a>
+          <a href="/tiu/numerik-part-36.html" class="related-topic-card">
+            <h4>TIU Part 36: Penalaran Analitis 3</h4>
+            <span class="topic-meta">20 Soal &bull; Penalaran Analitis</span>
+          </a>
+          <a href="/tiu/numerik-part-38.html" class="related-topic-card">
+            <h4>TIU Part 38: Penalaran Analitis 5</h4>
+            <span class="topic-meta">20 Soal &bull; Penalaran Analitis</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Clean Modern Footer -->
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika.html">Matematika</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TIU Part 36: Penalaran Analitis 3 - MathAlpha</title>
+    <meta name="description" content="Latihan soal TIU CPNS Part 36: Penalaran Analitis (pemilihan tim bersyarat, rute, alokasi ruang) (20 soal)." />
+    <link rel="stylesheet" href="/styles.css" />
+    <!-- MathJax for mathematical notation -->
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+  </head>
+  <body class="clean-page-layout">
+    <!-- Top Header: Simple & Sleek, Exactly 4 Menus -->
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+
+        <!-- 4 Menus Only: TIU, TWK, TKP, Matematika (Dropdown) -->
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item">
+              <a href="/tiu.html" class="site-nav-link active"><i class="fas fa-brain"></i> TIU</a>
+            </li>
+            <li class="site-nav-item">
+              <a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a>
+            </li>
+            <li class="site-nav-item">
+              <a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a>
+            </li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="site-nav-actions">
+          <button id="themeToggle" class="theme-toggle-btn" aria-label="Ganti Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="content main-quiz-page">
+      <nav class="clean-breadcrumb" aria-label="breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i> Home</a>
+        <span class="breadcrumb-sep">&gt;</span>
+        <a href="/tiu.html">TIU</a>
+        <span class="breadcrumb-sep">&gt;</span>
+        <span class="breadcrumb-current">TIU Part 36</span>
+      </nav>
+
+      <header class="quiz-header">
+        <h1>TIU Part 36: Penalaran Analitis 3</h1>
+        <div class="meta-info">
+          <span class="author"><i class="fas fa-user-edit"></i> Oleh: Tim Guru MathAlpha</span>
+          <span class="last-update"><i class="fas fa-clock"></i> Terakhir diperbarui: 2026</span>
+        </div>
+      </header>
+
+      <!-- TOP ADSENSE -->
+      <div class="clean-adsense-card quiz-top-ad">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+      </div>
+
+      <!-- Quiz Container -->
+      <div class="quiz-container">
+        <!-- Soal 1 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 1:</h3>
+          <p>Sebuah tim ekspedisi beranggotakan 4 orang dipilih dari 6 kandidat: A, B, C, D, E, dan F.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Jika A dipilih, maka B wajib dipilih.</li><li>C dan D tidak dapat dipilih secara bersamaan.</li><li>E dan F tidak dapat dipilih secara bersamaan.</li><li>A dan C dipastikan terpilih dalam tim.</li><li>Jika B dipilih, maka E juga harus dipilih.</li></ul><strong>Siapakah dua anggota lain yang pasti terpilih?</strong></p>
+          <div class="pilihan">
+            <p>A. B dan E</p>
+            <p>B. B dan D</p>
+            <p>C. D dan F</p>
+            <p>D. E dan F</p>
+            <p>E. B dan F</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. B dan E</b><br /><br />Karena A terpilih &rarr; B wajib terpilih &rarr; E wajib terpilih. Karena C terpilih &rarr; D gugur; karena E terpilih &rarr; F gugur. Jadi dua anggota lainnya adalah <b>B dan E</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 2 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 2:</h3>
+          <p>Panitia lomba memilih 4 dari 6 guru: Pak Andi, Pak Budi, Bu Citra, Bu Dina, Pak Eko, dan Bu Fani.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Jika Pak Andi dipilih, maka Pak Budi wajib dipilih.</li><li>Bu Citra dan Bu Dina tidak dapat dipilih secara bersamaan.</li><li>Pak Eko dan Bu Fani tidak dapat dipilih secara bersamaan.</li><li>Pak Andi dan Bu Citra dipastikan terpilih dalam tim.</li><li>Jika Pak Budi dipilih, maka Pak Eko juga harus dipilih.</li></ul><strong>Siapakah dua guru lainnya yang pasti terpilih?</strong></p>
+          <div class="pilihan">
+            <p>A. Pak Budi dan Bu Dina</p>
+            <p>B. Pak Budi dan Pak Eko</p>
+            <p>C. Bu Dina dan Bu Fani</p>
+            <p>D. Pak Eko dan Bu Fani</p>
+            <p>E. Pak Budi dan Bu Fani</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. Pak Budi dan Pak Eko</b><br /><br />Karena Pak Andi terpilih &rarr; Pak Budi wajib terpilih &rarr; Pak Eko wajib terpilih. Karena Bu Citra terpilih &rarr; Bu Dina gugur; karena Pak Eko terpilih &rarr; Bu Fani gugur. Jadi dua anggota lainnya adalah <b>Pak Budi dan Pak Eko</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 3 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 3:</h3>
+          <p>Tim audit beranggotakan 4 auditor dibentuk dari 6 staf: P, Q, R, S, T, dan U.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Jika P dipilih, maka Q wajib dipilih.</li><li>R dan S tidak dapat dipilih secara bersamaan.</li><li>T dan U tidak dapat dipilih secara bersamaan.</li><li>P dan R dipastikan terpilih dalam tim.</li><li>Jika Q dipilih, maka T juga harus dipilih.</li></ul><strong>Siapakah dua auditor lain yang pasti bergabung?</strong></p>
+          <div class="pilihan">
+            <p>A. Q dan S</p>
+            <p>B. S dan U</p>
+            <p>C. Q dan T</p>
+            <p>D. T dan U</p>
+            <p>E. Q dan U</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. Q dan T</b><br /><br />Karena P terpilih &rarr; Q wajib terpilih &rarr; T wajib terpilih. Karena R terpilih &rarr; S gugur; karena T terpilih &rarr; U gugur. Jadi dua anggota lainnya adalah <b>Q dan T</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 4 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 4:</h3>
+          <p>Dari 6 mahasiswa (K, L, M, N, O, P), akan dipilih 4 orang untuk mengikuti konferensi internasional.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Jika K dipilih, maka L wajib dipilih.</li><li>M dan N tidak dapat dipilih secara bersamaan.</li><li>O dan P tidak dapat dipilih secara bersamaan.</li><li>K dan M dipastikan terpilih dalam tim.</li><li>Jika L dipilih, maka O juga harus dipilih.</li></ul><strong>Siapakah dua mahasiswa lain yang pasti berangkat?</strong></p>
+          <div class="pilihan">
+            <p>A. L dan N</p>
+            <p>B. N dan P</p>
+            <p>C. O dan P</p>
+            <p>D. L dan O</p>
+            <p>E. L dan P</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. L dan O</b><br /><br />Karena K terpilih &rarr; L wajib terpilih &rarr; O wajib terpilih. Karena M terpilih &rarr; N gugur; karena O terpilih &rarr; P gugur. Jadi dua anggota lainnya adalah <b>L dan O</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 5 -->
+        <div class="soal" data-answer="E">
+          <h3>Soal 5:</h3>
+          <p>Sebuah proyek IT membutuhkan 4 pengembang dari 6 kandidat: Raka, Sinta, Tono, Uli, Vino, dan Wulan.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Jika Raka dipilih, maka Sinta wajib dipilih.</li><li>Tono dan Uli tidak dapat dipilih secara bersamaan.</li><li>Vino dan Wulan tidak dapat dipilih secara bersamaan.</li><li>Raka dan Tono dipastikan terpilih dalam tim.</li><li>Jika Sinta dipilih, maka Vino juga harus dipilih.</li></ul><strong>Siapakah dua pengembang lain yang pasti terpilih?</strong></p>
+          <div class="pilihan">
+            <p>A. Sinta dan Uli</p>
+            <p>B. Uli dan Wulan</p>
+            <p>C. Vino dan Wulan</p>
+            <p>D. Sinta dan Wulan</p>
+            <p>E. Sinta dan Vino</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>E. Sinta dan Vino</b><br /><br />Karena Raka terpilih &rarr; Sinta wajib terpilih &rarr; Vino wajib terpilih. Karena Tono terpilih &rarr; Uli gugur; karena Vino terpilih &rarr; Wulan gugur. Jadi dua anggota lainnya adalah <b>Sinta dan Vino</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 6 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 6:</h3>
+          <p>Seorang kurir harus mengantarkan paket ke enam titik (P, Q, R, S, T, U) secara berurutan.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Titik P harus dikunjungi sebelum Q.</li><li>Titik R harus dikunjungi tepat setelah Q.</li><li>Titik T harus dikunjungi sebelum P.</li><li>Titik S dikunjungi paling akhir, dan U di antara R dan S.</li></ul><strong>Titik manakah yang dikunjungi pada urutan keempat?</strong></p>
+          <div class="pilihan">
+            <p>A. P</p>
+            <p>B. Q</p>
+            <p>C. R</p>
+            <p>D. U</p>
+            <p>E. T</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. R</b><br /><br />Urutan pasti: T(1) &ndash; P(2) &ndash; Q(3) &ndash; <b>R(4)</b> &ndash; U(5) &ndash; S(6).
+            </p>
+          </div>
+        </div>
+        <!-- Soal 7 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 7:</h3>
+          <p>Jalur penerbangan antarpulau hanya melayani rute satu arah sebagai berikut:<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Dari Kota A hanya bisa terbang ke Kota B atau C.</li><li>Dari Kota B hanya bisa terbang ke Kota D.</li><li>Dari Kota C hanya bisa terbang ke Kota E.</li><li>Dari Kota D dan E hanya bisa terbang ke Kota F.</li></ul><strong>Jika seorang penumpang berangkat dari A dan ingin singgah di C, rute pasti menuju F adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. A &ndash; B &ndash; D &ndash; F</p>
+            <p>B. A &ndash; C &ndash; D &ndash; F</p>
+            <p>C. A &ndash; C &ndash; E &ndash; F</p>
+            <p>D. A &ndash; B &ndash; E &ndash; F</p>
+            <p>E. A &ndash; C &ndash; B &ndash; F</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. A &ndash; C &ndash; E &ndash; F</b><br /><br />Dari A ke C, dari C hanya ke E, dari E hanya ke F &rarr; <b>A &ndash; C &ndash; E &ndash; F</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 8 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 8:</h3>
+          <p>Tiga ruangan (Ruang 1, Ruang 2, Ruang 3) masing-masing digunakan untuk satu pelatihan berbeda: Akuntansi, Bahasa, dan Komputer.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Jika Akuntansi di Ruang 1, maka Komputer di Ruang 3.</li><li>Bahasa dilaksanakan di Ruang 2 atau Ruang 3.</li><li>Akuntansi dilaksanakan di Ruang 1.</li></ul><strong>Pelatihan apakah yang dilaksanakan di Ruang 2?</strong></p>
+          <div class="pilihan">
+            <p>A. Akuntansi</p>
+            <p>B. Bahasa</p>
+            <p>C. Komputer</p>
+            <p>D. Akuntansi atau Komputer</p>
+            <p>E. Tidak dapat ditentukan</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. Bahasa</b><br /><br />Akuntansi = Ruang 1 &rarr; Komputer = Ruang 3. Tersisa Ruang 2 yang pasti diisi oleh <b>Bahasa</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 9 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 9:</h3>
+          <p>Lima mata pelajaran (Matematika, Fisika, Kimia, Biologi, Ekonomi) dipilih oleh 3 siswa: Andi, Budi, Citra. Setiap siswa memilih tepat 2 mata pelajaran.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Andi memilih Matematika dan Kimia.</li><li>Budi memilih Ekonomi dan Fisika.</li><li>Biologi harus dipilih oleh minimal satu siswa.</li><li>Kimia dipilih oleh Andi dan Citra.</li></ul><strong>Dua mata pelajaran yang dipilih oleh Citra adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. Kimia dan Matematika</p>
+            <p>B. Kimia dan Biologi</p>
+            <p>C. Fisika dan Biologi</p>
+            <p>D. Ekonomi dan Biologi</p>
+            <p>E. Matematika dan Ekonomi</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. Kimia dan Biologi</b><br /><br />Andi = Matematika &amp; Kimia; Budi = Ekonomi &amp; Fisika. Agar Biologi dipilih minimal satu siswa, Citra wajib memilih <b>Kimia dan Biologi</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 10 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 10:</h3>
+          <p>Sebuah kelompok belajar terdiri dari 4 siswa yang dipilih dari A, B, C, D, E.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Jika A dipilih, maka B harus dipilih.</li><li>C dan D tidak boleh dipilih bersamaan.</li><li>E wajib dipilih.</li><li>A dan C terpilih dalam kelompok.</li></ul><strong>Siapakah siswa yang PASTI tidak terpilih dalam kelompok tersebut?</strong></p>
+          <div class="pilihan">
+            <p>A. A</p>
+            <p>B. B</p>
+            <p>C. D</p>
+            <p>D. E</p>
+            <p>E. Semua terpilih</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. D</b><br /><br />Karena C terpilih dan C &amp; D tidak boleh bersamaan, maka <b>D</b> pasti tidak terpilih.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 11 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 11:</h3>
+          <p>Lima jenis buah (Apel, Jeruk, Mangga, Pir, Salak) diletakkan dalam 5 keranjang berjajar dari kiri ke kanan.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Apel tidak boleh di ujung.</li><li>Jeruk tepat di sebelah kiri Mangga.</li><li>Pir berada di ujung paling kanan.</li><li>Salak berada di ujung paling kiri.</li></ul><strong>Buah apakah yang berada di keranjang kedua dari kiri?</strong></p>
+          <div class="pilihan">
+            <p>A. Apel</p>
+            <p>B. Jeruk</p>
+            <p>C. Mangga</p>
+            <p>D. Pir</p>
+            <p>E. Salak</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. Apel</b><br /><br />Ujung kiri = Salak(1), ujung kanan = Pir(5). Pasangan Jeruk-Mangga berurutan dan Apel bukan ujung &rarr; Salak(1), <b>Apel(2)</b>, Jeruk(3), Mangga(4), Pir(5).
+            </p>
+          </div>
+        </div>
+        <!-- Soal 12 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 12:</h3>
+          <p>Empat mobil (Sedan, SUV, MPV, Hatchback) diparkir di 4 slot berurutan 1–4.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>SUV diparkir di slot 1 atau 4.</li><li>MPV diparkir tepat di sebelah kiri Hatchback.</li><li>Sedan diparkir di slot 1.</li></ul><strong>Di slot nomor berapakah MPV diparkir?</strong></p>
+          <div class="pilihan">
+            <p>A. Slot 1</p>
+            <p>B. Slot 2</p>
+            <p>C. Slot 3</p>
+            <p>D. Slot 4</p>
+            <p>E. Slot 2 atau 3</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. Slot 2</b><br /><br />Sedan = 1 &rarr; SUV = 4. Pasangan MPV-Hatchback berurutan mengisi slot 2 dan 3, jadi MPV = <b>Slot 2</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 13 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 13:</h3>
+          <p>Dalam sebuah rapat, 5 pembicara (P, Q, R, S, T) berbicara bergantian.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>P berbicara sebelum Q dan R.</li><li>S berbicara tepat setelah T.</li><li>T berbicara paling pertama.</li></ul><strong>Siapakah yang berbicara di urutan ketiga?</strong></p>
+          <div class="pilihan">
+            <p>A. P</p>
+            <p>B. Q</p>
+            <p>C. R</p>
+            <p>D. S</p>
+            <p>E. T</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. P</b><br /><br />Urutan: T(1), S(2), <b>P(3)</b>, lalu Q dan R di 4–5.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 14 -->
+        <div class="soal" data-answer="E">
+          <h3>Soal 14:</h3>
+          <p>Enam kotak (1 sampai 6) berisi masing-masing satu warna: Merah, Biru, Hijau, Kuning, Ungu, Putih.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Kotak 1 berisi Merah.</li><li>Biru berada di kotak bernomor genap lebih besar dari 4.</li><li>Hijau berada tepat di antara Merah dan Kuning.</li></ul><strong>Kotak nomor berapakah yang berisi warna Biru?</strong></p>
+          <div class="pilihan">
+            <p>A. Kotak 2</p>
+            <p>B. Kotak 3</p>
+            <p>C. Kotak 4</p>
+            <p>D. Kotak 5</p>
+            <p>E. Kotak 6</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>E. Kotak 6</b><br /><br />Satu-satunya nomor genap lebih besar dari 4 pada 1–6 adalah <b>Kotak 6</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 15 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 15:</h3>
+          <p>Empat pekerja (W, X, Y, Z) mendapat tugas shift Pagi atau Malam (masing-masing 2 orang per shift).<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>W dan X tidak satu shift.</li><li>Y bertugas pada shift Malam.</li><li>W bertugas pada shift Pagi.</li></ul><strong>Siapakah yang bertugas satu shift dengan W pada shift Pagi?</strong></p>
+          <div class="pilihan">
+            <p>A. X</p>
+            <p>B. Y</p>
+            <p>C. Z</p>
+            <p>D. X atau Z</p>
+            <p>E. Tidak dapat ditentukan</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. Z</b><br /><br />W = Pagi &rarr; X = Malam. Y = Malam. Jadi shift Pagi diisi W dan <b>Z</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 16 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 16:</h3>
+          <p>Lima kota (A, B, C, D, E) dihubungkan jalan satu arah.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Dari A dapat menuju B atau C.</li><li>Dari B hanya dapat menuju D.</li><li>Dari C dapat menuju D atau E.</li><li>Dari D hanya dapat menuju E.</li></ul><strong>Jika pengendara dari A ingin menuju E tanpa melewati D, rute yang harus ditempuh adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. A &ndash; B &ndash; D &ndash; E</p>
+            <p>B. A &ndash; C &ndash; D &ndash; E</p>
+            <p>C. A &ndash; C &ndash; E</p>
+            <p>D. A &ndash; B &ndash; E</p>
+            <p>E. A &ndash; D &ndash; E</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. A &ndash; C &ndash; E</b><br /><br />Satu-satunya jalur ke E tanpa melewati D adalah <b>A &ndash; C &ndash; E</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 17 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 17:</h3>
+          <p>Tiga anak (Bobi, Ciko, Dodi) masing-masing memelihara 1 hewan berbeda: Kucing, Anjing, Kelinci.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Bobi alergi bulu kucing dan kelinci.</li><li>Ciko tidak memelihara kelinci.</li></ul><strong>Hewan apakah yang dipelihara oleh Dodi?</strong></p>
+          <div class="pilihan">
+            <p>A. Kucing</p>
+            <p>B. Anjing</p>
+            <p>C. Kelinci</p>
+            <p>D. Kucing atau Kelinci</p>
+            <p>E. Tidak dapat ditentukan</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. Kelinci</b><br /><br />Bobi = Anjing. Ciko = Kucing. Jadi Dodi = <b>Kelinci</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 18 -->
+        <div class="soal" data-answer="E">
+          <h3>Soal 18:</h3>
+          <p>Lima peserta (K, L, M, N, O) mengikuti lomba catur.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>K mengalahkan L dan M.</li><li>N kalah dari M.</li><li>O mengalahkan K.</li></ul><strong>Siapakah peserta yang menempati peringkat pertama (tidak terkalahkan)?</strong></p>
+          <div class="pilihan">
+            <p>A. K</p>
+            <p>B. L</p>
+            <p>C. M</p>
+            <p>D. N</p>
+            <p>E. O</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>E. O</b><br /><br />O mengalahkan K, K mengalahkan L &amp; M, M mengalahkan N &rarr; <b>O</b> juara pertama.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 19 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 19:</h3>
+          <p>Empat paket wisata (P1, P2, P3, P4) ditawarkan dengan syarat:<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Jika memilih P1, wajib memilih P2.</li><li>P2 dan P3 tidak boleh dipilih bersamaan.</li><li>Jika memilih P4, tidak boleh memilih P3.</li></ul><strong>Jika seorang wisatawan memilih P1 dan P4, paket mana lagi yang WAJIB ia pilih?</strong></p>
+          <div class="pilihan">
+            <p>A. P2</p>
+            <p>B. P3</p>
+            <p>C. P2 dan P3</p>
+            <p>D. Tidak ada</p>
+            <p>E. P4 saja</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. P2</b><br /><br />Memilih P1 mewajibkan memilih <b>P2</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 20 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 20:</h3>
+          <p>Enam mahasiswa (A, B, C, D, E, F) dibagi menjadi 2 kelompok beranggotakan masing-masing 3 orang (Kelompok 1 dan Kelompok 2).<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>A dan B harus berada di kelompok yang sama.</li><li>C berada di Kelompok 2.</li><li>D berada di Kelompok 1.</li><li>F berada di Kelompok 2.</li></ul><strong>Jika Kelompok 2 sudah beranggotakan C dan F, di kelompok manakah A dan B berada?</strong></p>
+          <div class="pilihan">
+            <p>A. Kelompok 1</p>
+            <p>B. Kelompok 2</p>
+            <p>C. A di Kelompok 1, B di Kelompok 2</p>
+            <p>D. A di Kelompok 2, B di Kelompok 1</p>
+            <p>E. Tidak dapat ditentukan</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. Kelompok 1</b><br /><br />Kelompok 2 sudah berisi 2 orang (C dan F), sisa 1 kursi lagi sehingga tidak cukup untuk pasangan A &amp; B. Jadi A dan B pasti di <b>Kelompok 1</b>.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- BOTTOM ADSENSE -->
+      <div class="clean-adsense-card quiz-bottom-ad">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+      </div>
+
+      <!-- RELATED TOPICS -->
+      <section class="related-topics-section">
+        <h3 class="related-topics-title"><i class="fas fa-layer-group"></i> Rekomendasi Topik Lainnya</h3>
+        <div class="related-topics-grid">
+          <a href="/tiu/numerik-part-34.html" class="related-topic-card">
+            <h4>TIU Part 34: Penalaran Analitis 1</h4>
+            <span class="topic-meta">20 Soal &bull; Penalaran Analitis</span>
+          </a>
+          <a href="/tiu/numerik-part-35.html" class="related-topic-card">
+            <h4>TIU Part 35: Penalaran Analitis 2</h4>
+            <span class="topic-meta">20 Soal &bull; Penalaran Analitis</span>
+          </a>
+          <a href="/tiu/numerik-part-37.html" class="related-topic-card">
+            <h4>TIU Part 37: Penalaran Analitis 4</h4>
+            <span class="topic-meta">20 Soal &bull; Penalaran Analitis</span>
+          </a>
+          <a href="/tiu/numerik-part-38.html" class="related-topic-card">
+            <h4>TIU Part 38: Penalaran Analitis 5</h4>
+            <span class="topic-meta">20 Soal &bull; Penalaran Analitis</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Clean Modern Footer -->
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika.html">Matematika</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

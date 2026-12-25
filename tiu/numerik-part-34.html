@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TIU Part 34: Penalaran Analitis 1 - MathAlpha</title>
+    <meta name="description" content="Latihan soal TIU CPNS Part 34: Penalaran Analitis (posisi duduk bus 2 baris, urutan linear, jadwal) (20 soal)." />
+    <link rel="stylesheet" href="/styles.css" />
+    <!-- MathJax for mathematical notation -->
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+  </head>
+  <body class="clean-page-layout">
+    <!-- Top Header: Simple & Sleek, Exactly 4 Menus -->
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+
+        <!-- 4 Menus Only: TIU, TWK, TKP, Matematika (Dropdown) -->
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item">
+              <a href="/tiu.html" class="site-nav-link active"><i class="fas fa-brain"></i> TIU</a>
+            </li>
+            <li class="site-nav-item">
+              <a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a>
+            </li>
+            <li class="site-nav-item">
+              <a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a>
+            </li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="site-nav-actions">
+          <button id="themeToggle" class="theme-toggle-btn" aria-label="Ganti Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="content main-quiz-page">
+      <nav class="clean-breadcrumb" aria-label="breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i> Home</a>
+        <span class="breadcrumb-sep">&gt;</span>
+        <a href="/tiu.html">TIU</a>
+        <span class="breadcrumb-sep">&gt;</span>
+        <span class="breadcrumb-current">TIU Part 34</span>
+      </nav>
+
+      <header class="quiz-header">
+        <h1>TIU Part 34: Penalaran Analitis 1</h1>
+        <div class="meta-info">
+          <span class="author"><i class="fas fa-user-edit"></i> Oleh: Tim Guru MathAlpha</span>
+          <span class="last-update"><i class="fas fa-clock"></i> Terakhir diperbarui: 2026</span>
+        </div>
+      </header>
+
+      <!-- TOP ADSENSE -->
+      <div class="clean-adsense-card quiz-top-ad">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+      </div>
+
+      <!-- Quiz Container -->
+      <div class="quiz-container">
+        <!-- Soal 1 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 1:</h3>
+          <p>Dalam sebuah bus terdapat dua baris kursi, yaitu baris kiri dan baris kanan. Masing-masing baris terdiri atas empat kursi berurutan dari depan ke belakang. Delapan penumpang, yaitu A, B, C, D, E, F, G, dan H menempati seluruh kursi dengan ketentuan berikut.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>A duduk berpasangan dengan C.</li><li>D duduk tepat di belakang A.</li><li>E duduk di depan A dan tepat di belakang B.</li><li>G duduk di depan C dan tepat di belakang H.</li><li>F duduk di baris kiri, tepat di belakang C, serta bersebelahan dengan D.</li></ul><strong>Urutan tempat duduk pada baris kanan dari depan ke belakang adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. B&ndash;E&ndash;A&ndash;D</p>
+            <p>B. E&ndash;B&ndash;A&ndash;D</p>
+            <p>C. B&ndash;A&ndash;E&ndash;D</p>
+            <p>D. H&ndash;G&ndash;A&ndash;D</p>
+            <p>E. B&ndash;E&ndash;D&ndash;A</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. B&ndash;E&ndash;A&ndash;D</b><br /><br /><strong>Pemetaan Kursi (Depan ke Belakang):</strong><br />Baris Kiri: H &ndash; G &ndash; C &ndash; F<br />Baris Kanan: B &ndash; E &ndash; A &ndash; D<br />Karena F di baris kiri paling belakang dan bersebelahan dengan D, maka D di baris kanan paling belakang, diikuti A, E, dan B di depan.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 2 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 2:</h3>
+          <p>Sebuah minibus wisata memiliki baris kursi kiri dan baris kursi kanan, masing-masing 4 kursi berurutan dari depan ke belakang, ditempati oleh K, L, M, N, O, P, Q, dan R.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>K duduk berpasangan dengan M.</li><li>N duduk tepat di belakang K.</li><li>O duduk di depan K dan tepat di belakang L.</li><li>Q duduk di depan M dan tepat di belakang R.</li><li>P duduk di baris kiri, tepat di belakang M, serta bersebelahan dengan N.</li></ul><strong>Urutan tempat duduk pada baris kiri dari depan ke belakang adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. Q&ndash;R&ndash;M&ndash;P</p>
+            <p>B. R&ndash;Q&ndash;M&ndash;P</p>
+            <p>C. R&ndash;M&ndash;Q&ndash;P</p>
+            <p>D. L&ndash;O&ndash;M&ndash;P</p>
+            <p>E. R&ndash;Q&ndash;P&ndash;M</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. R&ndash;Q&ndash;M&ndash;P</b><br /><br /><strong>Pemetaan Kursi (Depan ke Belakang):</strong><br />Baris Kiri: R &ndash; Q &ndash; M &ndash; P<br />Baris Kanan: L &ndash; O &ndash; K &ndash; N<br />Karena P di baris kiri paling belakang dan bersebelahan dengan N, maka N di baris kanan paling belakang, diikuti K, O, dan L di depan.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 3 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 3:</h3>
+          <p>Dalam sebuah gerbong kereta eksekutif terdapat dua baris kursi (kiri dan kanan), masing-masing berisi 4 kursi dari depan ke belakang, ditempati oleh P, Q, R, S, T, U, V, dan W.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>P duduk berpasangan dengan R.</li><li>S duduk tepat di belakang P.</li><li>T duduk di depan P dan tepat di belakang Q.</li><li>V duduk di depan R dan tepat di belakang W.</li><li>U duduk di baris kiri, tepat di belakang R, serta bersebelahan dengan S.</li></ul><strong>Urutan tempat duduk pada baris kanan dari depan ke belakang adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. T&ndash;Q&ndash;P&ndash;S</p>
+            <p>B. Q&ndash;P&ndash;T&ndash;S</p>
+            <p>C. Q&ndash;T&ndash;P&ndash;S</p>
+            <p>D. W&ndash;V&ndash;P&ndash;S</p>
+            <p>E. Q&ndash;T&ndash;S&ndash;P</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. Q&ndash;T&ndash;P&ndash;S</b><br /><br /><strong>Pemetaan Kursi (Depan ke Belakang):</strong><br />Baris Kiri: W &ndash; V &ndash; R &ndash; U<br />Baris Kanan: Q &ndash; T &ndash; P &ndash; S<br />Karena U di baris kiri paling belakang dan bersebelahan dengan S, maka S di baris kanan paling belakang, diikuti P, T, dan Q di depan.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 4 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 4:</h3>
+          <p>Delapan peserta seminar (Alya, Bima, Cici, Dani, Eka, Fajar, Gita, Hadi) duduk di dua baris kursi (kiri dan kanan), masing-masing 4 kursi dari depan ke belakang.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Alya duduk berpasangan dengan Cici.</li><li>Dani duduk tepat di belakang Alya.</li><li>Eka duduk di depan Alya dan tepat di belakang Bima.</li><li>Gita duduk di depan Cici dan tepat di belakang Hadi.</li><li>Fajar duduk di baris kiri, tepat di belakang Cici, serta bersebelahan dengan Dani.</li></ul><strong>Urutan tempat duduk pada baris kiri dari depan ke belakang adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. Gita&ndash;Hadi&ndash;Cici&ndash;Fajar</p>
+            <p>B. Hadi&ndash;Cici&ndash;Gita&ndash;Fajar</p>
+            <p>C. Bima&ndash;Eka&ndash;Cici&ndash;Fajar</p>
+            <p>D. Hadi&ndash;Gita&ndash;Cici&ndash;Fajar</p>
+            <p>E. Hadi&ndash;Gita&ndash;Fajar&ndash;Cici</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. Hadi&ndash;Gita&ndash;Cici&ndash;Fajar</b><br /><br /><strong>Pemetaan Kursi (Depan ke Belakang):</strong><br />Baris Kiri: Hadi &ndash; Gita &ndash; Cici &ndash; Fajar<br />Baris Kanan: Bima &ndash; Eka &ndash; Alya &ndash; Dani<br />Karena Fajar di baris kiri paling belakang dan bersebelahan dengan Dani, maka Dani di baris kanan paling belakang, diikuti Alya, Eka, dan Bima di depan.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 5 -->
+        <div class="soal" data-answer="E">
+          <h3>Soal 5:</h3>
+          <p>Sebuah perahu wisata memiliki dua deret bangku (kiri dan kanan), masing-masing 4 bangku dari depan ke belakang, ditempati oleh 1, 2, 3, 4, 5, 6, 7, dan 8.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>1 duduk berpasangan dengan 3.</li><li>4 duduk tepat di belakang 1.</li><li>5 duduk di depan 1 dan tepat di belakang 2.</li><li>7 duduk di depan 3 dan tepat di belakang 8.</li><li>6 duduk di baris kiri, tepat di belakang 3, serta bersebelahan dengan 4.</li></ul><strong>Urutan tempat duduk pada baris kanan dari depan ke belakang adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. 5&ndash;2&ndash;1&ndash;4</p>
+            <p>B. 2&ndash;1&ndash;5&ndash;4</p>
+            <p>C. 8&ndash;7&ndash;1&ndash;4</p>
+            <p>D. 2&ndash;5&ndash;4&ndash;1</p>
+            <p>E. 2&ndash;5&ndash;1&ndash;4</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>E. 2&ndash;5&ndash;1&ndash;4</b><br /><br /><strong>Pemetaan Kursi (Depan ke Belakang):</strong><br />Baris Kiri: 8 &ndash; 7 &ndash; 3 &ndash; 6<br />Baris Kanan: 2 &ndash; 5 &ndash; 1 &ndash; 4<br />Karena 6 di baris kiri paling belakang dan bersebelahan dengan 4, maka 4 di baris kanan paling belakang, diikuti 1, 5, dan 2 di depan.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 6 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 6:</h3>
+          <p>Lima pelamar kerja (Andi, Budi, Citra, Dina, Eko) dipanggil wawancara berurutan dari nomor 1 sampai 5.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Citra menempati urutan tepat setelah Andi.</li><li>Budi menempati urutan sebelum Eko, tetapi bukan urutan pertama.</li><li>Dina menempati urutan paling akhir.</li></ul><strong>Siapakah yang menempati urutan ketiga?</strong></p>
+          <div class="pilihan">
+            <p>A. Budi</p>
+            <p>B. Andi</p>
+            <p>C. Citra</p>
+            <p>D. Eko</p>
+            <p>E. Dina</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. Budi</b><br /><br /><strong>Urutan Pasti (1–5):</strong><br />Andi (1), Citra (2), Budi (3), Eko (4), Dina (5).<br />Jadi urutan ketiga adalah <b>Budi</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 7 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 7:</h3>
+          <p>Lima pembicara seminar (Fadil, Gina, Hendra, Intan, Joko) tampil bergantian dari sesi 1 sampai 5.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Hendra menempati urutan tepat setelah Fadil.</li><li>Gina menempati urutan sebelum Joko, tetapi bukan urutan pertama.</li><li>Intan menempati urutan paling akhir.</li></ul><strong>Siapakah yang menempati urutan pertama?</strong></p>
+          <div class="pilihan">
+            <p>A. Hendra</p>
+            <p>B. Fadil</p>
+            <p>C. Gina</p>
+            <p>D. Joko</p>
+            <p>E. Intan</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. Fadil</b><br /><br /><strong>Urutan Pasti (1–5):</strong><br />Fadil (1), Hendra (2), Gina (3), Joko (4), Intan (5).<br />Jadi urutan pertama adalah <b>Fadil</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 8 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 8:</h3>
+          <p>Lima kendaraan (Bus, Truk, Sedan, Pikap, Van) melewati gerbang tol satu per satu dari ke-1 sampai ke-5.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Sedan menempati urutan tepat setelah Bus.</li><li>Truk menempati urutan sebelum Van, tetapi bukan urutan pertama.</li><li>Pikap menempati urutan paling akhir.</li></ul><strong>Siapakah yang menempati urutan keempat?</strong></p>
+          <div class="pilihan">
+            <p>A. Bus</p>
+            <p>B. Sedan</p>
+            <p>C. Van</p>
+            <p>D. Truk</p>
+            <p>E. Pikap</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. Van</b><br /><br /><strong>Urutan Pasti (1–5):</strong><br />Bus (1), Sedan (2), Truk (3), Van (4), Pikap (5).<br />Jadi urutan keempat adalah <b>Van</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 9 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 9:</h3>
+          <p>Lima berkas proyek (P, Q, R, S, T) diperiksa secara berurutan dari urutan ke-1 sampai ke-5.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>R menempati urutan tepat setelah P.</li><li>Q menempati urutan sebelum T, tetapi bukan urutan pertama.</li><li>S menempati urutan paling akhir.</li></ul><strong>Siapakah yang menempati urutan kedua?</strong></p>
+          <div class="pilihan">
+            <p>A. P</p>
+            <p>B. Q</p>
+            <p>C. T</p>
+            <p>D. R</p>
+            <p>E. S</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. R</b><br /><br /><strong>Urutan Pasti (1–5):</strong><br />P (1), R (2), Q (3), T (4), S (5).<br />Jadi urutan kedua adalah <b>R</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 10 -->
+        <div class="soal" data-answer="E">
+          <h3>Soal 10:</h3>
+          <p>Lima atlet renang (Kiki, Lala, Momo, Nana, Oki) mencapai garis finis dari posisi ke-1 sampai ke-5.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Momo menempati urutan tepat setelah Kiki.</li><li>Lala menempati urutan sebelum Oki, tetapi bukan urutan pertama.</li><li>Nana menempati urutan paling akhir.</li></ul><strong>Siapakah yang menempati urutan ketiga?</strong></p>
+          <div class="pilihan">
+            <p>A. Kiki</p>
+            <p>B. Momo</p>
+            <p>C. Oki</p>
+            <p>D. Nana</p>
+            <p>E. Lala</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>E. Lala</b><br /><br /><strong>Urutan Pasti (1–5):</strong><br />Kiki (1), Momo (2), Lala (3), Oki (4), Nana (5).<br />Jadi urutan ketiga adalah <b>Lala</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 11 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 11:</h3>
+          <p>Enam mata kuliah (Aljabar, Biologi, Ekonomi, Fisika, Geografi, Kimia) dijadwalkan dari Senin sampai Sabtu (1 per hari).<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Kimia dijadwalkan pada hari Sabtu.</li><li>Ekonomi dijadwalkan tepat sehari sebelum Fisika.</li><li>Aljabar dijadwalkan pada hari Senin.</li><li>Biologi dijadwalkan di antara Aljabar dan Ekonomi.</li><li>Geografi tidak dijadwalkan pada hari Selasa atau Rabu.</li></ul><strong>Kegiatan yang dijadwalkan pada hari Kamis adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. Fisika</p>
+            <p>B. Aljabar</p>
+            <p>C. Biologi</p>
+            <p>D. Ekonomi</p>
+            <p>E. Geografi</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. Fisika</b><br /><br /><strong>Jadwal Pasti (Senin–Sabtu):</strong><br />Senin: Aljabar, Selasa: Biologi, Rabu: Ekonomi, Kamis: Fisika, Jumat: Geografi, Sabtu: Kimia.<br />Jadi pada hari Kamis dijadwalkan <b>Fisika</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 12 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 12:</h3>
+          <p>Enam tim kerja (Tim A, Tim B, Tim C, Tim D, Tim E, Tim F) bertugas piket dari Senin sampai Sabtu.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Tim F dijadwalkan pada hari Sabtu.</li><li>Tim C dijadwalkan tepat sehari sebelum Tim D.</li><li>Tim A dijadwalkan pada hari Senin.</li><li>Tim B dijadwalkan di antara Tim A dan Tim C.</li><li>Tim E tidak dijadwalkan pada hari Selasa atau Rabu.</li></ul><strong>Kegiatan yang dijadwalkan pada hari Jumat adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. Tim A</p>
+            <p>B. Tim E</p>
+            <p>C. Tim B</p>
+            <p>D. Tim C</p>
+            <p>E. Tim D</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. Tim E</b><br /><br /><strong>Jadwal Pasti (Senin–Sabtu):</strong><br />Senin: Tim A, Selasa: Tim B, Rabu: Tim C, Kamis: Tim D, Jumat: Tim E, Sabtu: Tim F.<br />Jadi pada hari Jumat dijadwalkan <b>Tim E</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 13 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 13:</h3>
+          <p>Enam ruang rapat (Anggrek, Bougenville, Cempaka, Dahlia, Edelweis, Flamboyan) dipakai bergiliran Senin sampai Sabtu.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Flamboyan dijadwalkan pada hari Sabtu.</li><li>Cempaka dijadwalkan tepat sehari sebelum Dahlia.</li><li>Anggrek dijadwalkan pada hari Senin.</li><li>Bougenville dijadwalkan di antara Anggrek dan Cempaka.</li><li>Edelweis tidak dijadwalkan pada hari Selasa atau Rabu.</li></ul><strong>Kegiatan yang dijadwalkan pada hari Rabu adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. Anggrek</p>
+            <p>B. Bougenville</p>
+            <p>C. Cempaka</p>
+            <p>D. Dahlia</p>
+            <p>E. Edelweis</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. Cempaka</b><br /><br /><strong>Jadwal Pasti (Senin–Sabtu):</strong><br />Senin: Anggrek, Selasa: Bougenville, Rabu: Cempaka, Kamis: Dahlia, Jumat: Edelweis, Sabtu: Flamboyan.<br />Jadi pada hari Rabu dijadwalkan <b>Cempaka</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 14 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 14:</h3>
+          <p>Enam menu makan siang (Soto, Rawon, Bakso, Rendang, Gado-gado, Pecel) disajikan Senin sampai Sabtu.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Pecel dijadwalkan pada hari Sabtu.</li><li>Bakso dijadwalkan tepat sehari sebelum Rendang.</li><li>Soto dijadwalkan pada hari Senin.</li><li>Rawon dijadwalkan di antara Soto dan Bakso.</li><li>Gado-gado tidak dijadwalkan pada hari Selasa atau Rabu.</li></ul><strong>Kegiatan yang dijadwalkan pada hari Selasa adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. Soto</p>
+            <p>B. Bakso</p>
+            <p>C. Rendang</p>
+            <p>D. Rawon</p>
+            <p>E. Gado-gado</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. Rawon</b><br /><br /><strong>Jadwal Pasti (Senin–Sabtu):</strong><br />Senin: Soto, Selasa: Rawon, Rabu: Bakso, Kamis: Rendang, Jumat: Gado-gado, Sabtu: Pecel.<br />Jadi pada hari Selasa dijadwalkan <b>Rawon</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 15 -->
+        <div class="soal" data-answer="E">
+          <h3>Soal 15:</h3>
+          <p>Enam divisi kantor (IT, HRD, Keuangan, Pemasaran, Produksi, Logistik) melakukan presentasi Senin sampai Sabtu.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Logistik dijadwalkan pada hari Sabtu.</li><li>Keuangan dijadwalkan tepat sehari sebelum Pemasaran.</li><li>IT dijadwalkan pada hari Senin.</li><li>HRD dijadwalkan di antara IT dan Keuangan.</li><li>Produksi tidak dijadwalkan pada hari Selasa atau Rabu.</li></ul><strong>Kegiatan yang dijadwalkan pada hari Jumat adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. IT</p>
+            <p>B. HRD</p>
+            <p>C. Keuangan</p>
+            <p>D. Pemasaran</p>
+            <p>E. Produksi</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>E. Produksi</b><br /><br /><strong>Jadwal Pasti (Senin–Sabtu):</strong><br />Senin: IT, Selasa: HRD, Rabu: Keuangan, Kamis: Pemasaran, Jumat: Produksi, Sabtu: Logistik.<br />Jadi pada hari Jumat dijadwalkan <b>Produksi</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 16 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 16:</h3>
+          <p>Pada ruang ujian CAT CPNS, terdapat baris meja kiri dan kanan (masing-masing 4 meja depan ke belakang) yang ditempati oleh Dika, Evi, Fira, Galih, Hana, Ivan, Joni, dan Kiki.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Dika duduk berpasangan dengan Fira.</li><li>Galih duduk tepat di belakang Dika.</li><li>Hana duduk di depan Dika dan tepat di belakang Evi.</li><li>Joni duduk di depan Fira dan tepat di belakang Kiki.</li><li>Ivan duduk di baris kiri, tepat di belakang Fira, serta bersebelahan dengan Galih.</li></ul><strong>Urutan tempat duduk pada baris kanan dari depan ke belakang adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. Hana&ndash;Evi&ndash;Dika&ndash;Galih</p>
+            <p>B. Evi&ndash;Hana&ndash;Dika&ndash;Galih</p>
+            <p>C. Evi&ndash;Dika&ndash;Hana&ndash;Galih</p>
+            <p>D. Kiki&ndash;Joni&ndash;Dika&ndash;Galih</p>
+            <p>E. Evi&ndash;Hana&ndash;Galih&ndash;Dika</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. Evi&ndash;Hana&ndash;Dika&ndash;Galih</b><br /><br /><strong>Pemetaan Kursi (Depan ke Belakang):</strong><br />Baris Kiri: Kiki &ndash; Joni &ndash; Fira &ndash; Ivan<br />Baris Kanan: Evi &ndash; Hana &ndash; Dika &ndash; Galih<br />Karena Ivan di baris kiri paling belakang dan bersebelahan dengan Galih, maka Galih di baris kanan paling belakang, diikuti Dika, Hana, dan Evi di depan.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 17 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 17:</h3>
+          <p>Lima pembalap (Vino, Wawan, Xena, Yoga, Zaki) finis berurutan dari posisi 1 hingga 5.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Xena menempati urutan tepat setelah Vino.</li><li>Wawan menempati urutan sebelum Zaki, tetapi bukan urutan pertama.</li><li>Yoga menempati urutan paling akhir.</li></ul><strong>Siapakah yang menempati urutan pertama?</strong></p>
+          <div class="pilihan">
+            <p>A. Xena</p>
+            <p>B. Wawan</p>
+            <p>C. Vino</p>
+            <p>D. Zaki</p>
+            <p>E. Yoga</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. Vino</b><br /><br /><strong>Urutan Pasti (1–5):</strong><br />Vino (1), Xena (2), Wawan (3), Zaki (4), Yoga (5).<br />Jadi urutan pertama adalah <b>Vino</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 18 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 18:</h3>
+          <p>Enam siswa (Rara, Sasa, Tata, Uli, Vivi, Wawa) mendapat jadwal presentasi Senin sampai Sabtu.<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Wawa dijadwalkan pada hari Sabtu.</li><li>Tata dijadwalkan tepat sehari sebelum Uli.</li><li>Rara dijadwalkan pada hari Senin.</li><li>Sasa dijadwalkan di antara Rara dan Tata.</li><li>Vivi tidak dijadwalkan pada hari Selasa atau Rabu.</li></ul><strong>Kegiatan yang dijadwalkan pada hari Kamis adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. Rara</p>
+            <p>B. Sasa</p>
+            <p>C. Tata</p>
+            <p>D. Uli</p>
+            <p>E. Vivi</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. Uli</b><br /><br /><strong>Jadwal Pasti (Senin–Sabtu):</strong><br />Senin: Rara, Selasa: Sasa, Rabu: Tata, Kamis: Uli, Jumat: Vivi, Sabtu: Wawa.<br />Jadi pada hari Kamis dijadwalkan <b>Uli</b>.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 19 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 19:</h3>
+          <p>Delapan siswa (M, N, O, P, Q, R, S, T) duduk di dua baris perahu dayung (kiri dan kanan, 4 kursi depan ke belakang).<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>M duduk berpasangan dengan O.</li><li>P duduk tepat di belakang M.</li><li>Q duduk di depan M dan tepat di belakang N.</li><li>S duduk di depan O dan tepat di belakang T.</li><li>R duduk di baris kiri, tepat di belakang O, serta bersebelahan dengan P.</li></ul><strong>Urutan tempat duduk pada baris kiri dari depan ke belakang adalah ....</strong></p>
+          <div class="pilihan">
+            <p>A. T&ndash;S&ndash;O&ndash;R</p>
+            <p>B. S&ndash;T&ndash;O&ndash;R</p>
+            <p>C. T&ndash;O&ndash;S&ndash;R</p>
+            <p>D. N&ndash;Q&ndash;O&ndash;R</p>
+            <p>E. T&ndash;S&ndash;R&ndash;O</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. T&ndash;S&ndash;O&ndash;R</b><br /><br /><strong>Pemetaan Kursi (Depan ke Belakang):</strong><br />Baris Kiri: T &ndash; S &ndash; O &ndash; R<br />Baris Kanan: N &ndash; Q &ndash; M &ndash; P<br />Karena R di baris kiri paling belakang dan bersebelahan dengan P, maka P di baris kanan paling belakang, diikuti M, Q, dan N di depan.
+            </p>
+          </div>
+        </div>
+        <!-- Soal 20 -->
+        <div class="soal" data-answer="E">
+          <h3>Soal 20:</h3>
+          <p>Lima buku (Atlas, Kamus, Novel, Komik, Majalah) disusun berurutan dari kiri ke kanan (posisi 1–5).<ul style="margin:8px 0 10px 20px;line-height:1.6;"><li>Novel menempati urutan tepat setelah Atlas.</li><li>Kamus menempati urutan sebelum Majalah, tetapi bukan urutan pertama.</li><li>Komik menempati urutan paling akhir.</li></ul><strong>Siapakah yang menempati posisi keempat?</strong></p>
+          <div class="pilihan">
+            <p>A. Atlas</p>
+            <p>B. Novel</p>
+            <p>C. Kamus</p>
+            <p>D. Komik</p>
+            <p>E. Majalah</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>E. Majalah</b><br /><br /><strong>Urutan Pasti (1–5):</strong><br />Atlas (1), Novel (2), Kamus (3), Majalah (4), Komik (5).<br />Jadi posisi keempat adalah <b>Majalah</b>.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- BOTTOM ADSENSE -->
+      <div class="clean-adsense-card quiz-bottom-ad">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+      </div>
+
+      <!-- RELATED TOPICS -->
+      <section class="related-topics-section">
+        <h3 class="related-topics-title"><i class="fas fa-layer-group"></i> Rekomendasi Topik Lainnya</h3>
+        <div class="related-topics-grid">
+          <a href="/tiu/numerik-part-35.html" class="related-topic-card">
+            <h4>TIU Part 35: Penalaran Analitis 2</h4>
+            <span class="topic-meta">20 Soal &bull; Penalaran Analitis</span>
+          </a>
+          <a href="/tiu/numerik-part-36.html" class="related-topic-card">
+            <h4>TIU Part 36: Penalaran Analitis 3</h4>
+            <span class="topic-meta">20 Soal &bull; Penalaran Analitis</span>
+          </a>
+          <a href="/tiu/numerik-part-37.html" class="related-topic-card">
+            <h4>TIU Part 37: Penalaran Analitis 4</h4>
+            <span class="topic-meta">20 Soal &bull; Penalaran Analitis</span>
+          </a>
+          <a href="/tiu/numerik-part-38.html" class="related-topic-card">
+            <h4>TIU Part 38: Penalaran Analitis 5</h4>
+            <span class="topic-meta">20 Soal &bull; Penalaran Analitis</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Clean Modern Footer -->
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika.html">Matematika</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
