@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mencari Fungsi Pembentuk dari Komposisi (Bab 5: Fungsi Komposisi &amp; Invers) - MathAlpha</title>
+    <meta name="description" content="Menentukan f(x) jika g(x) dan (f &compfn; g)(x) diketahui, atau menentukan g(x) secara aljabar Materi lengkap Matematika SMA dengan rumus, contoh soal, dan pembahasan." />
+    <link rel="stylesheet" href="/styles.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+    
+    <style>
+      body.clean-page-layout {
+        background-color: var(--bg-content, #ffffff);
+      }
+      .materi-section {
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin-bottom: 32px;
+        box-shadow: none;
+      }
+      .materi-section h2 {
+        font-size: 1.22rem;
+        font-weight: 700;
+        margin: 0 0 14px 0;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border-color, #e5e7eb);
+        color: var(--text-color, #111827);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .materi-section h2 i {
+        color: var(--text-color, #111827);
+        font-size: 1rem;
+      }
+      .materi-section p, .materi-section li {
+        line-height: 2.05;
+        color: var(--text-color, #1f2937);
+        font-size: 1.02rem;
+      }
+      .materi-section p {
+        margin-bottom: 12px;
+      }
+      .materi-section li {
+        margin-bottom: 6px;
+      }
+      .materi-section ul, .materi-section ol {
+        margin: 8px 0 10px 22px;
+      }
+      .rumus-box {
+        background: transparent !important;
+        border: none !important;
+        border-left: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding: 6px 0 !important;
+        margin: 12px 0 !important;
+        overflow-x: auto;
+      }
+      .rumus-box::before {
+        display: none !important;
+        content: none !important;
+      }
+      .contoh-item {
+        background: transparent;
+        border: none;
+        border-bottom: 1px dashed var(--border-color, #e5e7eb);
+        border-radius: 0;
+        padding: 4px 0 18px 0;
+        margin-bottom: 18px;
+      }
+      .contoh-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+        margin-bottom: 0;
+      }
+      .contoh-item h4 {
+        margin: 0 0 8px 0;
+        color: var(--text-color, #111827);
+        font-weight: 700;
+        font-size: 1.02rem;
+      }
+      .sub-nav-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 28px 0 10px 0;
+        padding-top: 18px;
+        border-top: 1px solid var(--border-color, #e5e7eb);
+      }
+      .sub-nav-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        border: 1px solid var(--border-color, #e5e7eb);
+        background: transparent;
+        color: var(--text-color, #111827);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.92rem;
+        transition: all 0.2s ease;
+      }
+      .sub-nav-btn:hover {
+        border-color: var(--text-color, #111827);
+        background: var(--bg-subtle, #f8fafc);
+      }
+    </style>
+
+  </head>
+  <body class="clean-page-layout">
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item"><a href="/tiu.html" class="site-nav-link"><i class="fas fa-brain"></i> TIU</a></li>
+            <li class="site-nav-item"><a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a></li>
+            <li class="site-nav-item"><a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a></li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link active">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item active"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <div class="site-nav-actions">
+          <button class="nav-theme-btn" id="navThemeToggle" type="button" aria-label="Ubah Tema Gelap/Terang" title="Ubah Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="mobile-nav-toggle" id="mobileNavToggle" type="button" aria-label="Buka Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="clean-main-container">
+      <nav class="clean-breadcrumb" aria-label="Breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i></a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="/matematika-sma.html">Matematika SMA</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="../fungsi-komposisi-invers.html">Bab 5: Fungsi Komposisi &amp; Invers</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <span class="current">Submateri 5</span>
+      </nav>
+
+      <header class="page-hero-banner">
+        <h1>5. Mencari Fungsi Pembentuk dari Komposisi</h1>
+        <p class="hero-subtitle">Menentukan f(x) jika g(x) dan (f &compfn; g)(x) diketahui, atau menentukan g(x) secara aljabar</p>
+        <span class="hero-stat-badge">Bab 5: Fungsi Komposisi &amp; Invers &bull; Submateri 5 dari 9</span>
+      </header>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-book-open"></i> Konsep Dasar &amp; Penjelasan</h2>
+        <p>Dalam banyak soal ujian, rumus hasil komposisi \((f \circ g)(x)\) justru sudah diketahui bersama salah satu fungsi pembentuknya, lalu kita diminta mencari fungsi pembentuk lainnya. Karena komposisi tidak komutatif, strategi penyelesaiannya berbeda tergantung apakah yang dicari adalah <strong>fungsi kanan (dalam)</strong> atau <strong>fungsi kiri (luar)</strong>.</p>
+<p>Jika yang ditanyakan adalah fungsi kanan \(g(x)\) sementara \(f(x)\) diketahui, pengerjaannya cukup langsung karena \(g(x)\) berada di dalam \(f\). Kita tinggal menyubstitusi \(g(x)\) ke dalam variabel \(x\) milik \(f\), lalu mengisolasinya secara aljabar. Sebaliknya, jika yang ditanyakan adalah fungsi kiri \(f(x)\) sementara \(g(x)\) diketahui, kita perlu melakukan <strong>pemisalan variabel baru</strong> (misalkan \(u = g(x)\)) agar bentuk di dalam kurung menjadi tunggal.</p>
+<ul>
+<li><strong>Kasus 1 (Mencari fungsi kanan \(g(x)\)):</strong> Tulis \(f(g(x)) = \text{hasil komposisi}\), lalu selesaikan persamaan aljabar untuk mendapatkan \(g(x)\).</li>
+<li><strong>Kasus 2 (Mencari fungsi kiri \(f(x)\)):</strong> Misalkan \(g(x) = u\), nyatakan \(x\) dalam \(u\), substitusikan ke ruas kanan sehingga diperoleh \(f(u)\), lalu ganti \(u\) kembali dengan \(x\).</li>
+<li><strong>Alternatif Invers (Kasus 2):</strong> Jika invers \(g^{-1}(x)\) mudah dicari, gunakan sifat \(f(x) = ((f \circ g) \circ g^{-1})(x)\).</li>
+</ul>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-square-root-variable"></i> Rumus &amp; Sifat Penting</h2>
+        <div class="rumus-box">
+          \[ \text{Diketahui } (f \circ g)(x) = h(x) \text{ dan } f(x) \implies f(g(x)) = h(x) \quad \text{(selesaikan untuk } g(x)\text{)} \]
+\[ \text{Diketahui } (f \circ g)(x) = h(x) \text{ dan } g(x) \implies \text{Misal } u = g(x) \implies x = g^{-1}(u) \implies f(u) = h(g^{-1}(u)) \]
+<p><strong>Keterangan simbol:</strong></p>
+<ul>
+<li>\(h(x)\): Fungsi hasil komposisi \((f \circ g)(x)\) yang sudah diketahui.</li>
+<li>\(u\): Variabel substitusi sementara untuk menyederhanakan fungsi dalam \(g(x)\).</li>
+<li>\(g^{-1}\): Fungsi invers dari \(g\).</li>
+</ul>
+        </div>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-lightbulb"></i> Contoh Soal &amp; Pembahasan</h2>
+        
+        <div class="contoh-item">
+          <h4>Contoh Soal 1</h4>
+          <p>Diketahui \((f \circ g)(x) = 6x^2 - 4x + 5\) dan \(f(x) = 2x + 3\). Tentukan rumus fungsi \(g(x)\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Jabarkan definisi komposisi: \(f(g(x)) = 6x^2 - 4x + 5\).<br /><strong>Langkah 2:</strong> Substitusi \(g(x)\) ke dalam \(f(x) = 2x + 3\): \(2g(x) + 3 = 6x^2 - 4x + 5\).<br /><strong>Langkah 3:</strong> Pindahkan konstanta 3 ke ruas kanan lalu bagi 2: \(2g(x) = 6x^2 - 4x + 2 \implies g(x) = 3x^2 - 2x + 1\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 2</h4>
+          <p>Diketahui \((f \circ g)(x) = 4x^2 + 8x - 1\) dan \(g(x) = 2x + 1\). Tentukan rumus fungsi \(f(x)\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Misalkan fungsi dalam sebagai \(u\): \(u = 2x + 1 \implies 2x = u - 1 \implies x = \frac{u - 1}{2}\).<br /><strong>Langkah 2:</strong> Substitusikan \(x = \frac{u - 1}{2}\) ke dalam \(f(g(x)) = 4x^2 + 8x - 1\):<br />\(f(u) = 4\left(\frac{u - 1}{2}\right)^2 + 8\left(\frac{u - 1}{2}\right) - 1 = (u^2 - 2u + 1) + (4u - 4) - 1 = u^2 + 2u - 4\).<br /><strong>Langkah 3:</strong> Ganti variabel \(u\) dengan \(x\), sehingga diperoleh \(f(x) = x^2 + 2x - 4\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 3</h4>
+          <p>Diketahui \((f \circ g)(x) = \frac{x + 5}{x - 1}\) dan \(g(x) = x + 2\). Tentukan nilai \(f(3)\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Karena hanya ditanya nilai \(f(3)\), kita tidak wajib mencari rumus \(f(x)\). Cukup buat \(g(x) = 3\).<br /><strong>Langkah 2:</strong> Selesaikan \(x + 2 = 3 \implies x = 1\)? Perhatikan: jika \(x = 1\), penyebut \(x - 1 = 0\) (tidak terdefinisi!). Artinya \(3\) tidak berada pada domain \(f\) yang dihasilkan oleh \(g(x)\).<br /><strong>Langkah 3:</strong> Jika soal menanyakan \(f(4)\), maka \(x + 2 = 4 \implies x = 2\), sehingga \(f(4) = \frac{2 + 5}{2 - 1} = 7\). (Selalu cek penyebut agar tidak nol!).</p>
+        </div>
+      </section>
+
+      
+
+      <div class="sub-nav-bar">
+        <a href="materi-4.html" class="sub-nav-btn"><i class="fas fa-arrow-left"></i> Submateri 4</a>
+        <a href="../fungsi-komposisi-invers.html" class="sub-nav-btn"><i class="fas fa-th-list"></i> Semua Submateri</a>
+        <a href="materi-6.html" class="sub-nav-btn">Submateri 6 <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </main>
+
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <p class="clean-footer-desc">
+          Platform belajar mandiri matematika dan persiapan ujian seleksi CPNS/Kedinasan dengan materi terstruktur dan latihan soal interaktif.
+        </p>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600;"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px;"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

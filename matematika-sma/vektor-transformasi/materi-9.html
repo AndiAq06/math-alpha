@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Komposisi Transformasi Geometri (Bab 16: Vektor &amp; Transformasi Geometri) - MathAlpha</title>
+    <meta name="description" content="Menggabungkan dua atau lebih transformasi berurutan menggunakan perkalian matriks Materi lengkap Matematika SMA dengan rumus, contoh soal, dan pembahasan." />
+    <link rel="stylesheet" href="/styles.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+    
+    <style>
+      body.clean-page-layout {
+        background-color: var(--bg-content, #ffffff);
+      }
+      .materi-section {
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin-bottom: 32px;
+        box-shadow: none;
+      }
+      .materi-section h2 {
+        font-size: 1.22rem;
+        font-weight: 700;
+        margin: 0 0 14px 0;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border-color, #e5e7eb);
+        color: var(--text-color, #111827);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .materi-section h2 i {
+        color: var(--text-color, #111827);
+        font-size: 1rem;
+      }
+      .materi-section p, .materi-section li {
+        line-height: 2.05;
+        color: var(--text-color, #1f2937);
+        font-size: 1.02rem;
+      }
+      .materi-section p {
+        margin-bottom: 12px;
+      }
+      .materi-section li {
+        margin-bottom: 6px;
+      }
+      .materi-section ul, .materi-section ol {
+        margin: 8px 0 10px 22px;
+      }
+      .rumus-box {
+        background: transparent !important;
+        border: none !important;
+        border-left: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding: 6px 0 !important;
+        margin: 12px 0 !important;
+        overflow-x: auto;
+      }
+      .rumus-box::before {
+        display: none !important;
+        content: none !important;
+      }
+      .contoh-item {
+        background: transparent;
+        border: none;
+        border-bottom: 1px dashed var(--border-color, #e5e7eb);
+        border-radius: 0;
+        padding: 4px 0 18px 0;
+        margin-bottom: 18px;
+      }
+      .contoh-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+        margin-bottom: 0;
+      }
+      .contoh-item h4 {
+        margin: 0 0 8px 0;
+        color: var(--text-color, #111827);
+        font-weight: 700;
+        font-size: 1.02rem;
+      }
+      .sub-nav-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 28px 0 10px 0;
+        padding-top: 18px;
+        border-top: 1px solid var(--border-color, #e5e7eb);
+      }
+      .sub-nav-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        border: 1px solid var(--border-color, #e5e7eb);
+        background: transparent;
+        color: var(--text-color, #111827);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.92rem;
+        transition: all 0.2s ease;
+      }
+      .sub-nav-btn:hover {
+        border-color: var(--text-color, #111827);
+        background: var(--bg-subtle, #f8fafc);
+      }
+    </style>
+
+  </head>
+  <body class="clean-page-layout">
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item"><a href="/tiu.html" class="site-nav-link"><i class="fas fa-brain"></i> TIU</a></li>
+            <li class="site-nav-item"><a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a></li>
+            <li class="site-nav-item"><a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a></li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link active">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item active"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <div class="site-nav-actions">
+          <button class="nav-theme-btn" id="navThemeToggle" type="button" aria-label="Ubah Tema Gelap/Terang" title="Ubah Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="mobile-nav-toggle" id="mobileNavToggle" type="button" aria-label="Buka Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="clean-main-container">
+      <nav class="clean-breadcrumb" aria-label="Breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i></a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="/matematika-sma.html">Matematika SMA</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="../vektor-transformasi.html">Bab 16: Vektor &amp; Transformasi Geometri</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <span class="current">Submateri 9</span>
+      </nav>
+
+      <header class="page-hero-banner">
+        <h1>9. Komposisi Transformasi Geometri</h1>
+        <p class="hero-subtitle">Menggabungkan dua atau lebih transformasi berurutan menggunakan perkalian matriks</p>
+        <span class="hero-stat-badge">Bab 16: Vektor &amp; Transformasi Geometri &bull; Submateri 9 dari 10</span>
+      </header>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-book-open"></i> Konsep Dasar &amp; Penjelasan</h2>
+        <p><strong>Komposisi transformasi</strong> adalah gabungan dua atau lebih transformasi yang dilakukan secara berurutan terhadap suatu titik atau kurva. Urutan pengerjaan merupakan hal paling krusial di sini, karena transformasi geometri pada umumnya <strong>tidak bersifat komutatif</strong> (pencerminan lalu rotasi belum tentu sama dengan rotasi lalu pencerminan).</p>
+<p>Jika diketahui notasi komposisi \(T_2 \circ T_1\) (dibaca: \(T_2\) bundaran \(T_1\)), maka yang dikerjakan terlebih dahulu adalah transformasi yang paling kanan/dekat dengan titik, yaitu <strong>\(T_1\) terlebih dahulu, baru dilanjutkan \(T_2\)</strong>. Jika keduanya berupa transformasi linear yang diwakili matriks \(M_1\) dan \(M_2\), maka matriks komposisinya adalah perkalian \(M_2 \cdot M_1\).</p>
+<ul>
+  <li><strong>Dua Cara Mengerjakan:</strong> (1) Kerjakan bertahap satu per satu dari transformasi pertama ke kedua; (2) Kalikan matriksnya terlebih dahulu \(M = M_2 \cdot M_1\) baru dikalikan dengan titik \((x, y)\) (khusus untuk refleksi terhadap garis melalui asal, rotasi pusat \(O\), dan dilatasi pusat \(O\)).</li>
+  <li><strong>Komposisi Dua Translasi:</strong> Translasi \(T_1(a, b)\) dilanjutkan \(T_2(c, d)\) cukup dijumlahkan vektornya: \(T(a+c, b+d)\).</li>
+  <li><strong>Jebakan Umum:</strong> Terbalik urutan perkalian matriks menjadi \(M_1 \cdot M_2\) pada notasi \(T_2 \circ T_1\)!</li>
+</ul>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-square-root-variable"></i> Rumus &amp; Sifat Penting</h2>
+        <div class="rumus-box">
+          \[ (T_2 \circ T_1)(P) = T_2(T_1(P)) \]
+\[ M_{\text{komposisi}} = M_2 \cdot M_1 \qquad (\text{untuk } T_1 \text{ dilanjutkan } T_2) \]
+<ul>
+  <li>\(T_1\) : transformasi yang dikerjakan pertama kali</li>
+  <li>\(T_2\) : transformasi yang dikerjakan kedua kali (setelah \(T_1\))</li>
+  <li>\(M_1, M_2\) : matriks transformasi yang bersesuaian dengan \(T_1\) dan \(T_2\)</li>
+</ul>
+        </div>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-lightbulb"></i> Contoh Soal &amp; Pembahasan</h2>
+        
+        <div class="contoh-item">
+          <h4>Contoh Soal 1</h4>
+          <p>Titik \(A(2, 3)\) dicerminkan terhadap sumbu X, kemudian dilanjutkan dengan translasi \(T\begin{pmatrix} 4 \\ -1 \end{pmatrix}\). Tentukan bayangan akhirnya.</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1: Terapkan transformasi pertama (refleksi sumbu X).</strong><br />\(A(2, 3) \xrightarrow{\text{Sb. X}} A'(2, -3)\).<br /><strong>Langkah 2: Lanjutkan dengan transformasi kedua (translasi \(T\)).</strong><br />\(A'(2, -3) \xrightarrow{T(4, -1)} A''(2 + 4,\; -3 + (-1)) = A''(6, -4)\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 2</h4>
+          <p>Tentukan bayangan titik \(P(3, 5)\) oleh pencerminan terhadap garis \(y = x\) dilanjutkan rotasi \(90^\circ\) berlawanan arah jarum jam terhadap pusat \(O(0,0)\) menggunakan matriks komposisi.</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1: Tuliskan matriks \(M_1\) (refleksi \(y=x\)) dan \(M_2\) (rotasi \(90^\circ\)).</strong><br />\(M_1 = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}\) dan \(M_2 = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}\).<br /><strong>Langkah 2: Kalikan \(M = M_2 \cdot M_1\) (urutan terbalik dari pengerjaan).</strong><br />\(M = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} = \begin{pmatrix} -1 & 0 \\ 0 & 1 \end{pmatrix}\).<br /><strong>Langkah 3: Kalikan matriks \(M\) dengan titik \(P(3, 5)\).</strong><br />\(\begin{pmatrix} x'' \\ y'' \end{pmatrix} = \begin{pmatrix} -1 & 0 \\ 0 & 1 \end{pmatrix} \begin{pmatrix} 3 \\ 5 \end{pmatrix} = \begin{pmatrix} -3 \\ 5 \end{pmatrix} \implies P''(-3, 5)\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 3</h4>
+          <p>Garis \(x - 2y = 4\) ditranslasikan oleh \(T\begin{pmatrix} 1 \\ 2 \end{pmatrix}\) lalu didilatasikan terhadap pusat \(O(0,0)\) dengan faktor skala \(3\). Tentukan persamaan bayangan garis tersebut.</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1: Cari bayangan setelah translasi \(T(1, 2)\).</strong><br />Substitusi \(x \to x' - 1\) dan \(y \to y' - 2\):<br />\((x' - 1) - 2(y' - 2) = 4 \implies x' - 2y' + 3 = 4 \implies x' - 2y' = 1\).<br /><strong>Langkah 2: Lanjutkan dengan dilatasi \([O, 3]\).</strong><br />Substitusi \(x' = \frac{x''}{3}\) dan \(y' = \frac{y''}{3}\):<br />\(\frac{x''}{3} - 2\left(\frac{y''}{3}\right) = 1\).<br />Kalikan kedua ruas dengan \(3\): \(x - 2y = 3\).</p>
+        </div>
+      </section>
+
+      
+
+      <div class="sub-nav-bar">
+        <a href="materi-8.html" class="sub-nav-btn"><i class="fas fa-arrow-left"></i> Submateri 8</a>
+        <a href="../vektor-transformasi.html" class="sub-nav-btn"><i class="fas fa-th-list"></i> Semua Submateri</a>
+        <a href="materi-10.html" class="sub-nav-btn">Submateri 10 <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </main>
+
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <p class="clean-footer-desc">
+          Platform belajar mandiri matematika dan persiapan ujian seleksi CPNS/Kedinasan dengan materi terstruktur dan latihan soal interaktif.
+        </p>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600;"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px;"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

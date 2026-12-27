@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transformasi Data Linear &amp; Rata-rata Gabungan (Bab 13: Statistika) - MathAlpha</title>
+    <meta name="description" content="Efek penjumlahan/perkalian data terhadap mean-simpangan baku serta soal rata-rata gabungan Materi lengkap Matematika SMA dengan rumus, contoh soal, dan pembahasan." />
+    <link rel="stylesheet" href="/styles.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+    
+    <style>
+      body.clean-page-layout {
+        background-color: var(--bg-content, #ffffff);
+      }
+      .materi-section {
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin-bottom: 32px;
+        box-shadow: none;
+      }
+      .materi-section h2 {
+        font-size: 1.22rem;
+        font-weight: 700;
+        margin: 0 0 14px 0;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border-color, #e5e7eb);
+        color: var(--text-color, #111827);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .materi-section h2 i {
+        color: var(--text-color, #111827);
+        font-size: 1rem;
+      }
+      .materi-section p, .materi-section li {
+        line-height: 2.05;
+        color: var(--text-color, #1f2937);
+        font-size: 1.02rem;
+      }
+      .materi-section p {
+        margin-bottom: 12px;
+      }
+      .materi-section li {
+        margin-bottom: 6px;
+      }
+      .materi-section ul, .materi-section ol {
+        margin: 8px 0 10px 22px;
+      }
+      .rumus-box {
+        background: transparent !important;
+        border: none !important;
+        border-left: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding: 6px 0 !important;
+        margin: 12px 0 !important;
+        overflow-x: auto;
+      }
+      .rumus-box::before {
+        display: none !important;
+        content: none !important;
+      }
+      .contoh-item {
+        background: transparent;
+        border: none;
+        border-bottom: 1px dashed var(--border-color, #e5e7eb);
+        border-radius: 0;
+        padding: 4px 0 18px 0;
+        margin-bottom: 18px;
+      }
+      .contoh-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+        margin-bottom: 0;
+      }
+      .contoh-item h4 {
+        margin: 0 0 8px 0;
+        color: var(--text-color, #111827);
+        font-weight: 700;
+        font-size: 1.02rem;
+      }
+      .sub-nav-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 28px 0 10px 0;
+        padding-top: 18px;
+        border-top: 1px solid var(--border-color, #e5e7eb);
+      }
+      .sub-nav-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        border: 1px solid var(--border-color, #e5e7eb);
+        background: transparent;
+        color: var(--text-color, #111827);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.92rem;
+        transition: all 0.2s ease;
+      }
+      .sub-nav-btn:hover {
+        border-color: var(--text-color, #111827);
+        background: var(--bg-subtle, #f8fafc);
+      }
+    </style>
+
+  </head>
+  <body class="clean-page-layout">
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item"><a href="/tiu.html" class="site-nav-link"><i class="fas fa-brain"></i> TIU</a></li>
+            <li class="site-nav-item"><a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a></li>
+            <li class="site-nav-item"><a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a></li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link active">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item active"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <div class="site-nav-actions">
+          <button class="nav-theme-btn" id="navThemeToggle" type="button" aria-label="Ubah Tema Gelap/Terang" title="Ubah Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="mobile-nav-toggle" id="mobileNavToggle" type="button" aria-label="Buka Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="clean-main-container">
+      <nav class="clean-breadcrumb" aria-label="Breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i></a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="/matematika-sma.html">Matematika SMA</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="../statistika.html">Bab 13: Statistika</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <span class="current">Submateri 8</span>
+      </nav>
+
+      <header class="page-hero-banner">
+        <h1>8. Transformasi Data Linear &amp; Rata-rata Gabungan</h1>
+        <p class="hero-subtitle">Efek penjumlahan/perkalian data terhadap mean-simpangan baku serta soal rata-rata gabungan</p>
+        <span class="hero-stat-badge">Bab 13: Statistika &bull; Submateri 8 dari 9</span>
+      </header>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-book-open"></i> Konsep Dasar &amp; Penjelasan</h2>
+        <p>Dalam soal-soal UTBK maupun ujian sekolah, sering muncul kasus ketika setiap nilai data diubah secara seragam (misalnya semua nilai dikali \(2\) lalu ditambah \(5\)) karena skala penilaian diubah. Bagaimana pengaruhnya terhadap statistik data tersebut? Secara intuitif, jika semua titik data digeser sejauh \(+b\), pusatnya ikut bergeser sejauh \(+b\), tetapi jarak antardata tidak berubah sama sekali!</p>
+<p>Sebaliknya, jika semua data dikali faktor \(a\), baik pusat maupun jarak antardata ikut meregang sebesar \(a\) kali. Selain transformasi linear, kita juga sering menggabungkan dua atau lebih kelompok data dengan ukuran berbeda untuk mencari <strong>rata-rata gabungan</strong>, atau mencari rasio jumlah anggota kelompok jika rata-rata gabungannya sudah diketahui.</p>
+<ul>
+  <li><strong>Aturan Transformasi \(y_i = ax_i + b\):</strong>
+    <ul>
+      <li><strong>Ukuran Pemusatan &amp; Letak</strong> (mean, median, modus, kuartil, desil): berubah mengikuti perkalian \(a\) <em>dan</em> penjumlahan \(b\).</li>
+      <li><strong>Ukuran Penyebaran</strong> (jangkauan, \(Q_d\), simpangan rata-rata, simpangan baku): <strong>hanya berubah oleh perkalian \(|a|\)</strong>, tidak terpengaruh penjumlahan/pengurangan \(b\).</li>
+      <li><strong>Variansi (\(s^2\)):</strong> berubah sebesar \(a^2\) kali variansi semula (\(s_y^2 = a^2 s_x^2\)).</li>
+    </ul>
+  </li>
+  <li><strong>Jebakan Umum:</strong> Mengikutsertakan konstanta \(+b\) saat menghitung jangkauan atau simpangan baku baru, atau lupa mengkuadratkan \(a\) saat menghitung variansi baru.</li>
+</ul>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-square-root-variable"></i> Rumus &amp; Sifat Penting</h2>
+        <div class="rumus-box">
+          \[ \bar{y} = a\bar{x} + b, \qquad Me_y = a\,Me_x + b, \qquad Mo_y = a\,Mo_x + b \]
+\[ J_y = |a| J_x, \qquad s_y = |a| s_x, \qquad s_y^2 = a^2 s_x^2 \]
+\[ \bar{x}_{\text{gab}} = \frac{n_1 \bar{x}_1 + n_2 \bar{x}_2 + \dots + n_k \bar{x}_k}{n_1 + n_2 + \dots + n_k} \]
+<ul>
+  <li>\(a, b\) : konstanta pengali dan konstanta penggeser pada transformasi \(y_i = ax_i + b\)</li>
+  <li>\(\bar{x}_{\text{gab}}\) : rata-rata gabungan dari beberapa kelompok data</li>
+  <li>\(n_1, n_2\) : banyaknya anggota masing-masing kelompok</li>
+  <li>\(\bar{x}_1, \bar{x}_2\) : nilai rata-rata masing-masing kelompok</li>
+</ul>
+        </div>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-lightbulb"></i> Contoh Soal &amp; Pembahasan</h2>
+        
+        <div class="contoh-item">
+          <h4>Contoh Soal 1</h4>
+          <p>Sekumpulan data memiliki rata-rata \(60\), median \(58\), jangkauan \(20\), dan simpangan baku \(4\). Jika setiap data dikali \(2\) lalu dikurangi \(5\), tentukan rata-rata, median, jangkauan, simpangan baku, dan variansi barunya.</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1: Identifikasi transformasi linear.</strong><br />Transformasi: \(y_i = 2x_i - 5\), sehingga \(a = 2\) dan \(b = -5\).<br /><strong>Langkah 2: Hitung ukuran pemusatan baru (terpengaruh \(a\) dan \(b\)).</strong><br />\(\bar{y} = 2(60) - 5 = 115\)<br />\(Me_y = 2(58) - 5 = 111\)<br /><strong>Langkah 3: Hitung ukuran penyebaran baru (hanya terpengaruh \(|a|\) dan \(a^2\)).</strong><br />\(J_y = |2| \times 20 = 40\)<br />\(s_y = |2| \times 4 = 8\)<br />\(s_y^2 = 2^2 \times 4^2 = 4 \times 16 = 64\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 2</h4>
+          <p>Rata-rata nilai \(8\) siswa adalah \(75\). Jika \(2\) siswa baru dengan nilai rata-rata \(85\) bergabung ke kelompok tersebut, tentukan rata-rata gabungannya.</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1: Identifikasi ukuran dan rata-rata tiap kelompok.</strong><br />\(n_1 = 8, \bar{x}_1 = 75\) dan \(n_2 = 2, \bar{x}_2 = 85\).<br /><strong>Langkah 2: Gunakan rumus rata-rata gabungan.</strong><br />\(\bar{x}_{\text{gab}} = \frac{8(75) + 2(85)}{8 + 2} = \frac{600 + 170}{10} = \frac{770}{10} = 77\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 3</h4>
+          <p>Rata-rata nilai matematika seluruh siswa suatu kelas adalah \(74\). Jika rata-rata nilai siswa pria adalah \(70\) dan rata-rata siswa wanita adalah \(76\), tentukan perbandingan jumlah siswa pria dan siswa wanita.</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1: Misalkan banyak pria \(n_1\) dan wanita \(n_2\), lalu masukkan ke rumus gabungan.</strong><br />\(74 = \frac{70 n_1 + 76 n_2}{n_1 + n_2}\)<br /><strong>Langkah 2: Kali silang dan kelompokkan variabel sejenis.</strong><br />\(74 n_1 + 74 n_2 = 70 n_1 + 76 n_2\)<br />\(74 n_1 - 70 n_1 = 76 n_2 - 74 n_2\)<br />\(4 n_1 = 2 n_2 \implies \frac{n_1}{n_2} = \frac{2}{4} = \frac{1}{2}\).<br />Jadi perbandingan siswa pria : wanita adalah \(1 : 2\).</p>
+        </div>
+      </section>
+
+      
+
+      <div class="sub-nav-bar">
+        <a href="materi-7.html" class="sub-nav-btn"><i class="fas fa-arrow-left"></i> Submateri 7</a>
+        <a href="../statistika.html" class="sub-nav-btn"><i class="fas fa-th-list"></i> Semua Submateri</a>
+        <a href="materi-9.html" class="sub-nav-btn">Submateri 9 <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </main>
+
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <p class="clean-footer-desc">
+          Platform belajar mandiri matematika dan persiapan ujian seleksi CPNS/Kedinasan dengan materi terstruktur dan latihan soal interaktif.
+        </p>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600;"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px;"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

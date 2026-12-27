@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kedudukan Garis terhadap Lingkaran (Bab 14: Lingkaran) - MathAlpha</title>
+    <meta name="description" content="Analisis diskriminan D dan jarak pusat ke garis untuk kondisi memotong atau menyinggung Materi lengkap Matematika SMA dengan rumus, contoh soal, dan pembahasan." />
+    <link rel="stylesheet" href="/styles.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+    
+    <style>
+      body.clean-page-layout {
+        background-color: var(--bg-content, #ffffff);
+      }
+      .materi-section {
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin-bottom: 32px;
+        box-shadow: none;
+      }
+      .materi-section h2 {
+        font-size: 1.22rem;
+        font-weight: 700;
+        margin: 0 0 14px 0;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border-color, #e5e7eb);
+        color: var(--text-color, #111827);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .materi-section h2 i {
+        color: var(--text-color, #111827);
+        font-size: 1rem;
+      }
+      .materi-section p, .materi-section li {
+        line-height: 2.05;
+        color: var(--text-color, #1f2937);
+        font-size: 1.02rem;
+      }
+      .materi-section p {
+        margin-bottom: 12px;
+      }
+      .materi-section li {
+        margin-bottom: 6px;
+      }
+      .materi-section ul, .materi-section ol {
+        margin: 8px 0 10px 22px;
+      }
+      .rumus-box {
+        background: transparent !important;
+        border: none !important;
+        border-left: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding: 6px 0 !important;
+        margin: 12px 0 !important;
+        overflow-x: auto;
+      }
+      .rumus-box::before {
+        display: none !important;
+        content: none !important;
+      }
+      .contoh-item {
+        background: transparent;
+        border: none;
+        border-bottom: 1px dashed var(--border-color, #e5e7eb);
+        border-radius: 0;
+        padding: 4px 0 18px 0;
+        margin-bottom: 18px;
+      }
+      .contoh-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+        margin-bottom: 0;
+      }
+      .contoh-item h4 {
+        margin: 0 0 8px 0;
+        color: var(--text-color, #111827);
+        font-weight: 700;
+        font-size: 1.02rem;
+      }
+      .sub-nav-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 28px 0 10px 0;
+        padding-top: 18px;
+        border-top: 1px solid var(--border-color, #e5e7eb);
+      }
+      .sub-nav-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        border: 1px solid var(--border-color, #e5e7eb);
+        background: transparent;
+        color: var(--text-color, #111827);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.92rem;
+        transition: all 0.2s ease;
+      }
+      .sub-nav-btn:hover {
+        border-color: var(--text-color, #111827);
+        background: var(--bg-subtle, #f8fafc);
+      }
+    </style>
+
+  </head>
+  <body class="clean-page-layout">
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item"><a href="/tiu.html" class="site-nav-link"><i class="fas fa-brain"></i> TIU</a></li>
+            <li class="site-nav-item"><a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a></li>
+            <li class="site-nav-item"><a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a></li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link active">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item active"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <div class="site-nav-actions">
+          <button class="nav-theme-btn" id="navThemeToggle" type="button" aria-label="Ubah Tema Gelap/Terang" title="Ubah Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="mobile-nav-toggle" id="mobileNavToggle" type="button" aria-label="Buka Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="clean-main-container">
+      <nav class="clean-breadcrumb" aria-label="Breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i></a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="/matematika-sma.html">Matematika SMA</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="../lingkaran.html">Bab 14: Lingkaran</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <span class="current">Submateri 5</span>
+      </nav>
+
+      <header class="page-hero-banner">
+        <h1>5. Kedudukan Garis terhadap Lingkaran</h1>
+        <p class="hero-subtitle">Analisis diskriminan D dan jarak pusat ke garis untuk kondisi memotong atau menyinggung</p>
+        <span class="hero-stat-badge">Bab 14: Lingkaran &bull; Submateri 5 dari 9</span>
+      </header>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-book-open"></i> Konsep Dasar &amp; Penjelasan</h2>
+        <p>Sebuah garis lurus dapat memotong lingkaran di dua titik berbeda, menyinggung lingkaran tepat di satu titik, atau sama sekali tidak memotong maupun menyinggung lingkaran. Untuk menyelidiki posisi garis terhadap lingkaran secara aljabar, kita dapat menggunakan dua pendekatan utama: <strong>metode diskriminan (\(D\))</strong> dan <strong>metode jarak pusat ke garis (\(d\))</strong>.</p>
+<p>Pada metode diskriminan, persamaan garis disubstitusikan ke persamaan lingkaran sehingga terbentuk persamaan kuadrat \(px^2 + qx + r = 0\), lalu tanda \(D = q^2 - 4pr\) dianalisis. Sementara pada metode jarak, kita cukup membandingkan jarak tegak lurus dari pusat lingkaran ke garis dengan panjang jari-jari \(r\). Metode jarak umumnya jauh lebih cepat untuk mencari syarat menyinggung!</p>
+<ul>
+  <li><strong>Kapan pakai Diskriminan (\(D\))?</strong> Gunakan jika soal meminta <em>koordinat titik potong</em> antara garis dan lingkaran.</li>
+  <li><strong>Kapan pakai Jarak Pusat ke Garis (\(d\))?</strong> Gunakan jika soal hanya menanyakan apakah garis memotong/menyinggung atau meminta mencari konstanta yang belum diketahui pada persamaan garis singgung.</li>
+  <li><strong>Jebakan Umum:</strong> Saat menghitung jarak \(d = \frac{|ax_p + by_p + c|}{\sqrt{a^2+b^2}}\), pastikan persamaan garis sudah diubah ke bentuk \(ax + by + c = 0\) (ruas kanan harus nol!).</li>
+</ul>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-square-root-variable"></i> Rumus &amp; Sifat Penting</h2>
+        <div class="rumus-box">
+          \[ D = b^2 - 4ac \qquad (\text{dari persamaan kuadrat hasil substitusi}) \]
+\[ d = \frac{|a x_p + b y_p + c|}{\sqrt{a^2 + b^2}} \qquad (\text{jarak pusat } (x_p, y_p) \text{ ke garis } ax + by + c = 0) \]
+<ul>
+  <li>\(D > 0\) atau \(d < r\) : garis <strong>memotong</strong> lingkaran di dua titik berbeda</li>
+  <li>\(D = 0\) atau \(d = r\) : garis <strong>menyinggung</strong> lingkaran tepat di satu titik</li>
+  <li>\(D < 0\) atau \(d > r\) : garis <strong>tidak memotong</strong> dan tidak menyinggung lingkaran</li>
+  <li>\(\text{Panjang Tali Busur} = 2\sqrt{r^2 - d^2}\) : panjang segmen garis di dalam lingkaran jika \(d < r\)</li>
+</ul>
+        </div>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-lightbulb"></i> Contoh Soal &amp; Pembahasan</h2>
+        
+        <div class="contoh-item">
+          <h4>Contoh Soal 1</h4>
+          <p>Selidiki kedudukan garis \(y = x + 1\) terhadap lingkaran \(x^2 + y^2 = 25\), dan tentukan titik potongnya jika ada.</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1: Substitusi \(y = x + 1\) ke persamaan lingkaran.</strong><br />\(x^2 + (x + 1)^2 = 25 \implies x^2 + x^2 + 2x + 1 = 25 \implies 2x^2 + 2x - 24 = 0\).<br />Sederhanakan: \(x^2 + x - 12 = 0\).<br /><strong>Langkah 2: Uji diskriminan \(D\).</strong><br />\(D = 1^2 - 4(1)(-12) = 1 + 48 = 49 > 0\), sehingga garis <strong>memotong di 2 titik</strong>.<br /><strong>Langkah 3: Faktorkan untuk mencari titik potong.</strong><br />\((x + 4)(x - 3) = 0 \implies x = -4\) atau \(x = 3\).<br />Untuk \(x = -4 \implies y = -3\); untuk \(x = 3 \implies y = 4\). Titik potongnya adalah \((-4, -3)\) dan \((3, 4)\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 2</h4>
+          <p>Tentukan nilai \(c\) agar garis \(3x - 4y + c = 0\) menyinggung lingkaran \((x - 1)^2 + (y + 2)^2 = 16\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1: Tentukan pusat dan jari-jari lingkaran.</strong><br />Pusat \((x_p, y_p) = (1, -2)\) dan \(r = \sqrt{16} = 4\).<br /><strong>Langkah 2: Gunakan syarat menyinggung \(d = r\).</strong><br />\(\frac{|3(1) - 4(-2) + c|}{\sqrt{3^2 + (-4)^2}} = 4 \implies \frac{|3 + 8 + c|}{5} = 4 \implies |11 + c| = 20\).<br /><strong>Langkah 3: Selesaikan persamaan nilai mutlak.</strong><br />\(11 + c = 20 \implies c = 9\) atau \(11 + c = -20 \implies c = -31\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 3</h4>
+          <p>Garis \(x + y - 5 = 0\) memotong lingkaran \(x^2 + y^2 = 17\). Tentukan panjang tali busur yang terbentuk.</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1: Hitung jarak pusat \(O(0,0)\) ke garis \(x + y - 5 = 0\).</strong><br />\(d = \frac{|0 + 0 - 5|}{\sqrt{1^2 + 1^2}} = \frac{5}{\sqrt{2}}\).<br /><strong>Langkah 2: Hitung panjang tali busur dengan \(r^2 = 17\).</strong><br />\(\text{Panjang} = 2\sqrt{r^2 - d^2} = 2\sqrt{17 - \left(\frac{5}{\sqrt{2}}\right)^2} = 2\sqrt{17 - 12{,}5} = 2\sqrt{4{,}5} = 2\sqrt{\frac{9}{2}} = 3\sqrt{2}\).</p>
+        </div>
+      </section>
+
+      
+
+      <div class="sub-nav-bar">
+        <a href="materi-4.html" class="sub-nav-btn"><i class="fas fa-arrow-left"></i> Submateri 4</a>
+        <a href="../lingkaran.html" class="sub-nav-btn"><i class="fas fa-th-list"></i> Semua Submateri</a>
+        <a href="materi-6.html" class="sub-nav-btn">Submateri 6 <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </main>
+
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <p class="clean-footer-desc">
+          Platform belajar mandiri matematika dan persiapan ujian seleksi CPNS/Kedinasan dengan materi terstruktur dan latihan soal interaktif.
+        </p>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600;"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px;"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

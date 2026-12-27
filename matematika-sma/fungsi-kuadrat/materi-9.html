@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Latihan Soal &amp; Pembahasan Fungsi Kuadrat (Bab 2: Fungsi Kuadrat) - MathAlpha</title>
+    <meta name="description" content="Bank soal bertingkat dari dasar hingga HOTS UTBK lengkap dengan pembahasan langkah demi langkah Materi lengkap Matematika SMA dengan rumus, contoh soal, dan pembahasan." />
+    <link rel="stylesheet" href="/styles.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+    
+    <style>
+      body.clean-page-layout {
+        background-color: var(--bg-content, #ffffff);
+      }
+      .materi-section {
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin-bottom: 32px;
+        box-shadow: none;
+      }
+      .materi-section h2 {
+        font-size: 1.22rem;
+        font-weight: 700;
+        margin: 0 0 14px 0;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border-color, #e5e7eb);
+        color: var(--text-color, #111827);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .materi-section h2 i {
+        color: var(--text-color, #111827);
+        font-size: 1rem;
+      }
+      .materi-section p, .materi-section li {
+        line-height: 2.05;
+        color: var(--text-color, #1f2937);
+        font-size: 1.02rem;
+      }
+      .materi-section p {
+        margin-bottom: 12px;
+      }
+      .materi-section li {
+        margin-bottom: 6px;
+      }
+      .materi-section ul, .materi-section ol {
+        margin: 8px 0 10px 22px;
+      }
+      .rumus-box {
+        background: transparent !important;
+        border: none !important;
+        border-left: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding: 6px 0 !important;
+        margin: 12px 0 !important;
+        overflow-x: auto;
+      }
+      .rumus-box::before {
+        display: none !important;
+        content: none !important;
+      }
+      .contoh-item {
+        background: transparent;
+        border: none;
+        border-bottom: 1px dashed var(--border-color, #e5e7eb);
+        border-radius: 0;
+        padding: 4px 0 18px 0;
+        margin-bottom: 18px;
+      }
+      .contoh-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+        margin-bottom: 0;
+      }
+      .contoh-item h4 {
+        margin: 0 0 8px 0;
+        color: var(--text-color, #111827);
+        font-weight: 700;
+        font-size: 1.02rem;
+      }
+      .sub-nav-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 28px 0 10px 0;
+        padding-top: 18px;
+        border-top: 1px solid var(--border-color, #e5e7eb);
+      }
+      .sub-nav-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        border: 1px solid var(--border-color, #e5e7eb);
+        background: transparent;
+        color: var(--text-color, #111827);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.92rem;
+        transition: all 0.2s ease;
+      }
+      .sub-nav-btn:hover {
+        border-color: var(--text-color, #111827);
+        background: var(--bg-subtle, #f8fafc);
+      }
+    </style>
+
+  </head>
+  <body class="clean-page-layout">
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item"><a href="/tiu.html" class="site-nav-link"><i class="fas fa-brain"></i> TIU</a></li>
+            <li class="site-nav-item"><a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a></li>
+            <li class="site-nav-item"><a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a></li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link active">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item active"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <div class="site-nav-actions">
+          <button class="nav-theme-btn" id="navThemeToggle" type="button" aria-label="Ubah Tema Gelap/Terang" title="Ubah Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="mobile-nav-toggle" id="mobileNavToggle" type="button" aria-label="Buka Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="clean-main-container">
+      <nav class="clean-breadcrumb" aria-label="Breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i></a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="/matematika-sma.html">Matematika SMA</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="../fungsi-kuadrat.html">Bab 2: Fungsi Kuadrat</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <span class="current">Submateri 9</span>
+      </nav>
+
+      <header class="page-hero-banner">
+        <h1>9. Latihan Soal &amp; Pembahasan Fungsi Kuadrat</h1>
+        <p class="hero-subtitle">Bank soal bertingkat dari dasar hingga HOTS UTBK lengkap dengan pembahasan langkah demi langkah</p>
+        <span class="hero-stat-badge">Bab 2: Fungsi Kuadrat &bull; Submateri 9 dari 9</span>
+      </header>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-book-open"></i> Konsep Dasar &amp; Penjelasan</h2>
+        <p>Pada sub-materi terakhir Bab 2 ini, Anda akan menguji pemahaman menyeluruh mengenai Fungsi Kuadrat, mulai dari menentukan koordinat titik puncak, syarat definit positif/negatif, kedudukan garis terhadap parabola, penyusunan persamaan grafik, hingga soal aplikasi nilai optimum.</p>
+<p>Gunakan kuis interaktif di bawah untuk berlatih secara mandiri. Jika masih ragu pada langkah tertentu, pelajari contoh pengantar berikut terlebih dahulu sebelum membuka pembahasan kuis.</p>
+<ul>
+  <li><strong>Cek cepat titik puncak:</strong> Selalu hitung \(x_p = -\frac{b}{2a}\) lalu masukkan ke \(f(x)\) untuk mencari \(y_p\).</li>
+  <li><strong>Cek cepat definit:</strong> Ingat bahwa definit positif maupun definit negatif sama-sama menuntut \(D < 0\).</li>
+</ul>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-square-root-variable"></i> Rumus &amp; Sifat Penting</h2>
+        <div class="rumus-box">
+          \[ x_p = -\frac{b}{2a}, \qquad y_p = f(x_p) = -\frac{D}{4a} \]
+<ul>
+  <li>\(x_p\) = absis titik puncak (sumbu simetri)</li>
+  <li>\(y_p\) = ordinat titik puncak (nilai optimum)</li>
+</ul>
+\[ y = a(x - x_p)^2 + y_p, \qquad y = a(x - x_1)(x - x_2) \]
+<ul>
+  <li>\(a\) = koefisien \(x^2\) yang menentukan arah bukaan parabola</li>
+</ul>
+        </div>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-lightbulb"></i> Contoh Soal &amp; Pembahasan</h2>
+        
+        <div class="contoh-item">
+          <h4>Contoh Soal 1</h4>
+          <p>Nilai minimum fungsi \(f(x) = x^2 - 8x + 20\) adalah ....</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Tentukan absis puncak \(x_p = -\frac{-8}{2(1)} = 4\).<br /><strong>Langkah 2:</strong> Substitusikan \(x = 4\) ke fungsi.<br />\(y_{\text{min}} = f(4) = 4^2 - 8(4) + 20 = 16 - 32 + 20 = 4\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 2</h4>
+          <p>Selisih dua bilangan adalah \(12\). Tentukan hasil kali minimum kedua bilangan tersebut.</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Misalkan kedua bilangan adalah \(x\) dan \(y\) dengan \(x - y = 12 \implies x = y + 12\).<br /><strong>Langkah 2:</strong> Fungsi hasil kali \(P(y) = y(y + 12) = y^2 + 12y\).<br /><strong>Langkah 3:</strong> Cari nilai minimum di \(y_p = -\frac{12}{2(1)} = -6\).<br />\(P_{\text{min}} = (-6)^2 + 12(-6) = 36 - 72 = -36\).</p>
+        </div>
+      </section>
+
+      
+      <section class="materi-section">
+        <h2><i class="fas fa-pen-to-square"></i> Latihan Soal Interaktif</h2>
+        <div class="quiz-container" style="margin-top:12px;">
+          <!-- Soal 1 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 1:</h3>
+          <p>Koordinat titik puncak grafik \(y = x^2 - 4x + 7\) adalah ....</p>
+          <div class="pilihan">
+            <p>A. (2, 3)</p>
+            <p>B. (-2, 3)</p>
+            <p>C. (2, -3)</p>
+            <p>D. (4, 7)</p>
+            <p>E. (2, 7)</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p><b>A. (2, 3)</b><br /><br />\(x_p = 4/2 = 2\), \(y_p = 4 - 8 + 7 = 3\).</p>
+          </div>
+        </div><!-- Soal 2 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 2:</h3>
+          <p>Fungsi \(f(x) = x^2 + mx + 9\) selalu bernilai positif untuk semua \(x\) real jika ....</p>
+          <div class="pilihan">
+            <p>A. \(-6 < m < 6\)</p>
+            <p>B. \(m > 6\)</p>
+            <p>C. \(m < -6\)</p>
+            <p>D. \(-3 < m < 3\)</p>
+            <p>E. \(m = 6\)</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p><b>A. \(-6 < m < 6\)</b><br /><br />Definit positif: \(D < 0 \implies m^2 - 36 < 0 \implies -6 < m < 6\).</p>
+          </div>
+        </div><!-- Soal 3 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 3:</h3>
+          <p>Persamaan fungsi kuadrat yang puncaknya \((1, 4)\) dan melalui \((0, 3)\) adalah ....</p>
+          <div class="pilihan">
+            <p>A. \(y = -x^2 + 2x + 3\)</p>
+            <p>B. \(y = x^2 - 2x + 3\)</p>
+            <p>C. \(y = -x^2 - 2x + 3\)</p>
+            <p>D. \(y = 2x^2 - 4x + 3\)</p>
+            <p>E. \(y = -2x^2 + 4x + 3\)</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p><b>A. \(y = -x^2 + 2x + 3\)</b><br /><br />\(y = a(x-1)^2 + 4\). Masuk \((0,3)\): \(3 = a + 4 \implies a = -1 \implies y = -x^2 + 2x + 3\).</p>
+          </div>
+        </div><!-- Soal 4 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 4:</h3>
+          <p>Garis \(y = x + k\) menyinggung parabola \(y = x^2 - 3x + 4\) jika \(k = \dots\)</p>
+          <div class="pilihan">
+            <p>A. -1</p>
+            <p>B. 0</p>
+            <p>C. 1</p>
+            <p>D. 2</p>
+            <p>E. 4</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p><b>B. 0</b><br /><br />\(x^2 - 4x + (4 - k) = 0 \implies D = 16 - 4(4 - k) = 0 \implies k = 0\).</p>
+          </div>
+        </div><!-- Soal 5 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 5:</h3>
+          <p>Jumlah dua bilangan adalah 16. Hasil kali maksimum kedua bilangan tersebut adalah ....</p>
+          <div class="pilihan">
+            <p>A. 48</p>
+            <p>B. 56</p>
+            <p>C. 60</p>
+            <p>D. 64</p>
+            <p>E. 72</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p><b>D. 64</b><br /><br />\(P(x) = x(16-x) = -x^2 + 16x\). Maksimum saat \(x=8 \implies 8 \times 8 = 64\).</p>
+          </div>
+        </div>
+        </div>
+      </section>
+
+      <div class="sub-nav-bar">
+        <a href="materi-8.html" class="sub-nav-btn"><i class="fas fa-arrow-left"></i> Submateri 8</a>
+        <a href="../fungsi-kuadrat.html" class="sub-nav-btn"><i class="fas fa-th-list"></i> Semua Submateri</a>
+        <a href="../fungsi-kuadrat.html" class="sub-nav-btn">Selesai &bull; Kembali ke Bab <i class="fas fa-check"></i></a>
+      </div>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </main>
+
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <p class="clean-footer-desc">
+          Platform belajar mandiri matematika dan persiapan ujian seleksi CPNS/Kedinasan dengan materi terstruktur dan latihan soal interaktif.
+        </p>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600;"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px;"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

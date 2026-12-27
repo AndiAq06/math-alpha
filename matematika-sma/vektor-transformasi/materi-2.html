@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Operasi Aljabar Vektor &amp; Perbandingan Ruas Garis (Bab 16: Vektor &amp; Transformasi Geometri) - MathAlpha</title>
+    <meta name="description" content="Penjumlahan, pengurangan, vektor segaris (kolinear), serta rumus titik pembagi ruas garis Materi lengkap Matematika SMA dengan rumus, contoh soal, dan pembahasan." />
+    <link rel="stylesheet" href="/styles.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+    
+    <style>
+      body.clean-page-layout {
+        background-color: var(--bg-content, #ffffff);
+      }
+      .materi-section {
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin-bottom: 32px;
+        box-shadow: none;
+      }
+      .materi-section h2 {
+        font-size: 1.22rem;
+        font-weight: 700;
+        margin: 0 0 14px 0;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border-color, #e5e7eb);
+        color: var(--text-color, #111827);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .materi-section h2 i {
+        color: var(--text-color, #111827);
+        font-size: 1rem;
+      }
+      .materi-section p, .materi-section li {
+        line-height: 2.05;
+        color: var(--text-color, #1f2937);
+        font-size: 1.02rem;
+      }
+      .materi-section p {
+        margin-bottom: 12px;
+      }
+      .materi-section li {
+        margin-bottom: 6px;
+      }
+      .materi-section ul, .materi-section ol {
+        margin: 8px 0 10px 22px;
+      }
+      .rumus-box {
+        background: transparent !important;
+        border: none !important;
+        border-left: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding: 6px 0 !important;
+        margin: 12px 0 !important;
+        overflow-x: auto;
+      }
+      .rumus-box::before {
+        display: none !important;
+        content: none !important;
+      }
+      .contoh-item {
+        background: transparent;
+        border: none;
+        border-bottom: 1px dashed var(--border-color, #e5e7eb);
+        border-radius: 0;
+        padding: 4px 0 18px 0;
+        margin-bottom: 18px;
+      }
+      .contoh-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+        margin-bottom: 0;
+      }
+      .contoh-item h4 {
+        margin: 0 0 8px 0;
+        color: var(--text-color, #111827);
+        font-weight: 700;
+        font-size: 1.02rem;
+      }
+      .sub-nav-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 28px 0 10px 0;
+        padding-top: 18px;
+        border-top: 1px solid var(--border-color, #e5e7eb);
+      }
+      .sub-nav-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        border: 1px solid var(--border-color, #e5e7eb);
+        background: transparent;
+        color: var(--text-color, #111827);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.92rem;
+        transition: all 0.2s ease;
+      }
+      .sub-nav-btn:hover {
+        border-color: var(--text-color, #111827);
+        background: var(--bg-subtle, #f8fafc);
+      }
+    </style>
+
+  </head>
+  <body class="clean-page-layout">
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item"><a href="/tiu.html" class="site-nav-link"><i class="fas fa-brain"></i> TIU</a></li>
+            <li class="site-nav-item"><a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a></li>
+            <li class="site-nav-item"><a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a></li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link active">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item active"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <div class="site-nav-actions">
+          <button class="nav-theme-btn" id="navThemeToggle" type="button" aria-label="Ubah Tema Gelap/Terang" title="Ubah Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="mobile-nav-toggle" id="mobileNavToggle" type="button" aria-label="Buka Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="clean-main-container">
+      <nav class="clean-breadcrumb" aria-label="Breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i></a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="/matematika-sma.html">Matematika SMA</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="../vektor-transformasi.html">Bab 16: Vektor &amp; Transformasi Geometri</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <span class="current">Submateri 2</span>
+      </nav>
+
+      <header class="page-hero-banner">
+        <h1>2. Operasi Aljabar Vektor &amp; Perbandingan Ruas Garis</h1>
+        <p class="hero-subtitle">Penjumlahan, pengurangan, vektor segaris (kolinear), serta rumus titik pembagi ruas garis</p>
+        <span class="hero-stat-badge">Bab 16: Vektor &amp; Transformasi Geometri &bull; Submateri 2 dari 10</span>
+      </header>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-book-open"></i> Konsep Dasar &amp; Penjelasan</h2>
+        <p>Operasi aljabar dasar pada vektor meliputi penjumlahan, pengurangan, dan perkalian vektor dengan bilangan skalar. Secara aljabar, seluruh operasi tersebut dikerjakan secara langsung per komponen yang bersesuaian (komponen \(x\) dengan \(x\), \(y\) dengan \(y\), dan \(z\) dengan \(z\)).</p>
+<p>Konsep operasi vektor ini juga sangat erat kaitannya dengan geometri, khususnya untuk menguji <strong>tiga titik segaris (kolinear)</strong> dan menentukan koordinat <strong>titik pembagi ruas garis</strong>. Dua vektor dikatakan sejajar atau segaris jika salah satunya merupakan kelipatan skalar dari vektor lainnya (\(\vec{AC} = k\,\vec{AB}\)).</p>
+<ul>
+  <li><strong>Rumus Pembagi Ruas Garis (Perbandingan Silang):</strong> Jika titik \(P\) membagi ruas garis \(AB\) dengan perbandingan \(AP : PB = m : n\), maka \(m\) dikalikan dengan \(\vec{b}\) (ujung jauh) dan \(n\) dikalikan dengan \(\vec{a}\) (ujung jauh lainnya).</li>
+  <li><strong>Pembagian di Luar Ruas Garis:</strong> Jika \(P\) terletak pada perpanjangan \(AB\) (di luar segmen \(AB\)), salah satu nilai perbandingan diberi tanda negatif (misal \(AP : PB = 3 : -1\)).</li>
+  <li><strong>Jebakan Umum:</strong> Tertukar perkalian silang pada rumus perbandingan ruas garis, yaitu mengalikan \(m\) dengan \(\vec{a}\) alih-alih \(\vec{b}\).</li>
+</ul>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-square-root-variable"></i> Rumus &amp; Sifat Penting</h2>
+        <div class="rumus-box">
+          \[ \vec{a} \pm \vec{b} = \begin{pmatrix} a_1 \pm b_1 \\ a_2 \pm b_2 \\ a_3 \pm b_3 \end{pmatrix}, \qquad k\vec{a} = \begin{pmatrix} ka_1 \\ ka_2 \\ ka_3 \end{pmatrix} \]
+\[ \vec{p} = \frac{m\vec{b} + n\vec{a}}{m + n} \qquad (\text{untuk } AP : PB = m : n) \]
+\[ \text{Kolinear (segaris): } \vec{AC} = k\,\vec{AB} \]
+<ul>
+  <li>\(\vec{a}, \vec{b}, \vec{p}\) : vektor posisi titik \(A, B,\) dan titik pembagi \(P\)</li>
+  <li>\(m, n\) : angka perbandingan ruas garis \(AP : PB\)</li>
+  <li>\(k\) : bilangan skalar pengali</li>
+</ul>
+        </div>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-lightbulb"></i> Contoh Soal &amp; Pembahasan</h2>
+        
+        <div class="contoh-item">
+          <h4>Contoh Soal 1</h4>
+          <p>Diketahui \(\vec{a} = (2, -1, 3)\) dan \(\vec{b} = (1, 4, -2)\). Hitunglah \(2\vec{a} + \vec{b}\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1: Kalikan \(\vec{a}\) dengan skalar \(2\).</strong><br />\(2\vec{a} = (4, -2, 6)\).<br /><strong>Langkah 2: Jumlahkan komponen seletak dengan \(\vec{b}\).</strong><br />\(2\vec{a} + \vec{b} = (4 + 1,\; -2 + 4,\; 6 + (-2)) = (5, 2, 4)\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 2</h4>
+          <p>Diketahui titik \(A(1, 2)\) dan \(B(7, 8)\). Jika titik \(P\) terletak di antara \(A\) dan \(B\) dengan perbandingan \(AP : PB = 1 : 2\), tentukan koordinat titik \(P\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1: Identifikasi \(m = 1\) dan \(n = 2\).</strong><br /><strong>Langkah 2: Gunakan rumus perbandingan silang.</strong><br />\(\vec{p} = \frac{1(7, 8) + 2(1, 2)}{1 + 2} = \frac{(7, 8) + (2, 4)}{3} = \frac{(9, 12)}{3} = (3, 4)\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 3</h4>
+          <p>Diketahui tiga titik \(A(1, 2, -1)\), \(B(3, 6, 3)\), dan \(C(4, k, m)\) segaris (kolinear). Tentukan nilai \(k\) dan \(m\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1: Bentuk vektor \(\vec{AB}\) dan \(\vec{AC}\).</strong><br />\(\vec{AB} = B - A = (2, 4, 4)\).<br />\(\vec{AC} = C - A = (3, k - 2, m + 1)\).<br /><strong>Langkah 2: Gunakan syarat kolinear \(\vec{AC} = t\,\vec{AB}\).</strong><br />Dari komponen pertama: \(3 = 2t \implies t = \frac{3}{2}\).<br /><strong>Langkah 3: Hitung komponen kedua dan ketiga.</strong><br />\(k - 2 = \frac{3}{2}(4) = 6 \implies k = 8\).<br />\(m + 1 = \frac{3}{2}(4) = 6 \implies m = 5\).</p>
+        </div>
+      </section>
+
+      
+
+      <div class="sub-nav-bar">
+        <a href="materi-1.html" class="sub-nav-btn"><i class="fas fa-arrow-left"></i> Submateri 1</a>
+        <a href="../vektor-transformasi.html" class="sub-nav-btn"><i class="fas fa-th-list"></i> Semua Submateri</a>
+        <a href="materi-3.html" class="sub-nav-btn">Submateri 3 <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </main>
+
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <p class="clean-footer-desc">
+          Platform belajar mandiri matematika dan persiapan ujian seleksi CPNS/Kedinasan dengan materi terstruktur dan latihan soal interaktif.
+        </p>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600;"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px;"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

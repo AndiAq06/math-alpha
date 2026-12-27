@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Relasi, Fungsi, Domain, Kodomain &amp; Range (Bab 5: Fungsi Komposisi &amp; Invers) - MathAlpha</title>
+    <meta name="description" content="Membedakan fungsi dan bukan fungsi serta menentukan daerah asal alami dan daerah hasil Materi lengkap Matematika SMA dengan rumus, contoh soal, dan pembahasan." />
+    <link rel="stylesheet" href="/styles.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+    
+    <style>
+      body.clean-page-layout {
+        background-color: var(--bg-content, #ffffff);
+      }
+      .materi-section {
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin-bottom: 32px;
+        box-shadow: none;
+      }
+      .materi-section h2 {
+        font-size: 1.22rem;
+        font-weight: 700;
+        margin: 0 0 14px 0;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border-color, #e5e7eb);
+        color: var(--text-color, #111827);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .materi-section h2 i {
+        color: var(--text-color, #111827);
+        font-size: 1rem;
+      }
+      .materi-section p, .materi-section li {
+        line-height: 2.05;
+        color: var(--text-color, #1f2937);
+        font-size: 1.02rem;
+      }
+      .materi-section p {
+        margin-bottom: 12px;
+      }
+      .materi-section li {
+        margin-bottom: 6px;
+      }
+      .materi-section ul, .materi-section ol {
+        margin: 8px 0 10px 22px;
+      }
+      .rumus-box {
+        background: transparent !important;
+        border: none !important;
+        border-left: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding: 6px 0 !important;
+        margin: 12px 0 !important;
+        overflow-x: auto;
+      }
+      .rumus-box::before {
+        display: none !important;
+        content: none !important;
+      }
+      .contoh-item {
+        background: transparent;
+        border: none;
+        border-bottom: 1px dashed var(--border-color, #e5e7eb);
+        border-radius: 0;
+        padding: 4px 0 18px 0;
+        margin-bottom: 18px;
+      }
+      .contoh-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+        margin-bottom: 0;
+      }
+      .contoh-item h4 {
+        margin: 0 0 8px 0;
+        color: var(--text-color, #111827);
+        font-weight: 700;
+        font-size: 1.02rem;
+      }
+      .sub-nav-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 28px 0 10px 0;
+        padding-top: 18px;
+        border-top: 1px solid var(--border-color, #e5e7eb);
+      }
+      .sub-nav-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        border: 1px solid var(--border-color, #e5e7eb);
+        background: transparent;
+        color: var(--text-color, #111827);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.92rem;
+        transition: all 0.2s ease;
+      }
+      .sub-nav-btn:hover {
+        border-color: var(--text-color, #111827);
+        background: var(--bg-subtle, #f8fafc);
+      }
+    </style>
+
+  </head>
+  <body class="clean-page-layout">
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item"><a href="/tiu.html" class="site-nav-link"><i class="fas fa-brain"></i> TIU</a></li>
+            <li class="site-nav-item"><a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a></li>
+            <li class="site-nav-item"><a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a></li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link active">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item active"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <div class="site-nav-actions">
+          <button class="nav-theme-btn" id="navThemeToggle" type="button" aria-label="Ubah Tema Gelap/Terang" title="Ubah Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="mobile-nav-toggle" id="mobileNavToggle" type="button" aria-label="Buka Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="clean-main-container">
+      <nav class="clean-breadcrumb" aria-label="Breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i></a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="/matematika-sma.html">Matematika SMA</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="../fungsi-komposisi-invers.html">Bab 5: Fungsi Komposisi &amp; Invers</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <span class="current">Submateri 1</span>
+      </nav>
+
+      <header class="page-hero-banner">
+        <h1>1. Relasi, Fungsi, Domain, Kodomain &amp; Range</h1>
+        <p class="hero-subtitle">Membedakan fungsi dan bukan fungsi serta menentukan daerah asal alami dan daerah hasil</p>
+        <span class="hero-stat-badge">Bab 5: Fungsi Komposisi &amp; Invers &bull; Submateri 1 dari 9</span>
+      </header>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-book-open"></i> Konsep Dasar &amp; Penjelasan</h2>
+        <p>Dalam matematika, <strong>relasi</strong> dari himpunan \(A\) ke himpunan \(B\) adalah aturan yang memasangkan anggota-anggota himpunan \(A\) dengan anggota-anggota himpunan \(B\). Tidak ada batasan khusus pada relasi: satu anggota \(A\) boleh memiliki lebih dari satu pasangan di \(B\), atau bahkan tidak memiliki pasangan sama sekali. Namun, <strong>fungsi (pemetaan)</strong> adalah relasi khusus dengan dua syarat mutlak: <em>setiap</em> anggota himpunan asal \(A\) harus memiliki pasangan, dan pasangannya harus <em>tepat satu</em> di himpunan kawan \(B\).</p>
+<p>Jika diibaratkan sebagai mesin pengolah angka, domain adalah bahan baku yang boleh masuk ke dalam mesin agar mesin tidak rusak (terdefinisi). Jika sebuah fungsi dinyatakan dalam bentuk \(y = f(x)\), maka \(x\) disebut variabel bebas (input) dan \(y\) disebut variabel terikat (output). Dalam menentukan <strong>domain alami</strong> suatu fungsi real, kita harus menghindari operasi yang tidak terdefinisi dalam himpunan bilangan real, seperti pembagian dengan nol atau bilangan negatif di dalam akar berpangkat genap.</p>
+<ul>
+<li><strong>Domain (\(D_f\)):</strong> Daerah asal, yaitu himpunan semua nilai \(x\) agar \(f(x)\) bernilai real dan terdefinisi.</li>
+<li><strong>Kodomain (\(K_f\)):</strong> Daerah kawan, yaitu himpunan tujuan yang memuat semua kemungkinan nilai keluaran.</li>
+<li><strong>Range (\(R_f\)):</strong> Daerah hasil, yaitu himpunan bagian dari kodomain yang benar-benar menjadi pasangan dari anggota domain.</li>
+<li><strong>Jebakan umum:</strong> Saat mencari domain fungsi gabungan (misalnya pecahan yang pembilangnya berbentuk akar), jangan lupa mengiriskan semua syarat yang berlaku secara bersamaan!</li>
+</ul>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-square-root-variable"></i> Rumus &amp; Sifat Penting</h2>
+        <div class="rumus-box">
+          \[ f: A \to B \quad \text{dengan } y = f(x) \]
+<p><strong>Keterangan variabel &amp; himpunan:</strong></p>
+<ul>
+<li>\(A = D_f\): Daerah asal (domain).</li>
+<li>\(B = K_f\): Daerah kawan (kodomain).</li>
+<li>\(R_f = \{f(x) \mid x \in D_f\} \subseteq B\): Daerah hasil (range).</li>
+</ul>
+<p><strong>Syarat Domain Alami Fungsi Real:</strong></p>
+\[ \text{Bentuk Akar Genap: } f(x) = \sqrt[2n]{u(x)} \implies u(x) \ge 0 \]
+\[ \text{Bentuk Pecahan: } f(x) = \frac{p(x)}{q(x)} \implies q(x) \neq 0 \]
+\[ \text{Bentuk Akar di Penyebut: } f(x) = \frac{p(x)}{\sqrt{q(x)}} \implies q(x) > 0 \]
+\[ \text{Bentuk Logaritma: } f(x) = {}^{a}\!\log u(x) \implies u(x) > 0,\; a > 0,\; a \neq 1 \]
+        </div>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-lightbulb"></i> Contoh Soal &amp; Pembahasan</h2>
+        
+        <div class="contoh-item">
+          <h4>Contoh Soal 1</h4>
+          <p>Tentukan domain alami dari fungsi \(f(x) = \dfrac{\sqrt{x + 3}}{x - 2}\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Identifikasi syarat bentuk akar pada pembilang. Bilangan di dalam akar tidak boleh negatif, sehingga \(x + 3 \ge 0 \implies x \ge -3\).<br /><strong>Langkah 2:</strong> Identifikasi syarat penyebut pecahan. Penyebut tidak boleh bernilai nol, sehingga \(x - 2 \neq 0 \implies x \neq 2\).<br /><strong>Langkah 3:</strong> Iris kedua syarat tersebut. Jadi, domain alaminya adalah \(D_f = \{x \mid x \ge -3,\; x \neq 2,\; x \in \mathbb{R}\}\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 2</h4>
+          <p>Tentukan domain dan range dari fungsi kuadrat \(g(x) = x^2 - 4x + 7\) untuk \(x \in \mathbb{R}\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Karena \(g(x)\) merupakan fungsi polinomial (tidak ada akar maupun penyebut), fungsi terdefinisi untuk semua bilangan real. Jadi \(D_g = \{x \mid x \in \mathbb{R}\}\).<br /><strong>Langkah 2:</strong> Ubah fungsi ke bentuk kuadrat sempurna untuk melihat nilai minimumnya: \(g(x) = (x - 2)^2 + 3\).<br /><strong>Langkah 3:</strong> Karena \((x - 2)^2 \ge 0\) untuk setiap \(x \in \mathbb{R}\), maka nilai \(g(x) \ge 3\). Jadi daerah hasilnya adalah \(R_g = \{y \mid y \ge 3,\; y \in \mathbb{R}\}\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 3</h4>
+          <p>Tentukan domain alami dari \(h(x) = \sqrt{16 - x^2}\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Terapkan syarat dalam akar: \(16 - x^2 \ge 0 \iff x^2 - 16 \le 0\).<br /><strong>Langkah 2:</strong> Faktorkan pertidaksamaan kuadrat: \((x - 4)(x + 4) \le 0\), sehingga pembuat nolnya adalah \(x = -4\) dan \(x = 4\).<br /><strong>Langkah 3:</strong> Dengan uji garis bilangan, daerah yang memenuhi \(\le 0\) berada di antara \(-4\) dan \(4\). Jadi \(D_h = \{x \mid -4 \le x \le 4,\; x \in \mathbb{R}\}\).</p>
+        </div>
+      </section>
+
+      
+
+      <div class="sub-nav-bar">
+        <a href="../fungsi-komposisi-invers.html" class="sub-nav-btn"><i class="fas fa-list"></i> Daftar Submateri</a>
+        <a href="../fungsi-komposisi-invers.html" class="sub-nav-btn"><i class="fas fa-th-list"></i> Semua Submateri</a>
+        <a href="materi-2.html" class="sub-nav-btn">Submateri 2 <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </main>
+
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <p class="clean-footer-desc">
+          Platform belajar mandiri matematika dan persiapan ujian seleksi CPNS/Kedinasan dengan materi terstruktur dan latihan soal interaktif.
+        </p>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600;"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px;"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

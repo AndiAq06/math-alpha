@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pertidaksamaan Logaritma &amp; Aplikasi Pertumbuhan (Bab 3: Eksponen &amp; Logaritma) - MathAlpha</title>
+    <meta name="description" content="Menentukan himpunan penyelesaian pertidaksamaan logaritma dan model pertumbuhan/peluruhan Materi lengkap Matematika SMA dengan rumus, contoh soal, dan pembahasan." />
+    <link rel="stylesheet" href="/styles.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+    
+    <style>
+      body.clean-page-layout {
+        background-color: var(--bg-content, #ffffff);
+      }
+      .materi-section {
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin-bottom: 32px;
+        box-shadow: none;
+      }
+      .materi-section h2 {
+        font-size: 1.22rem;
+        font-weight: 700;
+        margin: 0 0 14px 0;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border-color, #e5e7eb);
+        color: var(--text-color, #111827);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .materi-section h2 i {
+        color: var(--text-color, #111827);
+        font-size: 1rem;
+      }
+      .materi-section p, .materi-section li {
+        line-height: 2.05;
+        color: var(--text-color, #1f2937);
+        font-size: 1.02rem;
+      }
+      .materi-section p {
+        margin-bottom: 12px;
+      }
+      .materi-section li {
+        margin-bottom: 6px;
+      }
+      .materi-section ul, .materi-section ol {
+        margin: 8px 0 10px 22px;
+      }
+      .rumus-box {
+        background: transparent !important;
+        border: none !important;
+        border-left: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding: 6px 0 !important;
+        margin: 12px 0 !important;
+        overflow-x: auto;
+      }
+      .rumus-box::before {
+        display: none !important;
+        content: none !important;
+      }
+      .contoh-item {
+        background: transparent;
+        border: none;
+        border-bottom: 1px dashed var(--border-color, #e5e7eb);
+        border-radius: 0;
+        padding: 4px 0 18px 0;
+        margin-bottom: 18px;
+      }
+      .contoh-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+        margin-bottom: 0;
+      }
+      .contoh-item h4 {
+        margin: 0 0 8px 0;
+        color: var(--text-color, #111827);
+        font-weight: 700;
+        font-size: 1.02rem;
+      }
+      .sub-nav-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 28px 0 10px 0;
+        padding-top: 18px;
+        border-top: 1px solid var(--border-color, #e5e7eb);
+      }
+      .sub-nav-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        border: 1px solid var(--border-color, #e5e7eb);
+        background: transparent;
+        color: var(--text-color, #111827);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.92rem;
+        transition: all 0.2s ease;
+      }
+      .sub-nav-btn:hover {
+        border-color: var(--text-color, #111827);
+        background: var(--bg-subtle, #f8fafc);
+      }
+    </style>
+
+  </head>
+  <body class="clean-page-layout">
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item"><a href="/tiu.html" class="site-nav-link"><i class="fas fa-brain"></i> TIU</a></li>
+            <li class="site-nav-item"><a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a></li>
+            <li class="site-nav-item"><a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a></li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link active">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item active"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <div class="site-nav-actions">
+          <button class="nav-theme-btn" id="navThemeToggle" type="button" aria-label="Ubah Tema Gelap/Terang" title="Ubah Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="mobile-nav-toggle" id="mobileNavToggle" type="button" aria-label="Buka Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="clean-main-container">
+      <nav class="clean-breadcrumb" aria-label="Breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i></a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="/matematika-sma.html">Matematika SMA</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="../eksponen-logaritma.html">Bab 3: Eksponen &amp; Logaritma</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <span class="current">Submateri 9</span>
+      </nav>
+
+      <header class="page-hero-banner">
+        <h1>9. Pertidaksamaan Logaritma &amp; Aplikasi Pertumbuhan</h1>
+        <p class="hero-subtitle">Menentukan himpunan penyelesaian pertidaksamaan logaritma dan model pertumbuhan/peluruhan</p>
+        <span class="hero-stat-badge">Bab 3: Eksponen &amp; Logaritma &bull; Submateri 9 dari 10</span>
+      </header>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-book-open"></i> Konsep Dasar &amp; Penjelasan</h2>
+        <p>Pada <strong>pertidaksamaan logaritma</strong>, aturan tanda sama persis dengan pertidaksamaan eksponen: jika basis \(a > 1\), tanda pertidaksamaan <strong>tetap</strong>; jika \(0 < a < 1\), tanda pertidaksamaan <strong>dibalik</strong>. Namun, jangan pernah melupakan langkah kedua yaitu <strong>irisan dengan syarat numerus (\(> 0\))</strong>!</p>
+<p>Selain itu, konsep eksponen dan logaritma juga menjadi dasar pemodelan <strong>pertumbuhan</strong> (seperti bunga majemuk dan pembelahan bakteri) serta <strong>peluruhan</strong> (seperti penyusutan harga barang dan peluruhan zat radioaktif). Logaritma digunakan ketika kita ingin mencari waktu \(t\) yang terletak di pangkat.</p>
+<ul>
+  <li><strong>Langkah pertidaksamaan:</strong> (1) Selesaikan pertidaksamaan sesuai basisnya, (2) Cari syarat semua numerus \(> 0\), (3) Ambil <strong>irisan</strong> dari keduanya pada garis bilangan.</li>
+  <li><strong>Pertumbuhan vs Peluruhan:</strong> Pertumbuhan memakai tanda tambah \((1 + r)^t\), sedangkan peluruhan memakai tanda kurang \((1 - r)^t\).</li>
+  <li><strong>Jebakan umum:</strong> Lupa mengiris hasil pertidaksamaan logaritma dengan syarat numerus, misalnya menulis \(^2\log(x - 1) < 3 \implies x < 9\) tanpa batas bawah \(x > 1\).</li>
+</ul>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-square-root-variable"></i> Rumus &amp; Sifat Penting</h2>
+        <div class="rumus-box">
+          <ul>
+  <li><strong>Pertidaksamaan Logaritma (\(a > 1\)):</strong> \(^a\log f(x) > \,^a\log g(x) \iff f(x) > g(x)\) dan \(f(x), g(x) > 0\)</li>
+  <li><strong>Pertidaksamaan Logaritma (\(0 < a < 1\)):</strong> \(^a\log f(x) > \,^a\log g(x) \iff f(x) < g(x)\) dan \(f(x), g(x) > 0\)</li>
+</ul>
+\[ N_t = N_0 (1 + r)^t \quad (\text{pertumbuhan}), \qquad N_t = N_0 (1 - r)^t \quad (\text{peluruhan}) \]
+<ul>
+  <li>\(N_t\) = jumlah/nilai pada periode ke-\(t\)</li>
+  <li>\(N_0\) = jumlah/nilai awal (\(t = 0\))</li>
+  <li>\(r\) = laju pertumbuhan atau peluruhan per periode (dalam desimal/pecahan)</li>
+  <li>\(t\) = banyaknya periode waktu</li>
+</ul>
+        </div>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-lightbulb"></i> Contoh Soal &amp; Pembahasan</h2>
+        
+        <div class="contoh-item">
+          <h4>Contoh Soal 1</h4>
+          <p>Tentukan himpunan penyelesaian dari \(^2\log(x - 1) < 3\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Tulis syarat numerus: \(x - 1 > 0 \implies x > 1\).<br /><strong>Langkah 2:</strong> Ubah ruas kanan menjadi logaritma basis \(2\): \(3 = \,^2\log 2^3 = \,^2\log 8\).<br />\(^2\log(x - 1) < \,^2\log 8\)<br />Karena basis \(2 > 1\), tanda tetap: \(x - 1 < 8 \implies x < 9\).<br /><strong>Langkah 3:</strong> Irisan dari \(x > 1\) dan \(x < 9\) adalah \(1 < x < 9\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 2</h4>
+          <p>Tentukan himpunan penyelesaian dari \(^{1/2}\log(x + 2) \ge -2\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Syarat numerus: \(x + 2 > 0 \implies x > -2\).<br /><strong>Langkah 2:</strong> Ubah \(-2 = \,^{1/2}\log\left(\frac{1}{2}\right)^{-2} = \,^{1/2}\log 4\).<br />Karena basis \(0 < \frac{1}{2} < 1\), tanda pertidaksamaan dibalik: \(x + 2 \le 4 \implies x \le 2\).<br /><strong>Langkah 3:</strong> Irisan dari \(x > -2\) dan \(x \le 2\) adalah \(-2 < x \le 2\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 3</h4>
+          <p>Suatu koloni bakteri berjumlah \(100\) ekor membelah diri menjadi dua kali lipat setiap \(2\) jam. Berapa banyak bakteri setelah \(6\) jam?</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Tentukan \(N_0 = 100\), rasio pengali \(= 2\), dan banyak periode pembelahan \(t = \frac{6}{2} = 3\) kali.<br /><strong>Langkah 2:</strong> Hitung \(N_3 = 100 \cdot 2^3 = 100 \cdot 8 = 800\) bakteri.</p>
+        </div>
+      </section>
+
+      
+
+      <div class="sub-nav-bar">
+        <a href="materi-8.html" class="sub-nav-btn"><i class="fas fa-arrow-left"></i> Submateri 8</a>
+        <a href="../eksponen-logaritma.html" class="sub-nav-btn"><i class="fas fa-th-list"></i> Semua Submateri</a>
+        <a href="materi-10.html" class="sub-nav-btn">Submateri 10 <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </main>
+
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <p class="clean-footer-desc">
+          Platform belajar mandiri matematika dan persiapan ujian seleksi CPNS/Kedinasan dengan materi terstruktur dan latihan soal interaktif.
+        </p>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600;"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px;"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

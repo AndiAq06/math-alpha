@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ukuran Sudut &amp; Perbandingan pada Segitiga Siku-Siku (Bab 6: Trigonometri) - MathAlpha</title>
+    <meta name="description" content="Konversi derajat ke radian serta definisi sinus, kosinus, tangen, kosekan, sekan &amp; kotangen Materi lengkap Matematika SMA dengan rumus, contoh soal, dan pembahasan." />
+    <link rel="stylesheet" href="/styles.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+    
+    <style>
+      body.clean-page-layout {
+        background-color: var(--bg-content, #ffffff);
+      }
+      .materi-section {
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin-bottom: 32px;
+        box-shadow: none;
+      }
+      .materi-section h2 {
+        font-size: 1.22rem;
+        font-weight: 700;
+        margin: 0 0 14px 0;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border-color, #e5e7eb);
+        color: var(--text-color, #111827);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .materi-section h2 i {
+        color: var(--text-color, #111827);
+        font-size: 1rem;
+      }
+      .materi-section p, .materi-section li {
+        line-height: 2.05;
+        color: var(--text-color, #1f2937);
+        font-size: 1.02rem;
+      }
+      .materi-section p {
+        margin-bottom: 12px;
+      }
+      .materi-section li {
+        margin-bottom: 6px;
+      }
+      .materi-section ul, .materi-section ol {
+        margin: 8px 0 10px 22px;
+      }
+      .rumus-box {
+        background: transparent !important;
+        border: none !important;
+        border-left: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding: 6px 0 !important;
+        margin: 12px 0 !important;
+        overflow-x: auto;
+      }
+      .rumus-box::before {
+        display: none !important;
+        content: none !important;
+      }
+      .contoh-item {
+        background: transparent;
+        border: none;
+        border-bottom: 1px dashed var(--border-color, #e5e7eb);
+        border-radius: 0;
+        padding: 4px 0 18px 0;
+        margin-bottom: 18px;
+      }
+      .contoh-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+        margin-bottom: 0;
+      }
+      .contoh-item h4 {
+        margin: 0 0 8px 0;
+        color: var(--text-color, #111827);
+        font-weight: 700;
+        font-size: 1.02rem;
+      }
+      .sub-nav-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 28px 0 10px 0;
+        padding-top: 18px;
+        border-top: 1px solid var(--border-color, #e5e7eb);
+      }
+      .sub-nav-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        border: 1px solid var(--border-color, #e5e7eb);
+        background: transparent;
+        color: var(--text-color, #111827);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.92rem;
+        transition: all 0.2s ease;
+      }
+      .sub-nav-btn:hover {
+        border-color: var(--text-color, #111827);
+        background: var(--bg-subtle, #f8fafc);
+      }
+    </style>
+
+  </head>
+  <body class="clean-page-layout">
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item"><a href="/tiu.html" class="site-nav-link"><i class="fas fa-brain"></i> TIU</a></li>
+            <li class="site-nav-item"><a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a></li>
+            <li class="site-nav-item"><a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a></li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link active">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item active"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <div class="site-nav-actions">
+          <button class="nav-theme-btn" id="navThemeToggle" type="button" aria-label="Ubah Tema Gelap/Terang" title="Ubah Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="mobile-nav-toggle" id="mobileNavToggle" type="button" aria-label="Buka Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="clean-main-container">
+      <nav class="clean-breadcrumb" aria-label="Breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i></a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="/matematika-sma.html">Matematika SMA</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="../trigonometri.html">Bab 6: Trigonometri</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <span class="current">Submateri 1</span>
+      </nav>
+
+      <header class="page-hero-banner">
+        <h1>1. Ukuran Sudut &amp; Perbandingan pada Segitiga Siku-Siku</h1>
+        <p class="hero-subtitle">Konversi derajat ke radian serta definisi sinus, kosinus, tangen, kosekan, sekan &amp; kotangen</p>
+        <span class="hero-stat-badge">Bab 6: Trigonometri &bull; Submateri 1 dari 11</span>
+      </header>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-book-open"></i> Konsep Dasar &amp; Penjelasan</h2>
+        <p><strong>Trigonometri</strong> berasal dari bahasa Yunani yang berarti pengukuran segitiga. Dalam mengukur besar suatu sudut, kita mengenal dua satuan utama: <strong>derajat</strong> (\(^\circ\)) di mana satu putaran penuh bernilai \(360^\circ\), dan <strong>radian</strong> (\(\text{rad}\)) di mana satu putaran penuh bernilai \(2\pi\text{ rad}\). Dari hubungan tersebut, diperoleh kesetaraan dasar bahwa \(180^\circ = \pi\text{ rad}\).</p>
+<p>Pada sebuah segitiga siku-siku dengan salah satu sudut lancip \(\alpha\), sisi-sisinya diberi nama relatif terhadap posisi sudut \(\alpha\): <strong>sisi depan (de)</strong> yang berada tepat di seberang sudut \(\alpha\), <strong>sisi samping (sa)</strong> yang mengapit sudut \(\alpha\) bersama sisi miring, dan <strong>sisi miring / hipotenusa (mi)</strong> yang selalu berada di depan sudut siku-siku \(90^\circ\) serta merupakan sisi terpanjang. Keenam perbandingan trigonometri dibentuk dari rasio panjang ketiga sisi ini.</p>
+<ul>
+<li><strong>Jembatan keledai:</strong> Ingat singkatan <strong>SinDeMi</strong> (Sin = Depan/Miring), <strong>CosSaMi</strong> (Cos = Samping/Miring), dan <strong>TanDeSa</strong> (Tan = Depan/Samping).</li>
+<li><strong>Kebalikan fungsi:</strong> Kosekan (\(\csc\)) kebalikan sinus, sekan (\(\sec\)) kebalikan kosinus, dan kotangen (\(\cot\)) kebalikan tangen.</li>
+<li><strong>Jebakan umum:</strong> Sisi "depan" dan "samping" akan bertukar jika sudut pandangnya berpindah dari \(\alpha\) ke sudut lancip lainnya, sedangkan sisi "miring" selalu tetap!</li>
+</ul>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-square-root-variable"></i> Rumus &amp; Sifat Penting</h2>
+        <div class="rumus-box">
+          \[ 180^\circ = \pi \text{ rad}, \qquad 1\text{ rad} \approx 57{,}3^\circ \]
+\[ \text{Derajat ke Radian: } \theta^\circ \times \frac{\pi}{180^\circ}, \qquad \text{Radian ke Derajat: } \theta\text{ rad} \times \frac{180^\circ}{\pi} \]
+\[ \sin\alpha = \frac{\text{de}}{\text{mi}}, \qquad \cos\alpha = \frac{\text{sa}}{\text{mi}}, \qquad \tan\alpha = \frac{\text{de}}{\text{sa}} \]
+\[ \csc\alpha = \frac{\text{mi}}{\text{de}} = \frac{1}{\sin\alpha}, \qquad \sec\alpha = \frac{\text{mi}}{\text{sa}} = \frac{1}{\cos\alpha}, \qquad \cot\alpha = \frac{\text{sa}}{\text{de}} = \frac{1}{\tan\alpha} \]
+<p><strong>Keterangan simbol:</strong></p>
+<ul>
+<li>\(\text{de}\): Panjang sisi di depan sudut \(\alpha\).</li>
+<li>\(\text{sa}\): Panjang sisi di samping sudut \(\alpha\).</li>
+<li>\(\text{mi}\): Panjang sisi miring (hipotenusa), berlaku \(\text{mi}^2 = \text{de}^2 + \text{sa}^2\).</li>
+</ul>
+        </div>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-lightbulb"></i> Contoh Soal &amp; Pembahasan</h2>
+        
+        <div class="contoh-item">
+          <h4>Contoh Soal 1</h4>
+          <p>Diketahui segitiga siku-siku dengan \(\sin\alpha = \frac{3}{5}\) dan \(\alpha\) sudut lancip. Tentukan nilai \(\cos\alpha\), \(\tan\alpha\), dan \(\sec\alpha\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Dari \(\sin\alpha = \frac{\text{de}}{\text{mi}} = \frac{3}{5}\), misalkan \(\text{de} = 3\) dan \(\text{mi} = 5\).<br /><strong>Langkah 2:</strong> Cari sisi samping dengan teorema Pythagoras: \(\text{sa} = \sqrt{5^2 - 3^2} = \sqrt{25 - 9} = \sqrt{16} = 4\).<br /><strong>Langkah 3:</strong> Hitung perbandingan lainnya: \(\cos\alpha = \frac{\text{sa}}{\text{mi}} = \frac{4}{5}\), \(\tan\alpha = \frac{\text{de}}{\text{sa}} = \frac{3}{4}\), dan \(\sec\alpha = \frac{1}{\cos\alpha} = \frac{5}{4}\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 2</h4>
+          <p>Konversikan sudut \(135^\circ\) ke dalam radian, dan konversikan \(\frac{5}{6}\pi\text{ rad}\) ke dalam derajat.</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Ubah derajat ke radian: \(135^\circ \times \frac{\pi}{180^\circ} = \frac{3}{4}\pi\text{ rad}\).<br /><strong>Langkah 2:</strong> Ubah radian ke derajat: \(\frac{5}{6}\pi \times \frac{180^\circ}{\pi} = 5 \times 30^\circ = 150^\circ\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 3</h4>
+          <p>Seorang pengamat berdiri sejauh \(12\text{ m}\) dari kaki tiang bendera. Jika sudut elevasi ke puncak tiang adalah \(\alpha\) dengan \(\tan\alpha = \frac{2}{3}\), berapakah tinggi tiang di atas mata pengamat?</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Identifikasi sisi: jarak mendatar pengamat ke tiang adalah sisi samping (\(\text{sa} = 12\text{ m}\)), dan tinggi tiang adalah sisi depan (\(\text{de} = h\)).<br /><strong>Langkah 2:</strong> Gunakan perbandingan tangen: \(\tan\alpha = \frac{\text{de}}{\text{sa}} \implies \frac{2}{3} = \frac{h}{12}\).<br /><strong>Langkah 3:</strong> Kalikan silang: \(3h = 24 \implies h = 8\text{ m}\).</p>
+        </div>
+      </section>
+
+      
+
+      <div class="sub-nav-bar">
+        <a href="../trigonometri.html" class="sub-nav-btn"><i class="fas fa-list"></i> Daftar Submateri</a>
+        <a href="../trigonometri.html" class="sub-nav-btn"><i class="fas fa-th-list"></i> Semua Submateri</a>
+        <a href="materi-2.html" class="sub-nav-btn">Submateri 2 <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </main>
+
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <p class="clean-footer-desc">
+          Platform belajar mandiri matematika dan persiapan ujian seleksi CPNS/Kedinasan dengan materi terstruktur dan latihan soal interaktif.
+        </p>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600;"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px;"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

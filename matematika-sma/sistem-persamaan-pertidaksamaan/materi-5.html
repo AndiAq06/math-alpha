@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pertidaksamaan Linear &amp; Kuadrat Satu Variabel (Bab 4: Sistem Persamaan &amp; Pertidaksamaan) - MathAlpha</title>
+    <meta name="description" content="Penggunaan garis bilangan, pembuat nol, dan uji tanda interval penyelesaian Materi lengkap Matematika SMA dengan rumus, contoh soal, dan pembahasan." />
+    <link rel="stylesheet" href="/styles.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+    
+    <style>
+      body.clean-page-layout {
+        background-color: var(--bg-content, #ffffff);
+      }
+      .materi-section {
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin-bottom: 32px;
+        box-shadow: none;
+      }
+      .materi-section h2 {
+        font-size: 1.22rem;
+        font-weight: 700;
+        margin: 0 0 14px 0;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border-color, #e5e7eb);
+        color: var(--text-color, #111827);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .materi-section h2 i {
+        color: var(--text-color, #111827);
+        font-size: 1rem;
+      }
+      .materi-section p, .materi-section li {
+        line-height: 2.05;
+        color: var(--text-color, #1f2937);
+        font-size: 1.02rem;
+      }
+      .materi-section p {
+        margin-bottom: 12px;
+      }
+      .materi-section li {
+        margin-bottom: 6px;
+      }
+      .materi-section ul, .materi-section ol {
+        margin: 8px 0 10px 22px;
+      }
+      .rumus-box {
+        background: transparent !important;
+        border: none !important;
+        border-left: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding: 6px 0 !important;
+        margin: 12px 0 !important;
+        overflow-x: auto;
+      }
+      .rumus-box::before {
+        display: none !important;
+        content: none !important;
+      }
+      .contoh-item {
+        background: transparent;
+        border: none;
+        border-bottom: 1px dashed var(--border-color, #e5e7eb);
+        border-radius: 0;
+        padding: 4px 0 18px 0;
+        margin-bottom: 18px;
+      }
+      .contoh-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+        margin-bottom: 0;
+      }
+      .contoh-item h4 {
+        margin: 0 0 8px 0;
+        color: var(--text-color, #111827);
+        font-weight: 700;
+        font-size: 1.02rem;
+      }
+      .sub-nav-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 28px 0 10px 0;
+        padding-top: 18px;
+        border-top: 1px solid var(--border-color, #e5e7eb);
+      }
+      .sub-nav-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        border: 1px solid var(--border-color, #e5e7eb);
+        background: transparent;
+        color: var(--text-color, #111827);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.92rem;
+        transition: all 0.2s ease;
+      }
+      .sub-nav-btn:hover {
+        border-color: var(--text-color, #111827);
+        background: var(--bg-subtle, #f8fafc);
+      }
+    </style>
+
+  </head>
+  <body class="clean-page-layout">
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item"><a href="/tiu.html" class="site-nav-link"><i class="fas fa-brain"></i> TIU</a></li>
+            <li class="site-nav-item"><a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a></li>
+            <li class="site-nav-item"><a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a></li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link active">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item active"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <div class="site-nav-actions">
+          <button class="nav-theme-btn" id="navThemeToggle" type="button" aria-label="Ubah Tema Gelap/Terang" title="Ubah Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="mobile-nav-toggle" id="mobileNavToggle" type="button" aria-label="Buka Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="clean-main-container">
+      <nav class="clean-breadcrumb" aria-label="Breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i></a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="/matematika-sma.html">Matematika SMA</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="../sistem-persamaan-pertidaksamaan.html">Bab 4: Sistem Persamaan &amp; Pertidaksamaan</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <span class="current">Submateri 5</span>
+      </nav>
+
+      <header class="page-hero-banner">
+        <h1>5. Pertidaksamaan Linear &amp; Kuadrat Satu Variabel</h1>
+        <p class="hero-subtitle">Penggunaan garis bilangan, pembuat nol, dan uji tanda interval penyelesaian</p>
+        <span class="hero-stat-badge">Bab 4: Sistem Persamaan &amp; Pertidaksamaan &bull; Submateri 5 dari 9</span>
+      </header>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-book-open"></i> Konsep Dasar &amp; Penjelasan</h2>
+        <p>Pada pertidaksamaan linear satu variabel, penyelesaian dilakukan layaknya persamaan biasa, dengan satu aturan emas: <strong>tanda pertidaksamaan harus dibalik apabila kedua ruas dikali atau dibagi dengan bilangan negatif</strong>. Untuk pertidaksamaan kuadrat, kita tidak bisa langsung memindahkan suku seperti linear, melainkan harus menggunakan <strong>metode garis bilangan</strong>.</p>
+<p>Langkah penyelesaian pertidaksamaan kuadrat adalah: nolkan ruas kanan, faktorkan ruas kiri untuk menemukan nilai pembuat nol, gambarkan pembuat nol pada garis bilangan (bulat penuh jika ada tanda sama dengan \(\le, \ge\); bulat kosong jika \(<, >\)), lalu uji tanda tiap interval untuk memilih daerah yang diminta.</p>
+<ul>
+  <li><strong>Uji titik paling mudah:</strong> Pilih \(x = 0\) (jika \(0\) bukan pembuat nol) untuk menentukan tanda daerah tempat \(0\) berada, lalu tanda interval di sebelahnya akan berselang-seling jika akar-akarnya berderajat ganjil.</li>
+  <li><strong>Bentuk definit positif:</strong> Jika suatu faktor kuadrat memiliki \(a > 0\) dan \(D < 0\), faktor itu selalu positif sehingga boleh diabaikan.</li>
+  <li><strong>Jebakan umum:</strong> Menulis akar \(x^2 > 9\) sebagai \(x > \pm 3\). Seharusnya faktorkan menjadi \((x - 3)(x + 3) > 0\) lalu uji pada garis bilangan sehingga diperoleh \(x < -3\) atau \(x > 3\).</li>
+</ul>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-square-root-variable"></i> Rumus &amp; Sifat Penting</h2>
+        <div class="rumus-box">
+          \[ ax^2 + bx + c > 0 \quad \text{atau} \quad ax^2 + bx + c < 0 \quad (a > 0) \]
+<ul>
+  <li>\((x - x_1)(x - x_2) < 0\) (dengan \(x_1 < x_2\)) \(\implies\) himpunan penyelesaian berada <strong>di antara</strong> akar: \(x_1 < x < x_2\)</li>
+  <li>\((x - x_1)(x - x_2) > 0\) (dengan \(x_1 < x_2\)) \(\implies\) himpunan penyelesaian berada <strong>di luar</strong> akar: \(x < x_1\) atau \(x > x_2\)</li>
+</ul>
+        </div>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-lightbulb"></i> Contoh Soal &amp; Pembahasan</h2>
+        
+        <div class="contoh-item">
+          <h4>Contoh Soal 1</h4>
+          <p>Tentukan himpunan penyelesaian dari \(x^2 - 5x + 6 < 0\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Faktorkan ruas kiri: \((x - 2)(x - 3) < 0\). Pembuat nolnya adalah \(x = 2\) dan \(x = 3\) (bulat kosong karena tanda \(<\)).<br /><strong>Langkah 2:</strong> Uji titik \(x = 0\): \((0 - 2)(0 - 3) = +6 > 0\) (bertanda positif). Daerah di sebelah kiri \(2\) positif, di antara \(2\) dan \(3\) negatif, dan di kanan \(3\) positif.<br /><strong>Langkah 3:</strong> Karena yang diminta \(< 0\) (negatif), maka \(\text{HP} = \{x \mid 2 < x < 3\}\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 2</h4>
+          <p>Tentukan nilai \(x\) yang memenuhi \(x^2 - 9 \ge 0\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Faktorkan: \((x - 3)(x + 3) \ge 0\). Pembuat nolnya \(x = -3\) dan \(x = 3\) (bulat penuh).<br /><strong>Langkah 2:</strong> Uji \(x = 0\): \((0 - 3)(0 + 3) = -9 < 0\) (negatif). Maka daerah positif berada di luar \(-3\) dan \(3\).<br /><strong>Langkah 3:</strong> Karena diminta \(\ge 0\) (positif), maka \(x \le -3\) atau \(x \ge 3\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 3</h4>
+          <p>Selesaikan pertidaksamaan \(-2x^2 + 5x + 3 > 0\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Kalikan kedua ruas dengan \(-1\) agar koefisien \(x^2\) positif, sehingga tanda dibalik: \(2x^2 - 5x - 3 < 0\).<br /><strong>Langkah 2:</strong> Faktorkan: \((2x + 1)(x - 3) < 0\). Pembuat nol: \(x = -\frac{1}{2}\) dan \(x = 3\).<br /><strong>Langkah 3:</strong> Karena tanda akhir \(< 0\), daerahnya di antara pembuat nol: \(-\frac{1}{2} < x < 3\).</p>
+        </div>
+      </section>
+
+      
+
+      <div class="sub-nav-bar">
+        <a href="materi-4.html" class="sub-nav-btn"><i class="fas fa-arrow-left"></i> Submateri 4</a>
+        <a href="../sistem-persamaan-pertidaksamaan.html" class="sub-nav-btn"><i class="fas fa-th-list"></i> Semua Submateri</a>
+        <a href="materi-6.html" class="sub-nav-btn">Submateri 6 <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </main>
+
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <p class="clean-footer-desc">
+          Platform belajar mandiri matematika dan persiapan ujian seleksi CPNS/Kedinasan dengan materi terstruktur dan latihan soal interaktif.
+        </p>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600;"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px;"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

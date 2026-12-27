@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Variansi (Ragam) &amp; Simpangan Baku (Bab 13: Statistika) - MathAlpha</title>
+    <meta name="description" content="Menghitung tingkat keragaman data tunggal dan kelompok dengan rumus ragam dan standar deviasi Materi lengkap Matematika SMA dengan rumus, contoh soal, dan pembahasan." />
+    <link rel="stylesheet" href="/styles.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+    
+    <style>
+      body.clean-page-layout {
+        background-color: var(--bg-content, #ffffff);
+      }
+      .materi-section {
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin-bottom: 32px;
+        box-shadow: none;
+      }
+      .materi-section h2 {
+        font-size: 1.22rem;
+        font-weight: 700;
+        margin: 0 0 14px 0;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border-color, #e5e7eb);
+        color: var(--text-color, #111827);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .materi-section h2 i {
+        color: var(--text-color, #111827);
+        font-size: 1rem;
+      }
+      .materi-section p, .materi-section li {
+        line-height: 2.05;
+        color: var(--text-color, #1f2937);
+        font-size: 1.02rem;
+      }
+      .materi-section p {
+        margin-bottom: 12px;
+      }
+      .materi-section li {
+        margin-bottom: 6px;
+      }
+      .materi-section ul, .materi-section ol {
+        margin: 8px 0 10px 22px;
+      }
+      .rumus-box {
+        background: transparent !important;
+        border: none !important;
+        border-left: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding: 6px 0 !important;
+        margin: 12px 0 !important;
+        overflow-x: auto;
+      }
+      .rumus-box::before {
+        display: none !important;
+        content: none !important;
+      }
+      .contoh-item {
+        background: transparent;
+        border: none;
+        border-bottom: 1px dashed var(--border-color, #e5e7eb);
+        border-radius: 0;
+        padding: 4px 0 18px 0;
+        margin-bottom: 18px;
+      }
+      .contoh-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+        margin-bottom: 0;
+      }
+      .contoh-item h4 {
+        margin: 0 0 8px 0;
+        color: var(--text-color, #111827);
+        font-weight: 700;
+        font-size: 1.02rem;
+      }
+      .sub-nav-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 28px 0 10px 0;
+        padding-top: 18px;
+        border-top: 1px solid var(--border-color, #e5e7eb);
+      }
+      .sub-nav-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        border: 1px solid var(--border-color, #e5e7eb);
+        background: transparent;
+        color: var(--text-color, #111827);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.92rem;
+        transition: all 0.2s ease;
+      }
+      .sub-nav-btn:hover {
+        border-color: var(--text-color, #111827);
+        background: var(--bg-subtle, #f8fafc);
+      }
+    </style>
+
+  </head>
+  <body class="clean-page-layout">
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item"><a href="/tiu.html" class="site-nav-link"><i class="fas fa-brain"></i> TIU</a></li>
+            <li class="site-nav-item"><a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a></li>
+            <li class="site-nav-item"><a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a></li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link active">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item active"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <div class="site-nav-actions">
+          <button class="nav-theme-btn" id="navThemeToggle" type="button" aria-label="Ubah Tema Gelap/Terang" title="Ubah Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="mobile-nav-toggle" id="mobileNavToggle" type="button" aria-label="Buka Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="clean-main-container">
+      <nav class="clean-breadcrumb" aria-label="Breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i></a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="/matematika-sma.html">Matematika SMA</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="../statistika.html">Bab 13: Statistika</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <span class="current">Submateri 7</span>
+      </nav>
+
+      <header class="page-hero-banner">
+        <h1>7. Variansi (Ragam) &amp; Simpangan Baku</h1>
+        <p class="hero-subtitle">Menghitung tingkat keragaman data tunggal dan kelompok dengan rumus ragam dan standar deviasi</p>
+        <span class="hero-stat-badge">Bab 13: Statistika &bull; Submateri 7 dari 9</span>
+      </header>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-book-open"></i> Konsep Dasar &amp; Penjelasan</h2>
+        <p>Selain menggunakan nilai mutlak pada simpangan rata-rata, cara paling populer dalam statistika untuk menghindari jumlah simpangan bernilai nol adalah dengan <strong>mengkuadratkan</strong> setiap selisih terhadap rata-rata. Rata-rata dari kuadrat simpangan tersebut dinamakan <strong>variansi atau ragam (\(s^2\))</strong>.</p>
+<p>Karena satuannya ikut terkuadratkan (misalnya dari cm menjadi \(\text{cm}^2\)), variansi ditarik akarnya untuk mengembalikan ke satuan asal. Hasil akar dari variansi inilah yang disebut <strong>simpangan baku atau standar deviasi (\(s\))</strong>. Semakin kecil nilai \(s\), data semakin homogen (seragam/mengumpul di sekitar rata-rata); semakin besar nilai \(s\), data semakin heterogen (menyebar).</p>
+<ul>
+  <li><strong>Rumus Alternatif (Praktis):</strong> Jika rata-rata \(\bar{x}\) berupa bilangan desimal yang rumit, gunakan rumus \(s^2 = \frac{\sum f_i x_i^2}{\sum f_i} - (\bar{x})^2\) agar tidak perlu mengurangkan desimal berkali-kali.</li>
+  <li><strong>Catatan Pembagi \(n\) vs \(n-1\):</strong> Pada kurikulum SMA di Indonesia untuk data populasi penuh (atau soal ujian standar SMA/UTBK), pembagi variansi yang digunakan adalah \(n = \sum f_i\).</li>
+  <li><strong>Jebakan Umum:</strong> Sering tertukar antara variansi (\(s^2\)) dan simpangan baku (\(s\)). Baca soal dengan teliti: jika diminta ragam/variansi jangan ditarik akar, dan jika diminta simpangan baku jangan lupa menarik akarnya!</li>
+</ul>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-square-root-variable"></i> Rumus &amp; Sifat Penting</h2>
+        <div class="rumus-box">
+          \[ s^2 = \frac{\sum (x_i - \bar{x})^2}{n} = \frac{\sum x_i^2}{n} - (\bar{x})^2 \qquad (\text{data tunggal}) \]
+\[ s^2 = \frac{\sum f_i (x_i - \bar{x})^2}{\sum f_i} = \frac{\sum f_i x_i^2}{\sum f_i} - (\bar{x})^2 \qquad (\text{data berbobot/kelompok}) \]
+\[ s = \sqrt{s^2} \]
+<ul>
+  <li>\(s^2\) : variansi (ragam) data</li>
+  <li>\(s\) : simpangan baku (standar deviasi)</li>
+  <li>\(x_i\) : nilai data ke-\(i\) atau titik tengah kelas ke-\(i\)</li>
+  <li>\(f_i\) : frekuensi kelas ke-\(i\)</li>
+  <li>\(n\) : total banyaknya data (\(\sum f_i\))</li>
+  <li>\(\bar{x}\) : rata-rata hitung (mean) data</li>
+</ul>
+        </div>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-lightbulb"></i> Contoh Soal &amp; Pembahasan</h2>
+        
+        <div class="contoh-item">
+          <h4>Contoh Soal 1</h4>
+          <p>Hitunglah variansi dan simpangan baku dari data tunggal: \(2, 4, 6, 8, 10\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1: Hitung rata-rata (\(\bar{x}\)).</strong><br />\(\bar{x} = \frac{2 + 4 + 6 + 8 + 10}{5} = \frac{30}{5} = 6\).<br /><strong>Langkah 2: Hitung jumlah kuadrat simpangan.</strong><br />\(\sum (x_i - \bar{x})^2 = (2-6)^2 + (4-6)^2 + (6-6)^2 + (8-6)^2 + (10-6)^2 = 16 + 4 + 0 + 4 + 16 = 40\).<br /><strong>Langkah 3: Hitung variansi dan simpangan baku.</strong><br />\(s^2 = \frac{40}{5} = 8\)<br />\(s = \sqrt{8} = 2\sqrt{2}\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 2</h4>
+          <p>Diketahui data berbobot: \(x_i = 4, 6, 8\) dengan frekuensi masing-masing \(f_i = 3, 4, 3\). Tentukan variansi dan simpangan bakunya.</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1: Hitung total frekuensi dan rata-rata.</strong><br />\(n = 3 + 4 + 3 = 10\).<br />\(\bar{x} = \frac{3(4) + 4(6) + 3(8)}{10} = \frac{12 + 24 + 24}{10} = 6\).<br /><strong>Langkah 2: Hitung variansi \(s^2\).</strong><br />\(s^2 = \frac{3(4-6)^2 + 4(6-6)^2 + 3(8-6)^2}{10} = \frac{3(4) + 0 + 3(4)}{10} = \frac{24}{10} = 2{,}4\).<br /><strong>Langkah 3: Tarik akar untuk memperoleh simpangan baku.</strong><br />\(s = \sqrt{2{,}4} = \sqrt{\frac{12}{5}} = \frac{2\sqrt{15}}{5}\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 3</h4>
+          <p>Gunakan rumus alternatif untuk menghitung variansi dari data: \(3, 5, 6, 6\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1: Hitung \(\bar{x}\) dan \(\sum x_i^2\).</strong><br />\(\bar{x} = \frac{3 + 5 + 6 + 6}{4} = \frac{20}{4} = 5\).<br />\(\sum x_i^2 = 3^2 + 5^2 + 6^2 + 6^2 = 9 + 25 + 36 + 36 = 106\).<br /><strong>Langkah 2: Substitusi ke rumus alternatif.</strong><br />\(s^2 = \frac{106}{4} - 5^2 = 26{,}5 - 25 = 1{,}5\).</p>
+        </div>
+      </section>
+
+      
+
+      <div class="sub-nav-bar">
+        <a href="materi-6.html" class="sub-nav-btn"><i class="fas fa-arrow-left"></i> Submateri 6</a>
+        <a href="../statistika.html" class="sub-nav-btn"><i class="fas fa-th-list"></i> Semua Submateri</a>
+        <a href="materi-8.html" class="sub-nav-btn">Submateri 8 <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </main>
+
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <p class="clean-footer-desc">
+          Platform belajar mandiri matematika dan persiapan ujian seleksi CPNS/Kedinasan dengan materi terstruktur dan latihan soal interaktif.
+        </p>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600;"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px;"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

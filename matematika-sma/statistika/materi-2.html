@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ogive Positif &amp; Ogive Negatif (Bab 13: Statistika) - MathAlpha</title>
+    <meta name="description" content="Menyusun frekuensi kumulatif kurang dari / lebih dari dan menafsirkan kurva ogive Materi lengkap Matematika SMA dengan rumus, contoh soal, dan pembahasan." />
+    <link rel="stylesheet" href="/styles.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+    
+    <style>
+      body.clean-page-layout {
+        background-color: var(--bg-content, #ffffff);
+      }
+      .materi-section {
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin-bottom: 32px;
+        box-shadow: none;
+      }
+      .materi-section h2 {
+        font-size: 1.22rem;
+        font-weight: 700;
+        margin: 0 0 14px 0;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border-color, #e5e7eb);
+        color: var(--text-color, #111827);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .materi-section h2 i {
+        color: var(--text-color, #111827);
+        font-size: 1rem;
+      }
+      .materi-section p, .materi-section li {
+        line-height: 2.05;
+        color: var(--text-color, #1f2937);
+        font-size: 1.02rem;
+      }
+      .materi-section p {
+        margin-bottom: 12px;
+      }
+      .materi-section li {
+        margin-bottom: 6px;
+      }
+      .materi-section ul, .materi-section ol {
+        margin: 8px 0 10px 22px;
+      }
+      .rumus-box {
+        background: transparent !important;
+        border: none !important;
+        border-left: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding: 6px 0 !important;
+        margin: 12px 0 !important;
+        overflow-x: auto;
+      }
+      .rumus-box::before {
+        display: none !important;
+        content: none !important;
+      }
+      .contoh-item {
+        background: transparent;
+        border: none;
+        border-bottom: 1px dashed var(--border-color, #e5e7eb);
+        border-radius: 0;
+        padding: 4px 0 18px 0;
+        margin-bottom: 18px;
+      }
+      .contoh-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+        margin-bottom: 0;
+      }
+      .contoh-item h4 {
+        margin: 0 0 8px 0;
+        color: var(--text-color, #111827);
+        font-weight: 700;
+        font-size: 1.02rem;
+      }
+      .sub-nav-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 28px 0 10px 0;
+        padding-top: 18px;
+        border-top: 1px solid var(--border-color, #e5e7eb);
+      }
+      .sub-nav-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        border: 1px solid var(--border-color, #e5e7eb);
+        background: transparent;
+        color: var(--text-color, #111827);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.92rem;
+        transition: all 0.2s ease;
+      }
+      .sub-nav-btn:hover {
+        border-color: var(--text-color, #111827);
+        background: var(--bg-subtle, #f8fafc);
+      }
+    </style>
+
+  </head>
+  <body class="clean-page-layout">
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item"><a href="/tiu.html" class="site-nav-link"><i class="fas fa-brain"></i> TIU</a></li>
+            <li class="site-nav-item"><a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a></li>
+            <li class="site-nav-item"><a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a></li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link active">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item active"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <div class="site-nav-actions">
+          <button class="nav-theme-btn" id="navThemeToggle" type="button" aria-label="Ubah Tema Gelap/Terang" title="Ubah Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="mobile-nav-toggle" id="mobileNavToggle" type="button" aria-label="Buka Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="clean-main-container">
+      <nav class="clean-breadcrumb" aria-label="Breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i></a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="/matematika-sma.html">Matematika SMA</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="../statistika.html">Bab 13: Statistika</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <span class="current">Submateri 2</span>
+      </nav>
+
+      <header class="page-hero-banner">
+        <h1>2. Ogive Positif &amp; Ogive Negatif</h1>
+        <p class="hero-subtitle">Menyusun frekuensi kumulatif kurang dari / lebih dari dan menafsirkan kurva ogive</p>
+        <span class="hero-stat-badge">Bab 13: Statistika &bull; Submateri 2 dari 9</span>
+      </header>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-book-open"></i> Konsep Dasar &amp; Penjelasan</h2>
+        <p>Selain histogram dan poligon, distribusi data berkelompok juga sering disajikan dalam bentuk grafik akumulasi yang disebut <strong>ogive</strong>. Berbeda dengan poligon yang memplot frekuensi tiap kelas secara terpisah, ogive memplot <strong>frekuensi kumulatif</strong> sehingga kita dapat langsung melihat berapa banyak data yang berada di bawah atau di atas suatu nilai batas tertentu (misalnya banyak siswa yang lulus KKM).</p>
+<p>Terdapat dua jenis ogive, yaitu <strong>ogive positif</strong> yang kurvanya selalu naik (atau datar) dari kiri ke kanan menggunakan frekuensi kumulatif kurang dari (\(f_{kk}\)), dan <strong>ogive negatif</strong> yang kurvanya selalu turun dari kiri ke kanan menggunakan frekuensi kumulatif lebih dari (\(f_{kl}\)). Kedua kurva ini akan berpotongan tepat pada ketinggian setengah total data (\(\frac{1}{2}n\)), yaitu di posisi median.</p>
+<ul>
+  <li><strong>Plot Sumbu Mendatar:</strong> Ogive positif diplot menggunakan <strong>tepi atas</strong> (\(T_a\)) setiap kelas (diawali \(T_b\) kelas pertama dengan frekuensi \(0\)). Sebaliknya, ogive negatif diplot menggunakan <strong>tepi bawah</strong> (\(T_b\)) setiap kelas (diakhiri \(T_a\) kelas terakhir dengan frekuensi \(0\)).</li>
+  <li><strong>Cara Membaca Frekuensi Kelas dari Ogive Positif:</strong> Frekuensi suatu kelas adalah selisih ketinggian ujung kanan (tepi atas) dikurangi ujung kiri (tepi bawah) kelas tersebut: \(f_i = f_{kk}(i) - f_{kk}(i-1)\).</li>
+  <li><strong>Jebakan Umum:</strong> Jangan tertukar antara frekuensi biasa dan frekuensi kumulatif! Nilai tertinggi pada ogive positif selalu sama dengan jumlah seluruh data (\(n\)), bukan frekuensi kelas terbesar.</li>
+</ul>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-square-root-variable"></i> Rumus &amp; Sifat Penting</h2>
+        <div class="rumus-box">
+          \[ f_{kk}(\text{kelas } i) = \sum_{j=1}^{i} f_j = f_1 + f_2 + \dots + f_i \]
+\[ f_{kl}(\text{kelas } i) = \sum_{j=i}^{k} f_j = n - f_{kk}(\text{kelas } i-1) \]
+\[ f_i = f_{kk}(\text{kelas } i) - f_{kk}(\text{kelas } i-1) \]
+<ul>
+  <li>\(f_{kk}\) : frekuensi kumulatif kurang dari (jumlah frekuensi hingga tepi atas kelas ke-\(i\))</li>
+  <li>\(f_{kl}\) : frekuensi kumulatif lebih dari (jumlah frekuensi mulai dari tepi bawah kelas ke-\(i\) ke atas)</li>
+  <li>\(f_i\) : frekuensi asli pada kelas interval ke-\(i\)</li>
+  <li>\(n\) : total seluruh data (\(\sum f_j\))</li>
+  <li>\(k\) : banyaknya kelas interval</li>
+</ul>
+        </div>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-lightbulb"></i> Contoh Soal &amp; Pembahasan</h2>
+        
+        <div class="contoh-item">
+          <h4>Contoh Soal 1</h4>
+          <p>Diketahui frekuensi kelas ke-1 sampai ke-4 berturut-turut adalah \(4, 7, 9, 5\). Tentukan tabel frekuensi kumulatif kurang dari (\(f_{kk}\)) dan lebih dari (\(f_{kl}\)) untuk setiap kelas.</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1: Hitung total data.</strong><br />\(n = 4 + 7 + 9 + 5 = 25\).<br /><strong>Langkah 2: Hitung \(f_{kk}\) secara berurutan dari kelas ke-1.</strong><br />Kelas 1: \(4\)<br />Kelas 2: \(4 + 7 = 11\)<br />Kelas 3: \(11 + 9 = 20\)<br />Kelas 4: \(20 + 5 = 25\)<br /><strong>Langkah 3: Hitung \(f_{kl}\) mulai dari total data lalu kurangi frekuensi sebelumnya.</strong><br />Kelas 1: \(25\)<br />Kelas 2: \(25 - 4 = 21\)<br />Kelas 3: \(21 - 7 = 14\)<br />Kelas 4: \(14 - 9 = 5\)</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 2</h4>
+          <p>Pada sebuah grafik ogive positif, terdapat dua titik berurutan yaitu \((50{,}5;\; 12)\) dan \((60{,}5;\; 20)\). Tentukan batas kelas interval tersebut dan berapa banyak data yang berada di dalam kelas tersebut.</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1: Tentukan tepi bawah dan tepi atas kelas.</strong><br />Pada ogive positif, absis adalah tepi kelas. Jadi \(T_b = 50{,}5\) dan \(T_a = 60{,}5\).<br /><strong>Langkah 2: Ubah tepi kelas menjadi batas kelas.</strong><br />Batas bawah \(= 50{,}5 + 0{,}5 = 51\) dan batas atas \(= 60{,}5 - 0{,}5 = 60\). Jadi kelas intervalnya adalah \(51\text{--}60\).<br /><strong>Langkah 3: Hitung frekuensi kelas.</strong><br />\(f_i = f_{kk}(\text{akhir}) - f_{kk}(\text{awal}) = 20 - 12 = 8\) data.</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 3</h4>
+          <p>Dari ogive positif nilai ujian \(40\) siswa, diketahui titik \((70{,}5;\; 28)\) berada pada kurva. Berapa persentase siswa yang memperoleh nilai lebih dari \(70{,}5\)?</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1: Tafsirkan arti titik pada ogive positif.</strong><br />Titik \((70{,}5;\; 28)\) berarti ada \(28\) siswa yang memperoleh nilai \(\le 70{,}5\).<br /><strong>Langkah 2: Hitung banyak siswa dengan nilai \(> 70{,}5\).</strong><br />Banyak siswa \(= n - 28 = 40 - 28 = 12\) siswa.<br /><strong>Langkah 3: Konversi ke persentase.</strong><br />Persentase \(= \frac{12}{40} \times 100\% = 30\%\).</p>
+        </div>
+      </section>
+
+      
+
+      <div class="sub-nav-bar">
+        <a href="materi-1.html" class="sub-nav-btn"><i class="fas fa-arrow-left"></i> Submateri 1</a>
+        <a href="../statistika.html" class="sub-nav-btn"><i class="fas fa-th-list"></i> Semua Submateri</a>
+        <a href="materi-3.html" class="sub-nav-btn">Submateri 3 <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </main>
+
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <p class="clean-footer-desc">
+          Platform belajar mandiri matematika dan persiapan ujian seleksi CPNS/Kedinasan dengan materi terstruktur dan latihan soal interaktif.
+        </p>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600;"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px;"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

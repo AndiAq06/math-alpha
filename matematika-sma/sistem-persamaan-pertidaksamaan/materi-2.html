@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistem Persamaan Linear Tiga Variabel (SPLTV) (Bab 4: Sistem Persamaan &amp; Pertidaksamaan) - MathAlpha</title>
+    <meta name="description" content="Strategi eliminasi bertahap dan pemodelan soal cerita tiga variabel Materi lengkap Matematika SMA dengan rumus, contoh soal, dan pembahasan." />
+    <link rel="stylesheet" href="/styles.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+    
+    <style>
+      body.clean-page-layout {
+        background-color: var(--bg-content, #ffffff);
+      }
+      .materi-section {
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin-bottom: 32px;
+        box-shadow: none;
+      }
+      .materi-section h2 {
+        font-size: 1.22rem;
+        font-weight: 700;
+        margin: 0 0 14px 0;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border-color, #e5e7eb);
+        color: var(--text-color, #111827);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .materi-section h2 i {
+        color: var(--text-color, #111827);
+        font-size: 1rem;
+      }
+      .materi-section p, .materi-section li {
+        line-height: 2.05;
+        color: var(--text-color, #1f2937);
+        font-size: 1.02rem;
+      }
+      .materi-section p {
+        margin-bottom: 12px;
+      }
+      .materi-section li {
+        margin-bottom: 6px;
+      }
+      .materi-section ul, .materi-section ol {
+        margin: 8px 0 10px 22px;
+      }
+      .rumus-box {
+        background: transparent !important;
+        border: none !important;
+        border-left: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding: 6px 0 !important;
+        margin: 12px 0 !important;
+        overflow-x: auto;
+      }
+      .rumus-box::before {
+        display: none !important;
+        content: none !important;
+      }
+      .contoh-item {
+        background: transparent;
+        border: none;
+        border-bottom: 1px dashed var(--border-color, #e5e7eb);
+        border-radius: 0;
+        padding: 4px 0 18px 0;
+        margin-bottom: 18px;
+      }
+      .contoh-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+        margin-bottom: 0;
+      }
+      .contoh-item h4 {
+        margin: 0 0 8px 0;
+        color: var(--text-color, #111827);
+        font-weight: 700;
+        font-size: 1.02rem;
+      }
+      .sub-nav-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 28px 0 10px 0;
+        padding-top: 18px;
+        border-top: 1px solid var(--border-color, #e5e7eb);
+      }
+      .sub-nav-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        border: 1px solid var(--border-color, #e5e7eb);
+        background: transparent;
+        color: var(--text-color, #111827);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.92rem;
+        transition: all 0.2s ease;
+      }
+      .sub-nav-btn:hover {
+        border-color: var(--text-color, #111827);
+        background: var(--bg-subtle, #f8fafc);
+      }
+    </style>
+
+  </head>
+  <body class="clean-page-layout">
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item"><a href="/tiu.html" class="site-nav-link"><i class="fas fa-brain"></i> TIU</a></li>
+            <li class="site-nav-item"><a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a></li>
+            <li class="site-nav-item"><a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a></li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link active">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item active"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <div class="site-nav-actions">
+          <button class="nav-theme-btn" id="navThemeToggle" type="button" aria-label="Ubah Tema Gelap/Terang" title="Ubah Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="mobile-nav-toggle" id="mobileNavToggle" type="button" aria-label="Buka Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="clean-main-container">
+      <nav class="clean-breadcrumb" aria-label="Breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i></a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="/matematika-sma.html">Matematika SMA</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="../sistem-persamaan-pertidaksamaan.html">Bab 4: Sistem Persamaan &amp; Pertidaksamaan</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <span class="current">Submateri 2</span>
+      </nav>
+
+      <header class="page-hero-banner">
+        <h1>2. Sistem Persamaan Linear Tiga Variabel (SPLTV)</h1>
+        <p class="hero-subtitle">Strategi eliminasi bertahap dan pemodelan soal cerita tiga variabel</p>
+        <span class="hero-stat-badge">Bab 4: Sistem Persamaan &amp; Pertidaksamaan &bull; Submateri 2 dari 9</span>
+      </header>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-book-open"></i> Konsep Dasar &amp; Penjelasan</h2>
+        <p><strong>Sistem Persamaan Linear Tiga Variabel (SPLTV)</strong> memperluas konsep SPLDV ke dalam tiga variabel (\(x, y, z\)) dan tiga persamaan linear. Secara geometris, setiap persamaan linear tiga variabel merepresentasikan sebuah bidang datar dalam ruang tiga dimensi, dan solusinya adalah titik temu ketiga bidang tersebut.</p>
+<p>Kunci menyelesaikan SPLTV adalah mereduksinya secara sistematis: pilih satu variabel yang paling mudah dihilangkan, lalu eliminasi variabel tersebut dari dua pasang persamaan yang berbeda sehingga terbentuk sebuah SPLDV. Setelah SPLDV terpecahkan, substitusikan kembali dua nilai variabel tersebut untuk mendapatkan variabel ketiga.</p>
+<ul>
+  <li><strong>Langkah 1:</strong> Eliminasi variabel yang sama dari Persamaan (1) &amp; (2), serta dari Persamaan (1) &amp; (3) (atau (2) &amp; (3)).</li>
+  <li><strong>Langkah 2:</strong> Selesaikan SPLDV hasil langkah 1 untuk menemukan dua variabel pertama.</li>
+  <li><strong>Langkah 3:</strong> Substitusi kedua nilai itu ke salah satu persamaan awal untuk menemukan variabel terakhir.</li>
+  <li><strong>Trik simetris:</strong> Jika persamaannya berbentuk \(x+y=a, \; y+z=b, \; x+z=c\), cukup jumlahkan ketiganya lalu bagi \(2\) untuk langsung mendapat \(x + y + z\).</li>
+</ul>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-square-root-variable"></i> Rumus &amp; Sifat Penting</h2>
+        <div class="rumus-box">
+          \[ \begin{cases} a_1 x + b_1 y + c_1 z = d_1 \\ a_2 x + b_2 y + c_2 z = d_2 \\ a_3 x + b_3 y + c_3 z = d_3 \end{cases} \]
+<ul>
+  <li>\(x, y, z\) = tiga variabel yang dicari nilainya</li>
+  <li>\(a_i, b_i, c_i\) = koefisien masing-masing variabel pada persamaan ke-\(i\)</li>
+  <li>\(d_i\) = konstanta di ruas kanan pada persamaan ke-\(i\)</li>
+</ul>
+        </div>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-lightbulb"></i> Contoh Soal &amp; Pembahasan</h2>
+        
+        <div class="contoh-item">
+          <h4>Contoh Soal 1</h4>
+          <p>Diketahui \(x + y = 5\), \(y + z = 7\), dan \(x + z = 6\). Tentukan nilai \(x + y + z\) serta nilai masing-masing \(x, y, z\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Jumlahkan ketiga persamaan sekaligus.<br />\((x + y) + (y + z) + (x + z) = 5 + 7 + 6 \implies 2(x + y + z) = 18 \implies x + y + z = 9\).<br /><strong>Langkah 2:</strong> Kurangkan \(x + y + z = 9\) dengan masing-masing persamaan awal.<br />\(z = 9 - (x + y) = 9 - 5 = 4\)<br />\(x = 9 - (y + z) = 9 - 7 = 2\)<br />\(y = 9 - (x + z) = 9 - 6 = 3\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 2</h4>
+          <p>Selesaikan SPLTV: \(x + y + z = 6\), \(2x - y + z = 3\), dan \(x + 2y - z = 2\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Eliminasi \(z\) dari Persamaan (1) dan (2) dengan mengurangkannya:<br />\((x + y + z) - (2x - y + z) = 6 - 3 \implies -x + 2y = 3\) ... (4).<br /><strong>Langkah 2:</strong> Eliminasi \(z\) dari Persamaan (1) dan (3) dengan menjumlahkannya:<br />\((x + y + z) + (x + 2y - z) = 6 + 2 \implies 2x + 3y = 8\) ... (5).<br /><strong>Langkah 3:</strong> Selesaikan SPLDV (4) dan (5). Kalikan (4) dengan \(2\): \(-2x + 4y = 6\), lalu jumlahkan dengan (5): \(7y = 14 \implies y = 2\).<br />Substitusi \(y = 2\) ke (4): \(-x + 4 = 3 \implies x = 1\).<br /><strong>Langkah 4:</strong> Substitusi ke (1): \(1 + 2 + z = 6 \implies z = 3\). Jadi \((x, y, z) = (1, 2, 3)\).</p>
+        </div>
+      </section>
+
+      
+
+      <div class="sub-nav-bar">
+        <a href="materi-1.html" class="sub-nav-btn"><i class="fas fa-arrow-left"></i> Submateri 1</a>
+        <a href="../sistem-persamaan-pertidaksamaan.html" class="sub-nav-btn"><i class="fas fa-th-list"></i> Semua Submateri</a>
+        <a href="materi-3.html" class="sub-nav-btn">Submateri 3 <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </main>
+
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <p class="clean-footer-desc">
+          Platform belajar mandiri matematika dan persiapan ujian seleksi CPNS/Kedinasan dengan materi terstruktur dan latihan soal interaktif.
+        </p>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600;"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px;"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

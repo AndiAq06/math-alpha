@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Teknik Pemfaktoran untuk Mencari Akar (Bab 1: Persamaan Kuadrat) - MathAlpha</title>
+    <meta name="description" content="Langkah cepat memfaktorkan persamaan kuadrat untuk koefisien a = 1 maupun a &ne; 1 Materi lengkap Matematika SMA dengan rumus, contoh soal, dan pembahasan." />
+    <link rel="stylesheet" href="/styles.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+    
+    <style>
+      body.clean-page-layout {
+        background-color: var(--bg-content, #ffffff);
+      }
+      .materi-section {
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin-bottom: 32px;
+        box-shadow: none;
+      }
+      .materi-section h2 {
+        font-size: 1.22rem;
+        font-weight: 700;
+        margin: 0 0 14px 0;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border-color, #e5e7eb);
+        color: var(--text-color, #111827);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .materi-section h2 i {
+        color: var(--text-color, #111827);
+        font-size: 1rem;
+      }
+      .materi-section p, .materi-section li {
+        line-height: 2.05;
+        color: var(--text-color, #1f2937);
+        font-size: 1.02rem;
+      }
+      .materi-section p {
+        margin-bottom: 12px;
+      }
+      .materi-section li {
+        margin-bottom: 6px;
+      }
+      .materi-section ul, .materi-section ol {
+        margin: 8px 0 10px 22px;
+      }
+      .rumus-box {
+        background: transparent !important;
+        border: none !important;
+        border-left: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding: 6px 0 !important;
+        margin: 12px 0 !important;
+        overflow-x: auto;
+      }
+      .rumus-box::before {
+        display: none !important;
+        content: none !important;
+      }
+      .contoh-item {
+        background: transparent;
+        border: none;
+        border-bottom: 1px dashed var(--border-color, #e5e7eb);
+        border-radius: 0;
+        padding: 4px 0 18px 0;
+        margin-bottom: 18px;
+      }
+      .contoh-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+        margin-bottom: 0;
+      }
+      .contoh-item h4 {
+        margin: 0 0 8px 0;
+        color: var(--text-color, #111827);
+        font-weight: 700;
+        font-size: 1.02rem;
+      }
+      .sub-nav-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 28px 0 10px 0;
+        padding-top: 18px;
+        border-top: 1px solid var(--border-color, #e5e7eb);
+      }
+      .sub-nav-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        border: 1px solid var(--border-color, #e5e7eb);
+        background: transparent;
+        color: var(--text-color, #111827);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.92rem;
+        transition: all 0.2s ease;
+      }
+      .sub-nav-btn:hover {
+        border-color: var(--text-color, #111827);
+        background: var(--bg-subtle, #f8fafc);
+      }
+    </style>
+
+  </head>
+  <body class="clean-page-layout">
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item"><a href="/tiu.html" class="site-nav-link"><i class="fas fa-brain"></i> TIU</a></li>
+            <li class="site-nav-item"><a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a></li>
+            <li class="site-nav-item"><a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a></li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link active">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item active"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <div class="site-nav-actions">
+          <button class="nav-theme-btn" id="navThemeToggle" type="button" aria-label="Ubah Tema Gelap/Terang" title="Ubah Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="mobile-nav-toggle" id="mobileNavToggle" type="button" aria-label="Buka Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="clean-main-container">
+      <nav class="clean-breadcrumb" aria-label="Breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i></a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="/matematika-sma.html">Matematika SMA</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="../persamaan-kuadrat.html">Bab 1: Persamaan Kuadrat</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <span class="current">Submateri 2</span>
+      </nav>
+
+      <header class="page-hero-banner">
+        <h1>2. Teknik Pemfaktoran untuk Mencari Akar</h1>
+        <p class="hero-subtitle">Langkah cepat memfaktorkan persamaan kuadrat untuk koefisien a = 1 maupun a &ne; 1</p>
+        <span class="hero-stat-badge">Bab 1: Persamaan Kuadrat &bull; Submateri 2 dari 10</span>
+      </header>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-book-open"></i> Konsep Dasar &amp; Penjelasan</h2>
+        <p>Teknik pemfaktoran bekerja berdasarkan prinsip sederhana namun sangat kuat dalam aljabar, yaitu <strong>Sifat Hasil Kali Nol</strong>: jika hasil kali dua bilangan sama dengan nol (\(A \cdot B = 0\)), maka sekurang-kurangnya salah satu dari kedua bilangan tersebut harus bernilai nol (\(A = 0\) atau \(B = 0\)). Oleh karena itu, inti dari pemfaktoran adalah mengubah bentuk penjumlahan \(ax^2 + bx + c\) menjadi perkalian dua faktor linear.</p>
+<p>Pemfaktoran adalah metode tercepat jika akar-akar persamaan kuadrat berupa bilangan rasional (bulat atau pecahan). Namun, tidak semua persamaan kuadrat memiliki faktor rasional. Jika setelah dicoba tidak ditemukan pasangan bilangan bulat yang cocok, segera beralihlah ke metode kuadrat sempurna atau rumus ABC.</p>
+<ul>
+  <li><strong>Langkah untuk \(a = 1\):</strong> Cari dua bilangan \(p\) dan \(q\) yang jika dijumlahkan menghasilkan \(b\) dan jika dikalikan menghasilkan \(c\).</li>
+  <li><strong>Langkah untuk \(a \neq 1\):</strong> Kalikan \(a\) dengan \(c\) terlebih dahulu, lalu cari dua bilangan \(p\) dan \(q\) dengan \(p + q = b\) dan \(p \cdot q = a \cdot c\).</li>
+  <li><strong>Bentuk khusus tanpa konstanta (\(c = 0\)):</strong> Cukup keluarkan faktor persekutuan \(x\), sehingga \(ax^2 + bx = x(ax + b) = 0\).</li>
+  <li><strong>Jebakan umum:</strong> Mengabaikan tanda negatif saat mencari faktor \(p\) dan \(q\), atau langsung membagi faktor dengan \(a\) tanpa menyederhanakan koefisiennya pada bentuk \(\frac{(ax+p)(ax+q)}{a}\).</li>
+</ul>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-square-root-variable"></i> Rumus &amp; Sifat Penting</h2>
+        <div class="rumus-box">
+          \[ \text{Untuk } a = 1: \quad x^2 + bx + c = (x + p)(x + q) = 0 \]
+<ul>
+  <li>\(p + q = b\)</li>
+  <li>\(p \cdot q = c\)</li>
+  <li>Akar-akarnya adalah \(x_1 = -p\) dan \(x_2 = -q\)</li>
+</ul>
+\[ \text{Untuk } a \neq 1: \quad ax^2 + bx + c = \frac{(ax + p)(ax + q)}{a} = 0 \]
+<ul>
+  <li>\(p + q = b\)</li>
+  <li>\(p \cdot q = a \cdot c\)</li>
+</ul>
+<p><strong>Bentuk pemfaktoran khusus yang sering muncul:</strong></p>
+<ul>
+  <li><strong>Selisih dua kuadrat:</strong> \(a^2 x^2 - b^2 = (ax - b)(ax + b)\)</li>
+  <li><strong>Kuadrat sempurna:</strong> \(x^2 \pm 2kx + k^2 = (x \pm k)^2\)</li>
+  <li><strong>Tanpa konstanta:</strong> \(ax^2 + bx = x(ax + b)\)</li>
+</ul>
+        </div>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-lightbulb"></i> Contoh Soal &amp; Pembahasan</h2>
+        
+        <div class="contoh-item">
+          <h4>Contoh Soal 1</h4>
+          <p>Tentukan himpunan penyelesaian dari \(x^2 - 7x + 12 = 0\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Identifikasi nilai \(a = 1\), \(b = -7\), dan \(c = 12\).<br /><strong>Langkah 2:</strong> Cari dua bilangan \(p\) dan \(q\) sehingga \(p + q = -7\) dan \(p \cdot q = 12\). Pasangan yang memenuhi adalah \(-3\) dan \(-4\).<br /><strong>Langkah 3:</strong> Tuliskan bentuk pemfaktorannya dan cari nilai \(x\).<br />\((x - 3)(x - 4) = 0 \implies x - 3 = 0\) atau \(x - 4 = 0\).<br />Diperoleh \(x_1 = 3\) atau \(x_2 = 4\), sehingga \(\text{HP} = \{3, 4\}\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 2</h4>
+          <p>Tentukan akar-akar dari \(3x^2 + 5x - 2 = 0\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Hitung \(a \cdot c = 3 \cdot (-2) = -6\), dengan \(b = 5\).<br /><strong>Langkah 2:</strong> Cari dua bilangan yang jumlahnya \(5\) dan hasil kalinya \(-6\), yaitu \(6\) dan \(-1\).<br /><strong>Langkah 3:</strong> Gunakan rumus pemfaktoran untuk \(a \neq 1\).<br />\(\frac{(3x + 6)(3x - 1)}{3} = 0\)<br /><strong>Langkah 4:</strong> Faktorkan angka \(3\) dari \((3x + 6) = 3(x + 2)\) lalu coret dengan penyebut \(3\).<br />\((x + 2)(3x - 1) = 0 \implies x_1 = -2\) atau \(x_2 = \frac{1}{3}\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 3</h4>
+          <p>Selesaikan persamaan kuadrat \(4x^2 - 25 = 0\) dan \(2x^2 - 10x = 0\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Untuk \(4x^2 - 25 = 0\), gunakan pola selisih dua kuadrat \((2x)^2 - 5^2 = 0\).<br />\((2x - 5)(2x + 5) = 0 \implies x_1 = \frac{5}{2}\) atau \(x_2 = -\frac{5}{2}\).<br /><strong>Langkah 2:</strong> Untuk \(2x^2 - 10x = 0\), keluarkan faktor persekutuan \(2x\).<br />\(2x(x - 5) = 0 \implies x_1 = 0\) atau \(x_2 = 5\).</p>
+        </div>
+      </section>
+
+      
+
+      <div class="sub-nav-bar">
+        <a href="materi-1.html" class="sub-nav-btn"><i class="fas fa-arrow-left"></i> Submateri 1</a>
+        <a href="../persamaan-kuadrat.html" class="sub-nav-btn"><i class="fas fa-th-list"></i> Semua Submateri</a>
+        <a href="materi-3.html" class="sub-nav-btn">Submateri 3 <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </main>
+
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <p class="clean-footer-desc">
+          Platform belajar mandiri matematika dan persiapan ujian seleksi CPNS/Kedinasan dengan materi terstruktur dan latihan soal interaktif.
+        </p>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600;"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px;"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

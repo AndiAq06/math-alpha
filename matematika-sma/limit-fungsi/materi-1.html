@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Konsep Intuitif, Limit Kiri-Kanan &amp; Sifat Limit (Bab 9: Limit Fungsi) - MathAlpha</title>
+    <meta name="description" content="Syarat eksistensi limit suatu fungsi serta sifat aljabar operasi limit Materi lengkap Matematika SMA dengan rumus, contoh soal, dan pembahasan." />
+    <link rel="stylesheet" href="/styles.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+    
+    <style>
+      body.clean-page-layout {
+        background-color: var(--bg-content, #ffffff);
+      }
+      .materi-section {
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin-bottom: 32px;
+        box-shadow: none;
+      }
+      .materi-section h2 {
+        font-size: 1.22rem;
+        font-weight: 700;
+        margin: 0 0 14px 0;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border-color, #e5e7eb);
+        color: var(--text-color, #111827);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .materi-section h2 i {
+        color: var(--text-color, #111827);
+        font-size: 1rem;
+      }
+      .materi-section p, .materi-section li {
+        line-height: 2.05;
+        color: var(--text-color, #1f2937);
+        font-size: 1.02rem;
+      }
+      .materi-section p {
+        margin-bottom: 12px;
+      }
+      .materi-section li {
+        margin-bottom: 6px;
+      }
+      .materi-section ul, .materi-section ol {
+        margin: 8px 0 10px 22px;
+      }
+      .rumus-box {
+        background: transparent !important;
+        border: none !important;
+        border-left: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding: 6px 0 !important;
+        margin: 12px 0 !important;
+        overflow-x: auto;
+      }
+      .rumus-box::before {
+        display: none !important;
+        content: none !important;
+      }
+      .contoh-item {
+        background: transparent;
+        border: none;
+        border-bottom: 1px dashed var(--border-color, #e5e7eb);
+        border-radius: 0;
+        padding: 4px 0 18px 0;
+        margin-bottom: 18px;
+      }
+      .contoh-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+        margin-bottom: 0;
+      }
+      .contoh-item h4 {
+        margin: 0 0 8px 0;
+        color: var(--text-color, #111827);
+        font-weight: 700;
+        font-size: 1.02rem;
+      }
+      .sub-nav-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 28px 0 10px 0;
+        padding-top: 18px;
+        border-top: 1px solid var(--border-color, #e5e7eb);
+      }
+      .sub-nav-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        border: 1px solid var(--border-color, #e5e7eb);
+        background: transparent;
+        color: var(--text-color, #111827);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.92rem;
+        transition: all 0.2s ease;
+      }
+      .sub-nav-btn:hover {
+        border-color: var(--text-color, #111827);
+        background: var(--bg-subtle, #f8fafc);
+      }
+    </style>
+
+  </head>
+  <body class="clean-page-layout">
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item"><a href="/tiu.html" class="site-nav-link"><i class="fas fa-brain"></i> TIU</a></li>
+            <li class="site-nav-item"><a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a></li>
+            <li class="site-nav-item"><a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a></li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link active">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item active"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <div class="site-nav-actions">
+          <button class="nav-theme-btn" id="navThemeToggle" type="button" aria-label="Ubah Tema Gelap/Terang" title="Ubah Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="mobile-nav-toggle" id="mobileNavToggle" type="button" aria-label="Buka Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="clean-main-container">
+      <nav class="clean-breadcrumb" aria-label="Breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i></a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="/matematika-sma.html">Matematika SMA</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="../limit-fungsi.html">Bab 9: Limit Fungsi</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <span class="current">Submateri 1</span>
+      </nav>
+
+      <header class="page-hero-banner">
+        <h1>1. Konsep Intuitif, Limit Kiri-Kanan &amp; Sifat Limit</h1>
+        <p class="hero-subtitle">Syarat eksistensi limit suatu fungsi serta sifat aljabar operasi limit</p>
+        <span class="hero-stat-badge">Bab 9: Limit Fungsi &bull; Submateri 1 dari 9</span>
+      </header>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-book-open"></i> Konsep Dasar &amp; Penjelasan</h2>
+        <p>Secara intuitif, <strong>limit fungsi</strong> \(\lim_{x \to c} f(x) = L\) menggambarkan nilai yang <em>didekati</em> oleh \(f(x)\) ketika \(x\) bergerak semakin dekat ke \(c\), baik dari arah kiri (\(x < c\)) maupun dari arah kanan (\(x > c\)). Hal terpenting dalam konsep limit adalah \(x\) hanya <strong>mendekati</strong> \(c\), bukan harus sama dengan \(c\). Oleh karena itu, nilai limit tetap bisa ada meskipun \(f(c)\) tidak terdefinisi atau memiliki nilai yang berbeda dengan \(L\).</p>
+<p>Agar suatu limit benar-benar ada di titik \(x = c\), pendekatan dari arah kiri (<strong>limit kiri</strong>) dan pendekatan dari arah kanan (<strong>limit kanan</strong>) harus menuju ke satu nilai bilangan real yang sama. Jika limit kiri dan limit kanan menghasilkan nilai yang berbeda, atau salah satunya menuju tak hingga tanpa batas, maka limit fungsi di titik tersebut dinyatakan <strong>tidak ada</strong>.</p>
+<ul>
+<li><strong>Limit kiri \(\lim_{x \to c^-} f(x)\):</strong> nilai yang didekati \(f(x)\) saat \(x\) mendekati \(c\) dari nilai-nilai yang lebih kecil dari \(c\).</li>
+<li><strong>Limit kanan \(\lim_{x \to c^+} f(x)\):</strong> nilai yang didekati \(f(x)\) saat \(x\) mendekati \(c\) dari nilai-nilai yang lebih besar dari \(c\).</li>
+<li><strong>Syarat eksistensi:</strong> limit ada jika dan hanya jika limit kiri sama dengan limit kanan dan bernilai bilangan real berhingga.</li>
+<li><strong>Jebakan umum:</strong> banyak siswa mengira \(\lim_{x \to c} f(x)\) selalu sama dengan \(f(c)\). Pada fungsi sepotong (piecewise) atau grafik berlubang, \(f(c)\) bisa saja berbeda atau bahkan tidak ada, sementara limitnya tetap ada.</li>
+</ul>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-square-root-variable"></i> Rumus &amp; Sifat Penting</h2>
+        <div class="rumus-box">
+          \[ \lim_{x \to c} f(x) = L \iff \lim_{x \to c^-} f(x) = \lim_{x \to c^+} f(x) = L \]
+<p><strong>Keterangan simbol:</strong></p>
+<ul>
+<li>\(\lim_{x \to c} f(x)\): nilai limit fungsi \(f(x)\) saat \(x\) mendekati \(c\).</li>
+<li>\(x \to c^-\): \(x\) mendekati \(c\) dari sisi kiri (\(x < c\)).</li>
+<li>\(x \to c^+\): \(x\) mendekati \(c\) dari sisi kanan (\(x > c\)).</li>
+<li>\(L\): nilai limit berupa bilangan real tunggal.</li>
+</ul>
+<p><strong>Sifat-sifat Aljabar Limit</strong> (jika \(\lim_{x \to c} f(x) = L\) dan \(\lim_{x \to c} g(x) = M\)):</p>
+<ul>
+<li>\(\lim_{x \to c} k = k\) (limit konstanta adalah konstanta itu sendiri).</li>
+<li>\(\lim_{x \to c} [k \cdot f(x)] = k \cdot L\).</li>
+<li>\(\lim_{x \to c} [f(x) \pm g(x)] = L \pm M\).</li>
+<li>\(\lim_{x \to c} [f(x) \cdot g(x)] = L \cdot M\).</li>
+<li>\(\lim_{x \to c} \dfrac{f(x)}{g(x)} = \dfrac{L}{M}\), dengan syarat \(M \neq 0\).</li>
+<li>\(\lim_{x \to c} [f(x)]^n = L^n\) dan \(\lim_{x \to c} \sqrt[n]{f(x)} = \sqrt[n]{L}\) (untuk \(L \ge 0\) jika \(n\) genap).</li>
+</ul>
+        </div>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-lightbulb"></i> Contoh Soal &amp; Pembahasan</h2>
+        
+        <div class="contoh-item">
+          <h4>Contoh Soal 1</h4>
+          <p>Diketahui \(\lim_{x \to 2} f(x) = 5\) dan \(\lim_{x \to 2} g(x) = -3\). Tentukan nilai dari \(\lim_{x \to 2} \big[2f(x) - g(x)^2\big]\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Gunakan sifat penjumlahan/pengurangan dan perkalian konstanta pada limit.<br />\(\lim_{x \to 2} \big[2f(x) - g(x)^2\big] = 2\lim_{x \to 2} f(x) - \big(\lim_{x \to 2} g(x)\big)^2\)<br /><strong>Langkah 2:</strong> Substitusikan nilai limit yang diketahui.<br />\(= 2(5) - (-3)^2 = 10 - 9 = 1\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 2</h4>
+          <p>Diketahui fungsi sepotong \(f(x) = \begin{cases} 2x + 1, & x < 3 \\ 10 - x, & x \ge 3 \end{cases}\). Selidiki apakah \(\lim_{x \to 3} f(x)\) ada!</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Hitung limit kiri (\(x \to 3^-\)) menggunakan aturan untuk \(x < 3\).<br />\(\lim_{x \to 3^-} f(x) = \lim_{x \to 3^-} (2x + 1) = 2(3) + 1 = 7\).<br /><strong>Langkah 2:</strong> Hitung limit kanan (\(x \to 3^+\)) menggunakan aturan untuk \(x \ge 3\).<br />\(\lim_{x \to 3^+} f(x) = \lim_{x \to 3^+} (10 - x) = 10 - 3 = 7\).<br /><strong>Langkah 3:</strong> Bandingkan keduanya.<br />Karena limit kiri = limit kanan = \(7\), maka \(\lim_{x \to 3} f(x)\) <strong>ada</strong> dan bernilai \(7\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 3</h4>
+          <p>Jika \(g(x) = \begin{cases} x^2 + 1, & x \le 1 \\ 3x + 2, & x > 1 \end{cases}\), apakah \(\lim_{x \to 1} g(x)\) ada?</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1:</strong> Hitung limit kiri (\(x \to 1^-\)).<br />\(\lim_{x \to 1^-} g(x) = 1^2 + 1 = 2\).<br /><strong>Langkah 2:</strong> Hitung limit kanan (\(x \to 1^+\)).<br />\(\lim_{x \to 1^+} g(x) = 3(1) + 2 = 5\).<br /><strong>Langkah 3:</strong> Simpulkan.<br />Karena limit kiri (\(2\)) \(\neq\) limit kanan (\(5\)), maka \(\lim_{x \to 1} g(x)\) <strong>tidak ada</strong>.</p>
+        </div>
+      </section>
+
+      
+
+      <div class="sub-nav-bar">
+        <a href="../limit-fungsi.html" class="sub-nav-btn"><i class="fas fa-list"></i> Daftar Submateri</a>
+        <a href="../limit-fungsi.html" class="sub-nav-btn"><i class="fas fa-th-list"></i> Semua Submateri</a>
+        <a href="materi-2.html" class="sub-nav-btn">Submateri 2 <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </main>
+
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <p class="clean-footer-desc">
+          Platform belajar mandiri matematika dan persiapan ujian seleksi CPNS/Kedinasan dengan materi terstruktur dan latihan soal interaktif.
+        </p>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600;"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px;"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

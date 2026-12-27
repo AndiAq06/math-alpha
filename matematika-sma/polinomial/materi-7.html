@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mencari Akar-Akar Rasional Persamaan Polinomial (Bab 15: Suku Banyak (Polinomial)) - MathAlpha</title>
+    <meta name="description" content="Uji kandidat akar rasional dari faktor konstanta dan koefisien utama Materi lengkap Matematika SMA dengan rumus, contoh soal, dan pembahasan." />
+    <link rel="stylesheet" href="/styles.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+    
+    <style>
+      body.clean-page-layout {
+        background-color: var(--bg-content, #ffffff);
+      }
+      .materi-section {
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin-bottom: 32px;
+        box-shadow: none;
+      }
+      .materi-section h2 {
+        font-size: 1.22rem;
+        font-weight: 700;
+        margin: 0 0 14px 0;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border-color, #e5e7eb);
+        color: var(--text-color, #111827);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .materi-section h2 i {
+        color: var(--text-color, #111827);
+        font-size: 1rem;
+      }
+      .materi-section p, .materi-section li {
+        line-height: 2.05;
+        color: var(--text-color, #1f2937);
+        font-size: 1.02rem;
+      }
+      .materi-section p {
+        margin-bottom: 12px;
+      }
+      .materi-section li {
+        margin-bottom: 6px;
+      }
+      .materi-section ul, .materi-section ol {
+        margin: 8px 0 10px 22px;
+      }
+      .rumus-box {
+        background: transparent !important;
+        border: none !important;
+        border-left: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding: 6px 0 !important;
+        margin: 12px 0 !important;
+        overflow-x: auto;
+      }
+      .rumus-box::before {
+        display: none !important;
+        content: none !important;
+      }
+      .contoh-item {
+        background: transparent;
+        border: none;
+        border-bottom: 1px dashed var(--border-color, #e5e7eb);
+        border-radius: 0;
+        padding: 4px 0 18px 0;
+        margin-bottom: 18px;
+      }
+      .contoh-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+        margin-bottom: 0;
+      }
+      .contoh-item h4 {
+        margin: 0 0 8px 0;
+        color: var(--text-color, #111827);
+        font-weight: 700;
+        font-size: 1.02rem;
+      }
+      .sub-nav-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 28px 0 10px 0;
+        padding-top: 18px;
+        border-top: 1px solid var(--border-color, #e5e7eb);
+      }
+      .sub-nav-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        border: 1px solid var(--border-color, #e5e7eb);
+        background: transparent;
+        color: var(--text-color, #111827);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.92rem;
+        transition: all 0.2s ease;
+      }
+      .sub-nav-btn:hover {
+        border-color: var(--text-color, #111827);
+        background: var(--bg-subtle, #f8fafc);
+      }
+    </style>
+
+  </head>
+  <body class="clean-page-layout">
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item"><a href="/tiu.html" class="site-nav-link"><i class="fas fa-brain"></i> TIU</a></li>
+            <li class="site-nav-item"><a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a></li>
+            <li class="site-nav-item"><a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a></li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link active">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item active"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <div class="site-nav-actions">
+          <button class="nav-theme-btn" id="navThemeToggle" type="button" aria-label="Ubah Tema Gelap/Terang" title="Ubah Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="mobile-nav-toggle" id="mobileNavToggle" type="button" aria-label="Buka Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="clean-main-container">
+      <nav class="clean-breadcrumb" aria-label="Breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i></a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="/matematika-sma.html">Matematika SMA</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <a href="../polinomial.html">Bab 15: Suku Banyak (Polinomial)</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <span class="current">Submateri 7</span>
+      </nav>
+
+      <header class="page-hero-banner">
+        <h1>7. Mencari Akar-Akar Rasional Persamaan Polinomial</h1>
+        <p class="hero-subtitle">Uji kandidat akar rasional dari faktor konstanta dan koefisien utama</p>
+        <span class="hero-stat-badge">Bab 15: Suku Banyak (Polinomial) &bull; Submateri 7 dari 9</span>
+      </header>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-book-open"></i> Konsep Dasar &amp; Penjelasan</h2>
+        <p>Untuk menyelesaikan persamaan polinomial \(a_n x^n + \dots + a_1 x + a_0 = 0\) yang berderajat \(3\) ke atas, kita tidak dapat mengandalkan rumus ABC secara langsung. Sebagai gantinya, kita menggunakan <strong>Teorema Akar Rasional</strong> untuk mempersempit daftar kandidat akar yang mungkin, lalu mengujinya dengan substitusi atau skema Horner.</p>
+<p>Setiap akar rasional (pecahan atau bulat) berbentuk \(\frac{p}{q}\) yang paling sederhana harus memenuhi syarat bahwa pembilang \(p\) adalah faktor bulat dari konstanta \(a_0\), dan penyebut \(q\) adalah faktor bulat dari koefisien utama \(a_n\). Selain daftar kandidat tersebut, ada dua trik pengecekan kilat untuk \(x = 1\) dan \(x = -1\).</p>
+<ul>
+  <li><strong>Trik Kilat \(x = 1\):</strong> Jika jumlah seluruh koefisien polinomial sama dengan \(0\), maka \(x = 1\) pasti merupakan akar.</li>
+  <li><strong>Trik Kilat \(x = -1\):</strong> Jika jumlah koefisien suku berpangkat genap sama dengan jumlah koefisien suku berpangkat ganjil, maka \(x = -1\) pasti merupakan akar.</li>
+  <li><strong>Jebakan Umum:</strong> Lupa menyertakan tanda positif dan negatif (\(\pm\)) pada faktor \(p\) dan \(q\), sehingga akar negatif terlewatkan saat pengujian.</li>
+</ul>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-square-root-variable"></i> Rumus &amp; Sifat Penting</h2>
+        <div class="rumus-box">
+          \[ \text{Kandidat akar rasional } = \pm \frac{\text{faktor dari } a_0}{\text{faktor dari } a_n} \]
+\[ \sum \text{semua koefisien} = 0 \implies x = 1 \text{ adalah akar} \]
+\[ \sum \text{koef. pangkat genap} = \sum \text{koef. pangkat ganjil} \implies x = -1 \text{ adalah akar} \]
+<ul>
+  <li>\(a_0\) : suku konstanta polinomial</li>
+  <li>\(a_n\) : koefisien utama (koefisien pangkat tertinggi)</li>
+  <li>\(p\) : faktor bulat dari \(a_0\)</li>
+  <li>\(q\) : faktor bulat dari \(a_n\)</li>
+</ul>
+        </div>
+      </section>
+
+      <section class="materi-section">
+        <h2><i class="fas fa-lightbulb"></i> Contoh Soal &amp; Pembahasan</h2>
+        
+        <div class="contoh-item">
+          <h4>Contoh Soal 1</h4>
+          <p>Tentukan himpunan penyelesaian dari persamaan \(x^3 - 6x^2 + 11x - 6 = 0\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1: Cek trik kilat jumlah koefisien.</strong><br />\(1 - 6 + 11 - 6 = 0\), sehingga \(x = 1\) pasti akar.<br /><strong>Langkah 2: Turunkan derajat dengan Horner untuk \(k = 1\).</strong><br />Koefisien \(1, -6, 11, -6\) &rarr; hasil bagi \(1, -5, 6\) atau \(x^2 - 5x + 6 = 0\).<br /><strong>Langkah 3: Faktorkan persamaan kuadratnya.</strong><br />\((x - 2)(x - 3) = 0 \implies x = 2\) atau \(x = 3\).<br />Jadi akar-akarnya adalah \(\{1, 2, 3\}\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 2</h4>
+          <p>Tentukan semua akar rasional dari persamaan \(2x^3 + x^2 - 13x + 6 = 0\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1: Daftarkan kandidat akar \(\frac{p}{q}\).</strong><br />Faktor \(a_0 = 6\): \(\pm 1, \pm 2, \pm 3, \pm 6\). Faktor \(a_n = 2\): \(\pm 1, \pm 2\).<br /><strong>Langkah 2: Uji kandidat hingga ketemu yang bernilai \(0\).</strong><br />Uji \(x = 2\): \(2(8) + 4 - 26 + 6 = 0\) (cocok!).<br /><strong>Langkah 3: Gunakan Horner untuk \(k = 2\), lalu faktorkan sisanya.</strong><br />Koefisien \(2, 1, -13, 6\) &rarr; hasil bagi \(2, 5, -3\) atau \(2x^2 + 5x - 3 = 0\).<br />\((2x - 1)(x + 3) = 0 \implies x = \frac{1}{2}\) atau \(x = -3\).<br />Jadi akar-akarnya adalah \(-3, \frac{1}{2},\) dan \(2\).</p>
+        </div>
+        <div class="contoh-item">
+          <h4>Contoh Soal 3</h4>
+          <p>Tentukan banyaknya akar real dari persamaan \(x^3 - 2x^2 + x - 2 = 0\).</p>
+          <p style="margin-top:10px;"><strong>Pembahasan:</strong><br /><strong>Langkah 1: Cari satu akar rasional (atau kelompokkan langsung).</strong><br />Uji \(x = 2\): \(8 - 8 + 2 - 2 = 0\), sehingga \((x - 2)\) faktor.<br /><strong>Langkah 2: Bagi dengan \((x - 2)\) atau faktorkan.</strong><br />\(x^2(x - 2) + 1(x - 2) = (x - 2)(x^2 + 1) = 0\).<br /><strong>Langkah 3: Analisis faktor kuadrat \(x^2 + 1 = 0\).</strong><br />\(x^2 = -1\) tidak memiliki akar real (imajiner). Jadi persamaan hanya memiliki \(1\) akar real, yaitu \(x = 2\).</p>
+        </div>
+      </section>
+
+      
+
+      <div class="sub-nav-bar">
+        <a href="materi-6.html" class="sub-nav-btn"><i class="fas fa-arrow-left"></i> Submateri 6</a>
+        <a href="../polinomial.html" class="sub-nav-btn"><i class="fas fa-th-list"></i> Semua Submateri</a>
+        <a href="materi-8.html" class="sub-nav-btn">Submateri 8 <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="clean-adsense-card">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </main>
+
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <p class="clean-footer-desc">
+          Platform belajar mandiri matematika dan persiapan ujian seleksi CPNS/Kedinasan dengan materi terstruktur dan latihan soal interaktif.
+        </p>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600;"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px;"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
