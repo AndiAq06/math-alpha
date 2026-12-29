@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TIU Part 48: Tabel Barisan Aritmatika 2 - MathAlpha</title>
+    <meta name="description" content="Latihan soal TIU CPNS Part 48: Mencari U10-U6, jumlah dan rata-rata suku dari tabel barisan aritmatika (20 soal)." />
+    <link rel="stylesheet" href="/styles.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+    <style>
+      .suku-table {
+        width: 100%;
+        max-width: 380px;
+        border-collapse: collapse;
+        margin: 10px 0 14px 0;
+        font-size: 0.96rem;
+      }
+      .suku-table th, .suku-table td {
+        border: 1px solid var(--border-color, #cbd5e1);
+        padding: 8px 14px;
+        text-align: center;
+      }
+      .suku-table th {
+        background: var(--bg-subtle, #f1f5f9) !important;
+        color: var(--text-color, #111827) !important;
+        font-weight: 700;
+        width: 50%;
+      }
+    </style>
+  </head>
+  <body class="clean-page-layout">
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item">
+              <a href="/tiu.html" class="site-nav-link active"><i class="fas fa-brain"></i> TIU</a>
+            </li>
+            <li class="site-nav-item">
+              <a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a>
+            </li>
+            <li class="site-nav-item">
+              <a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a>
+            </li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="site-nav-actions">
+          <button id="themeToggle" class="theme-toggle-btn" aria-label="Ganti Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="content main-quiz-page">
+      <nav class="clean-breadcrumb" aria-label="breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i> Home</a>
+        <span class="breadcrumb-sep">&gt;</span>
+        <a href="/tiu.html">TIU</a>
+        <span class="breadcrumb-sep">&gt;</span>
+        <span class="breadcrumb-current">TIU Part 48</span>
+      </nav>
+
+      <header class="quiz-header">
+        <h1>TIU Part 48: Tabel Barisan Aritmatika 2</h1>
+        <div class="meta-info">
+          <span class="author"><i class="fas fa-user-edit"></i> Oleh: Tim Guru MathAlpha</span>
+          <span class="last-update"><i class="fas fa-clock"></i> Terakhir diperbarui: 2026</span>
+        </div>
+      </header>
+
+      <div class="clean-adsense-card quiz-top-ad">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+      </div>
+
+      <div class="quiz-container">
+        <!-- Soal 1 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 1:</h3>
+          <p>Perhatikan tabel barisan aritmatika berikut!</p>
+          <table class="suku-table">
+            <thead>
+              <tr><th>Suku ke-</th><th>Nilai</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>15</td><td>66</td></tr>
+              <tr><td>18</td><td>78</td></tr>
+              <tr><td>21</td><td>90</td></tr>
+              <tr><td>24</td><td>102</td></tr>
+              <tr><td>27</td><td>114</td></tr>
+            </tbody>
+          </table>
+          <p>Berapakah nilai dari \(U_{10} - U_{6}\)?</p>
+          <div class="pilihan">
+            <p>A. 13</p>
+            <p>B. 16</p>
+            <p>C. 17</p>
+            <p>D. 19</p>
+            <p>E. 21</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. 16</b><br /><br /><strong>Pembahasan:</strong><br />Cek beda \(b\) dua kali dengan rumus \(b = \frac{U_m - U_n}{m - n}\):<br />&bull; Cek 1: \(b = \frac{U_{18} - U_{15}}{18 - 15} = \frac{78 - 66}{3} = 4\)<br />&bull; Cek 2: \(b = \frac{U_{24} - U_{21}}{24 - 21} = \frac{102 - 90}{3} = 4\)<br />Karena hasilnya sama (konstan), maka <b>b = 4</b>.<br />Gunakan sifat selisih suku: \(U_{10} - U_{6} = (10 - 6) \cdot b = 4 \times (4) = \mathbf{16}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Cari beda dulu: \(b = \frac{U_m - U_n}{m - n} = 4\).</li><li>Tidak perlu cari \(U_{10}\) dan \(U_{6}\) satu per satu! Langsung pakai \(U_{10} - U_{6} = (10-6)b\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 2 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 2:</h3>
+          <p>Perhatikan tabel barisan aritmatika berikut!</p>
+          <table class="suku-table">
+            <thead>
+              <tr><th>Suku ke-</th><th>Nilai</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>20</td><td>107</td></tr>
+              <tr><td>24</td><td>127</td></tr>
+              <tr><td>28</td><td>147</td></tr>
+              <tr><td>32</td><td>167</td></tr>
+              <tr><td>36</td><td>187</td></tr>
+            </tbody>
+          </table>
+          <p>Berapakah nilai dari \(U_{25} - U_{13}\)?</p>
+          <div class="pilihan">
+            <p>A. 52</p>
+            <p>B. 58</p>
+            <p>C. 60</p>
+            <p>D. 64</p>
+            <p>E. 68</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. 60</b><br /><br /><strong>Pembahasan:</strong><br />Cek beda \(b\) dua kali dengan rumus \(b = \frac{U_m - U_n}{m - n}\):<br />&bull; Cek 1: \(b = \frac{U_{24} - U_{20}}{24 - 20} = \frac{127 - 107}{4} = 5\)<br />&bull; Cek 2: \(b = \frac{U_{32} - U_{28}}{32 - 28} = \frac{167 - 147}{4} = 5\)<br />Karena hasilnya sama (konstan), maka <b>b = 5</b>.<br />Gunakan sifat selisih suku: \(U_{25} - U_{13} = (25 - 13) \cdot b = 12 \times (5) = \mathbf{60}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Cari beda dulu: \(b = \frac{U_m - U_n}{m - n} = 5\).</li><li>Tidak perlu cari \(U_{25}\) dan \(U_{13}\) satu per satu! Langsung pakai \(U_{25} - U_{13} = (25-13)b\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 3 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 3:</h3>
+          <p>Perhatikan tabel barisan aritmatika berikut!</p>
+          <table class="suku-table">
+            <thead>
+              <tr><th>Suku ke-</th><th>Nilai</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>14</td><td>47</td></tr>
+              <tr><td>19</td><td>62</td></tr>
+              <tr><td>24</td><td>77</td></tr>
+              <tr><td>29</td><td>92</td></tr>
+              <tr><td>34</td><td>107</td></tr>
+            </tbody>
+          </table>
+          <p>Berapakah nilai dari \(U_{12} + U_{18}\)?</p>
+          <div class="pilihan">
+            <p>A. 100</p>
+            <p>B. 101</p>
+            <p>C. 103</p>
+            <p>D. 105</p>
+            <p>E. 106</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. 100</b><br /><br /><strong>Pembahasan:</strong><br />Cek beda \(b\) dua kali dengan rumus \(b = \frac{U_m - U_n}{m - n}\):<br />&bull; Cek 1: \(b = \frac{U_{19} - U_{14}}{19 - 14} = \frac{62 - 47}{5} = 3\)<br />&bull; Cek 2: \(b = \frac{U_{29} - U_{24}}{29 - 24} = \frac{92 - 77}{5} = 3\)<br />Karena hasilnya sama (konstan), maka <b>b = 3</b>.<br />\(U_{12} = 47 + (-2)(3) = 41\), dan \(U_{18} = 47 + (4)(3) = 59\).<br />Jadi \(U_{12} + U_{18} = 41 + 59 = \mathbf{100}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Cari beda dengan \(b = \frac{U_m - U_n}{m - n} = 3\).</li><li>Trik cepat: \(U_{12} + U_{18} = 2 U_{15}\) (cukup cari suku tengahnya saja lalu kali 2!).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 4 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 4:</h3>
+          <p>Perhatikan tabel barisan aritmatika berikut!</p>
+          <table class="suku-table">
+            <thead>
+              <tr><th>Suku ke-</th><th>Nilai</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>10</td><td>69</td></tr>
+              <tr><td>13</td><td>87</td></tr>
+              <tr><td>16</td><td>105</td></tr>
+              <tr><td>19</td><td>123</td></tr>
+              <tr><td>22</td><td>141</td></tr>
+            </tbody>
+          </table>
+          <p>Berapakah nilai dari \(2U_{15} - U_{10}\)?</p>
+          <div class="pilihan">
+            <p>A. 121</p>
+            <p>B. 127</p>
+            <p>C. 129</p>
+            <p>D. 139</p>
+            <p>E. 141</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. 129</b><br /><br /><strong>Pembahasan:</strong><br />Cek beda \(b\) dua kali dengan rumus \(b = \frac{U_m - U_n}{m - n}\):<br />&bull; Cek 1: \(b = \frac{U_{13} - U_{10}}{13 - 10} = \frac{87 - 69}{3} = 6\)<br />&bull; Cek 2: \(b = \frac{U_{19} - U_{16}}{19 - 16} = \frac{123 - 105}{3} = 6\)<br />Karena hasilnya sama (konstan), maka <b>b = 6</b>.<br />\(U_{15} = 69 + (5)(6) = 99\), dan \(U_{10} = 69 + (0)(6) = 69\).<br />Jadi \(2(99) - 69 = 198 - 69 = \mathbf{129}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Hitung \(b = \frac{U_m - U_n}{m - n} = 6\).</li><li>Perhatikan sifat aljabar: \(2U_{15} - U_{10} = U_{15} + (U_{15} - U_{10}) = U_{15} + (5)b\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 5 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 5:</h3>
+          <p>Perhatikan tabel barisan aritmatika berikut!</p>
+          <table class="suku-table">
+            <thead>
+              <tr><th>Suku ke-</th><th>Nilai</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>12</td><td>57</td></tr>
+              <tr><td>15</td><td>48</td></tr>
+              <tr><td>18</td><td>39</td></tr>
+              <tr><td>21</td><td>30</td></tr>
+              <tr><td>24</td><td>21</td></tr>
+            </tbody>
+          </table>
+          <p>Berapakah nilai dari \(U_{8} - U_{20}\)?</p>
+          <div class="pilihan">
+            <p>A. 31</p>
+            <p>B. 36</p>
+            <p>C. 40</p>
+            <p>D. 41</p>
+            <p>E. 42</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. 36</b><br /><br /><strong>Pembahasan:</strong><br />Cek beda \(b\) dua kali dengan rumus \(b = \frac{U_m - U_n}{m - n}\):<br />&bull; Cek 1: \(b = \frac{U_{15} - U_{12}}{15 - 12} = \frac{48 - 57}{3} = -3\)<br />&bull; Cek 2: \(b = \frac{U_{21} - U_{18}}{21 - 18} = \frac{30 - 39}{3} = -3\)<br />Karena hasilnya sama (konstan), maka <b>b = -3</b>.<br />Gunakan sifat selisih suku: \(U_{8} - U_{20} = (8 - 20) \cdot b = -12 \times (-3) = \mathbf{36}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Cari beda dulu: \(b = \frac{U_m - U_n}{m - n} = -3\).</li><li>Tidak perlu cari \(U_{8}\) dan \(U_{20}\) satu per satu! Langsung pakai \(U_{8} - U_{20} = (8-20)b\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 6 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 6:</h3>
+          <p>Perhatikan tabel barisan aritmatika berikut!</p>
+          <table class="suku-table">
+            <thead>
+              <tr><th>Suku ke-</th><th>Nilai</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>11</td><td>90</td></tr>
+              <tr><td>15</td><td>118</td></tr>
+              <tr><td>19</td><td>146</td></tr>
+              <tr><td>23</td><td>174</td></tr>
+              <tr><td>27</td><td>202</td></tr>
+            </tbody>
+          </table>
+          <p>Berapakah rata-rata dari \(U_{8}\) dan \(U_{16}\)?</p>
+          <div class="pilihan">
+            <p>A. 87</p>
+            <p>B. 93</p>
+            <p>C. 95</p>
+            <p>D. 97</p>
+            <p>E. 107</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. 97</b><br /><br /><strong>Pembahasan:</strong><br />Cek beda \(b\) dua kali dengan rumus \(b = \frac{U_m - U_n}{m - n}\):<br />&bull; Cek 1: \(b = \frac{U_{15} - U_{11}}{15 - 11} = \frac{118 - 90}{4} = 7\)<br />&bull; Cek 2: \(b = \frac{U_{23} - U_{19}}{23 - 19} = \frac{174 - 146}{4} = 7\)<br />Karena hasilnya sama (konstan), maka <b>b = 7</b>.<br />Pada barisan aritmatika, rata-rata dari \(U_{8}\) dan \(U_{16}\) tepat sama dengan suku tengahnya, yaitu \(U_{12}\).<br />\(U_{12} = 90 + (1)(7) = \mathbf{97}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Cari beda dengan \(b = \frac{U_m - U_n}{m - n} = 7\).</li><li>Rata-rata \(U_{8}\) dan \(U_{16}\) adalah \(U_{\frac{8+16}{2}} = U_{12}\), tidak perlu menghitung keduanya.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 7 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 7:</h3>
+          <p>Perhatikan tabel barisan aritmatika berikut!</p>
+          <table class="suku-table">
+            <thead>
+              <tr><th>Suku ke-</th><th>Nilai</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>9</td><td>69</td></tr>
+              <tr><td>13</td><td>101</td></tr>
+              <tr><td>17</td><td>133</td></tr>
+              <tr><td>21</td><td>165</td></tr>
+              <tr><td>25</td><td>197</td></tr>
+            </tbody>
+          </table>
+          <p>Berapakah nilai dari \(U_{20} - 2U_{10} + U_{5}\)?</p>
+          <div class="pilihan">
+            <p>A. 36</p>
+            <p>B. 38</p>
+            <p>C. 40</p>
+            <p>D. 42</p>
+            <p>E. 50</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. 40</b><br /><br /><strong>Pembahasan:</strong><br />Cek beda \(b\) dua kali dengan rumus \(b = \frac{U_m - U_n}{m - n}\):<br />&bull; Cek 1: \(b = \frac{U_{13} - U_{9}}{13 - 9} = \frac{101 - 69}{4} = 8\)<br />&bull; Cek 2: \(b = \frac{U_{21} - U_{17}}{21 - 17} = \frac{165 - 133}{4} = 8\)<br />Karena hasilnya sama (konstan), maka <b>b = 8</b>.<br />Ubah menjadi selisih: \((U_{20} - U_{10}) - (U_{10} - U_{5}) = (10)b - (5)b = (5) \cdot 8 = \mathbf{40}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Cari beda \(b = \frac{U_m - U_n}{m - n} = 8\).</li><li>Karena koefisien \(a\) saling menghilangkan (\(1 - 2 + 1 = 0\)), hasilnya langsung \((20 - 2(10) + 5) \times b\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 8 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 8:</h3>
+          <p>Perhatikan tabel barisan aritmatika berikut!</p>
+          <table class="suku-table">
+            <thead>
+              <tr><th>Suku ke-</th><th>Nilai</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>30</td><td>130</td></tr>
+              <tr><td>34</td><td>146</td></tr>
+              <tr><td>38</td><td>162</td></tr>
+              <tr><td>42</td><td>178</td></tr>
+              <tr><td>46</td><td>194</td></tr>
+            </tbody>
+          </table>
+          <p>Berapakah nilai dari \(U_{50} - U_{25}\)?</p>
+          <div class="pilihan">
+            <p>A. 95</p>
+            <p>B. 97</p>
+            <p>C. 100</p>
+            <p>D. 102</p>
+            <p>E. 106</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. 100</b><br /><br /><strong>Pembahasan:</strong><br />Cek beda \(b\) dua kali dengan rumus \(b = \frac{U_m - U_n}{m - n}\):<br />&bull; Cek 1: \(b = \frac{U_{34} - U_{30}}{34 - 30} = \frac{146 - 130}{4} = 4\)<br />&bull; Cek 2: \(b = \frac{U_{42} - U_{38}}{42 - 38} = \frac{178 - 162}{4} = 4\)<br />Karena hasilnya sama (konstan), maka <b>b = 4</b>.<br />Gunakan sifat selisih suku: \(U_{50} - U_{25} = (50 - 25) \cdot b = 25 \times (4) = \mathbf{100}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Cari beda dulu: \(b = \frac{U_m - U_n}{m - n} = 4\).</li><li>Tidak perlu cari \(U_{50}\) dan \(U_{25}\) satu per satu! Langsung pakai \(U_{50} - U_{25} = (50-25)b\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 9 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 9:</h3>
+          <p>Perhatikan tabel barisan aritmatika berikut!</p>
+          <table class="suku-table">
+            <thead>
+              <tr><th>Suku ke-</th><th>Nilai</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>7</td><td>70</td></tr>
+              <tr><td>10</td><td>55</td></tr>
+              <tr><td>13</td><td>40</td></tr>
+              <tr><td>16</td><td>25</td></tr>
+              <tr><td>19</td><td>10</td></tr>
+            </tbody>
+          </table>
+          <p>Berapakah nilai dari \(U_{5} + U_{15}\)?</p>
+          <div class="pilihan">
+            <p>A. 104</p>
+            <p>B. 106</p>
+            <p>C. 110</p>
+            <p>D. 120</p>
+            <p>E. 122</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. 110</b><br /><br /><strong>Pembahasan:</strong><br />Cek beda \(b\) dua kali dengan rumus \(b = \frac{U_m - U_n}{m - n}\):<br />&bull; Cek 1: \(b = \frac{U_{10} - U_{7}}{10 - 7} = \frac{55 - 70}{3} = -5\)<br />&bull; Cek 2: \(b = \frac{U_{16} - U_{13}}{16 - 13} = \frac{25 - 40}{3} = -5\)<br />Karena hasilnya sama (konstan), maka <b>b = -5</b>.<br />\(U_{5} = 70 + (-2)(-5) = 80\), dan \(U_{15} = 70 + (8)(-5) = 30\).<br />Jadi \(U_{5} + U_{15} = 80 + 30 = \mathbf{110}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Cari beda dengan \(b = \frac{U_m - U_n}{m - n} = -5\).</li><li>Trik cepat: \(U_{5} + U_{15} = 2 U_{10}\) (cukup cari suku tengahnya saja lalu kali 2!).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 10 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 10:</h3>
+          <p>Perhatikan tabel barisan aritmatika berikut!</p>
+          <table class="suku-table">
+            <thead>
+              <tr><th>Suku ke-</th><th>Nilai</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>16</td><td>141</td></tr>
+              <tr><td>20</td><td>177</td></tr>
+              <tr><td>24</td><td>213</td></tr>
+              <tr><td>28</td><td>249</td></tr>
+              <tr><td>32</td><td>285</td></tr>
+            </tbody>
+          </table>
+          <p>Berapakah nilai dari \(2U_{12} - U_{8}\)?</p>
+          <div class="pilihan">
+            <p>A. 137</p>
+            <p>B. 139</p>
+            <p>C. 141</p>
+            <p>D. 149</p>
+            <p>E. 151</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. 141</b><br /><br /><strong>Pembahasan:</strong><br />Cek beda \(b\) dua kali dengan rumus \(b = \frac{U_m - U_n}{m - n}\):<br />&bull; Cek 1: \(b = \frac{U_{20} - U_{16}}{20 - 16} = \frac{177 - 141}{4} = 9\)<br />&bull; Cek 2: \(b = \frac{U_{28} - U_{24}}{28 - 24} = \frac{249 - 213}{4} = 9\)<br />Karena hasilnya sama (konstan), maka <b>b = 9</b>.<br />\(U_{12} = 141 + (-4)(9) = 105\), dan \(U_{8} = 141 + (-8)(9) = 69\).<br />Jadi \(2(105) - 69 = 210 - 69 = \mathbf{141}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Hitung \(b = \frac{U_m - U_n}{m - n} = 9\).</li><li>Perhatikan sifat aljabar: \(2U_{12} - U_{8} = U_{12} + (U_{12} - U_{8}) = U_{12} + (4)b\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 11 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 11:</h3>
+          <p>Perhatikan tabel barisan aritmatika berikut!</p>
+          <table class="suku-table">
+            <thead>
+              <tr><th>Suku ke-</th><th>Nilai</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>40</td><td>142</td></tr>
+              <tr><td>45</td><td>157</td></tr>
+              <tr><td>50</td><td>172</td></tr>
+              <tr><td>55</td><td>187</td></tr>
+              <tr><td>60</td><td>202</td></tr>
+            </tbody>
+          </table>
+          <p>Berapakah nilai dari \(U_{32} - U_{19}\)?</p>
+          <div class="pilihan">
+            <p>A. 35</p>
+            <p>B. 36</p>
+            <p>C. 39</p>
+            <p>D. 43</p>
+            <p>E. 44</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. 39</b><br /><br /><strong>Pembahasan:</strong><br />Cek beda \(b\) dua kali dengan rumus \(b = \frac{U_m - U_n}{m - n}\):<br />&bull; Cek 1: \(b = \frac{U_{45} - U_{40}}{45 - 40} = \frac{157 - 142}{5} = 3\)<br />&bull; Cek 2: \(b = \frac{U_{55} - U_{50}}{55 - 50} = \frac{187 - 172}{5} = 3\)<br />Karena hasilnya sama (konstan), maka <b>b = 3</b>.<br />Gunakan sifat selisih suku: \(U_{32} - U_{19} = (32 - 19) \cdot b = 13 \times (3) = \mathbf{39}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Cari beda dulu: \(b = \frac{U_m - U_n}{m - n} = 3\).</li><li>Tidak perlu cari \(U_{32}\) dan \(U_{19}\) satu per satu! Langsung pakai \(U_{32} - U_{19} = (32-19)b\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 12 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 12:</h3>
+          <p>Perhatikan tabel barisan aritmatika berikut!</p>
+          <table class="suku-table">
+            <thead>
+              <tr><th>Suku ke-</th><th>Nilai</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>8</td><td>53</td></tr>
+              <tr><td>12</td><td>77</td></tr>
+              <tr><td>16</td><td>101</td></tr>
+              <tr><td>20</td><td>125</td></tr>
+              <tr><td>24</td><td>149</td></tr>
+            </tbody>
+          </table>
+          <p>Berapakah rata-rata dari \(U_{10}\) dan \(U_{22}\)?</p>
+          <div class="pilihan">
+            <p>A. 91</p>
+            <p>B. 93</p>
+            <p>C. 101</p>
+            <p>D. 105</p>
+            <p>E. 113</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. 101</b><br /><br /><strong>Pembahasan:</strong><br />Cek beda \(b\) dua kali dengan rumus \(b = \frac{U_m - U_n}{m - n}\):<br />&bull; Cek 1: \(b = \frac{U_{12} - U_{8}}{12 - 8} = \frac{77 - 53}{4} = 6\)<br />&bull; Cek 2: \(b = \frac{U_{20} - U_{16}}{20 - 16} = \frac{125 - 101}{4} = 6\)<br />Karena hasilnya sama (konstan), maka <b>b = 6</b>.<br />Pada barisan aritmatika, rata-rata dari \(U_{10}\) dan \(U_{22}\) tepat sama dengan suku tengahnya, yaitu \(U_{16}\).<br />\(U_{16} = 53 + (8)(6) = \mathbf{101}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Cari beda dengan \(b = \frac{U_m - U_n}{m - n} = 6\).</li><li>Rata-rata \(U_{10}\) dan \(U_{22}\) adalah \(U_{\frac{10+22}{2}} = U_{16}\), tidak perlu menghitung keduanya.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 13 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 13:</h3>
+          <p>Perhatikan tabel barisan aritmatika berikut!</p>
+          <table class="suku-table">
+            <thead>
+              <tr><th>Suku ke-</th><th>Nilai</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>13</td><td>77</td></tr>
+              <tr><td>16</td><td>92</td></tr>
+              <tr><td>19</td><td>107</td></tr>
+              <tr><td>22</td><td>122</td></tr>
+              <tr><td>25</td><td>137</td></tr>
+            </tbody>
+          </table>
+          <p>Berapakah nilai dari \(U_{40} - U_{16}\)?</p>
+          <div class="pilihan">
+            <p>A. 110</p>
+            <p>B. 116</p>
+            <p>C. 118</p>
+            <p>D. 120</p>
+            <p>E. 124</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. 120</b><br /><br /><strong>Pembahasan:</strong><br />Cek beda \(b\) dua kali dengan rumus \(b = \frac{U_m - U_n}{m - n}\):<br />&bull; Cek 1: \(b = \frac{U_{16} - U_{13}}{16 - 13} = \frac{92 - 77}{3} = 5\)<br />&bull; Cek 2: \(b = \frac{U_{22} - U_{19}}{22 - 19} = \frac{122 - 107}{3} = 5\)<br />Karena hasilnya sama (konstan), maka <b>b = 5</b>.<br />Gunakan sifat selisih suku: \(U_{40} - U_{16} = (40 - 16) \cdot b = 24 \times (5) = \mathbf{120}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Cari beda dulu: \(b = \frac{U_m - U_n}{m - n} = 5\).</li><li>Tidak perlu cari \(U_{40}\) dan \(U_{16}\) satu per satu! Langsung pakai \(U_{40} - U_{16} = (40-16)b\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 14 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 14:</h3>
+          <p>Perhatikan tabel barisan aritmatika berikut!</p>
+          <table class="suku-table">
+            <thead>
+              <tr><th>Suku ke-</th><th>Nilai</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>10</td><td>84</td></tr>
+              <tr><td>14</td><td>68</td></tr>
+              <tr><td>18</td><td>52</td></tr>
+              <tr><td>22</td><td>36</td></tr>
+              <tr><td>26</td><td>20</td></tr>
+            </tbody>
+          </table>
+          <p>Berapakah nilai dari \(2U_{15} - U_{25}\)?</p>
+          <div class="pilihan">
+            <p>A. 100</p>
+            <p>B. 101</p>
+            <p>C. 102</p>
+            <p>D. 104</p>
+            <p>E. 108</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. 104</b><br /><br /><strong>Pembahasan:</strong><br />Cek beda \(b\) dua kali dengan rumus \(b = \frac{U_m - U_n}{m - n}\):<br />&bull; Cek 1: \(b = \frac{U_{14} - U_{10}}{14 - 10} = \frac{68 - 84}{4} = -4\)<br />&bull; Cek 2: \(b = \frac{U_{22} - U_{18}}{22 - 18} = \frac{36 - 52}{4} = -4\)<br />Karena hasilnya sama (konstan), maka <b>b = -4</b>.<br />\(U_{15} = 84 + (5)(-4) = 64\), dan \(U_{25} = 84 + (15)(-4) = 24\).<br />Jadi \(2(64) - 24 = 128 - 24 = \mathbf{104}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Hitung \(b = \frac{U_m - U_n}{m - n} = -4\).</li><li>Perhatikan sifat aljabar: \(2U_{15} - U_{25} = U_{15} + (U_{15} - U_{25}) = U_{15} + (-10)b\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 15 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 15:</h3>
+          <p>Perhatikan tabel barisan aritmatika berikut!</p>
+          <table class="suku-table">
+            <thead>
+              <tr><th>Suku ke-</th><th>Nilai</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>12</td><td>117</td></tr>
+              <tr><td>15</td><td>147</td></tr>
+              <tr><td>18</td><td>177</td></tr>
+              <tr><td>21</td><td>207</td></tr>
+              <tr><td>24</td><td>237</td></tr>
+            </tbody>
+          </table>
+          <p>Berapakah nilai dari \(U_{9} + U_{21}\)?</p>
+          <div class="pilihan">
+            <p>A. 284</p>
+            <p>B. 294</p>
+            <p>C. 298</p>
+            <p>D. 304</p>
+            <p>E. 306</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. 294</b><br /><br /><strong>Pembahasan:</strong><br />Cek beda \(b\) dua kali dengan rumus \(b = \frac{U_m - U_n}{m - n}\):<br />&bull; Cek 1: \(b = \frac{U_{15} - U_{12}}{15 - 12} = \frac{147 - 117}{3} = 10\)<br />&bull; Cek 2: \(b = \frac{U_{21} - U_{18}}{21 - 18} = \frac{207 - 177}{3} = 10\)<br />Karena hasilnya sama (konstan), maka <b>b = 10</b>.<br />\(U_{9} = 117 + (-3)(10) = 87\), dan \(U_{21} = 117 + (9)(10) = 207\).<br />Jadi \(U_{9} + U_{21} = 87 + 207 = \mathbf{294}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Cari beda dengan \(b = \frac{U_m - U_n}{m - n} = 10\).</li><li>Trik cepat: \(U_{9} + U_{21} = 2 U_{15}\) (cukup cari suku tengahnya saja lalu kali 2!).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 16 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 16:</h3>
+          <p>Perhatikan tabel barisan aritmatika berikut!</p>
+          <table class="suku-table">
+            <thead>
+              <tr><th>Suku ke-</th><th>Nilai</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>18</td><td>98</td></tr>
+              <tr><td>21</td><td>110</td></tr>
+              <tr><td>24</td><td>122</td></tr>
+              <tr><td>27</td><td>134</td></tr>
+              <tr><td>30</td><td>146</td></tr>
+            </tbody>
+          </table>
+          <p>Berapakah nilai dari \(U_{30} - 2U_{18} + U_{6}\)?</p>
+          <div class="pilihan">
+            <p>A. -4</p>
+            <p>B. -3</p>
+            <p>C. -1</p>
+            <p>D. 0</p>
+            <p>E. 2</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. 0</b><br /><br /><strong>Pembahasan:</strong><br />Cek beda \(b\) dua kali dengan rumus \(b = \frac{U_m - U_n}{m - n}\):<br />&bull; Cek 1: \(b = \frac{U_{21} - U_{18}}{21 - 18} = \frac{110 - 98}{3} = 4\)<br />&bull; Cek 2: \(b = \frac{U_{27} - U_{24}}{27 - 24} = \frac{134 - 122}{3} = 4\)<br />Karena hasilnya sama (konstan), maka <b>b = 4</b>.<br />Ubah menjadi selisih: \((U_{30} - U_{18}) - (U_{18} - U_{6}) = (12)b - (12)b = (0) \cdot 4 = \mathbf{0}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Cari beda \(b = \frac{U_m - U_n}{m - n} = 4\).</li><li>Karena koefisien \(a\) saling menghilangkan (\(1 - 2 + 1 = 0\)), hasilnya langsung \((30 - 2(18) + 6) \times b\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 17 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 17:</h3>
+          <p>Perhatikan tabel barisan aritmatika berikut!</p>
+          <table class="suku-table">
+            <thead>
+              <tr><th>Suku ke-</th><th>Nilai</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>22</td><td>156</td></tr>
+              <tr><td>26</td><td>184</td></tr>
+              <tr><td>30</td><td>212</td></tr>
+              <tr><td>34</td><td>240</td></tr>
+              <tr><td>38</td><td>268</td></tr>
+            </tbody>
+          </table>
+          <p>Berapakah nilai dari \(U_{45} - U_{31}\)?</p>
+          <div class="pilihan">
+            <p>A. 92</p>
+            <p>B. 98</p>
+            <p>C. 104</p>
+            <p>D. 108</p>
+            <p>E. 110</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. 98</b><br /><br /><strong>Pembahasan:</strong><br />Cek beda \(b\) dua kali dengan rumus \(b = \frac{U_m - U_n}{m - n}\):<br />&bull; Cek 1: \(b = \frac{U_{26} - U_{22}}{26 - 22} = \frac{184 - 156}{4} = 7\)<br />&bull; Cek 2: \(b = \frac{U_{34} - U_{30}}{34 - 30} = \frac{240 - 212}{4} = 7\)<br />Karena hasilnya sama (konstan), maka <b>b = 7</b>.<br />Gunakan sifat selisih suku: \(U_{45} - U_{31} = (45 - 31) \cdot b = 14 \times (7) = \mathbf{98}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Cari beda dulu: \(b = \frac{U_m - U_n}{m - n} = 7\).</li><li>Tidak perlu cari \(U_{45}\) dan \(U_{31}\) satu per satu! Langsung pakai \(U_{45} - U_{31} = (45-31)b\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 18 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 18:</h3>
+          <p>Perhatikan tabel barisan aritmatika berikut!</p>
+          <table class="suku-table">
+            <thead>
+              <tr><th>Suku ke-</th><th>Nilai</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>6</td><td>150</td></tr>
+              <tr><td>10</td><td>126</td></tr>
+              <tr><td>14</td><td>102</td></tr>
+              <tr><td>18</td><td>78</td></tr>
+              <tr><td>22</td><td>54</td></tr>
+            </tbody>
+          </table>
+          <p>Berapakah rata-rata dari \(U_{4}\) dan \(U_{16}\)?</p>
+          <div class="pilihan">
+            <p>A. 116</p>
+            <p>B. 126</p>
+            <p>C. 128</p>
+            <p>D. 130</p>
+            <p>E. 136</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. 126</b><br /><br /><strong>Pembahasan:</strong><br />Cek beda \(b\) dua kali dengan rumus \(b = \frac{U_m - U_n}{m - n}\):<br />&bull; Cek 1: \(b = \frac{U_{10} - U_{6}}{10 - 6} = \frac{126 - 150}{4} = -6\)<br />&bull; Cek 2: \(b = \frac{U_{18} - U_{14}}{18 - 14} = \frac{78 - 102}{4} = -6\)<br />Karena hasilnya sama (konstan), maka <b>b = -6</b>.<br />Pada barisan aritmatika, rata-rata dari \(U_{4}\) dan \(U_{16}\) tepat sama dengan suku tengahnya, yaitu \(U_{10}\).<br />\(U_{10} = 150 + (4)(-6) = \mathbf{126}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Cari beda dengan \(b = \frac{U_m - U_n}{m - n} = -6\).</li><li>Rata-rata \(U_{4}\) dan \(U_{16}\) adalah \(U_{\frac{4+16}{2}} = U_{10}\), tidak perlu menghitung keduanya.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 19 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 19:</h3>
+          <p>Perhatikan tabel barisan aritmatika berikut!</p>
+          <table class="suku-table">
+            <thead>
+              <tr><th>Suku ke-</th><th>Nilai</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>25</td><td>88</td></tr>
+              <tr><td>29</td><td>100</td></tr>
+              <tr><td>33</td><td>112</td></tr>
+              <tr><td>37</td><td>124</td></tr>
+              <tr><td>41</td><td>136</td></tr>
+            </tbody>
+          </table>
+          <p>Berapakah nilai dari \(U_{10} + U_{30}\)?</p>
+          <div class="pilihan">
+            <p>A. 141</p>
+            <p>B. 142</p>
+            <p>C. 146</p>
+            <p>D. 149</p>
+            <p>E. 150</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. 146</b><br /><br /><strong>Pembahasan:</strong><br />Cek beda \(b\) dua kali dengan rumus \(b = \frac{U_m - U_n}{m - n}\):<br />&bull; Cek 1: \(b = \frac{U_{29} - U_{25}}{29 - 25} = \frac{100 - 88}{4} = 3\)<br />&bull; Cek 2: \(b = \frac{U_{37} - U_{33}}{37 - 33} = \frac{124 - 112}{4} = 3\)<br />Karena hasilnya sama (konstan), maka <b>b = 3</b>.<br />\(U_{10} = 88 + (-15)(3) = 43\), dan \(U_{30} = 88 + (5)(3) = 103\).<br />Jadi \(U_{10} + U_{30} = 43 + 103 = \mathbf{146}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Cari beda dengan \(b = \frac{U_m - U_n}{m - n} = 3\).</li><li>Trik cepat: \(U_{10} + U_{30} = 2 U_{20}\) (cukup cari suku tengahnya saja lalu kali 2!).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 20 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 20:</h3>
+          <p>Perhatikan tabel barisan aritmatika berikut!</p>
+          <table class="suku-table">
+            <thead>
+              <tr><th>Suku ke-</th><th>Nilai</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>14</td><td>126</td></tr>
+              <tr><td>17</td><td>150</td></tr>
+              <tr><td>20</td><td>174</td></tr>
+              <tr><td>23</td><td>198</td></tr>
+              <tr><td>26</td><td>222</td></tr>
+            </tbody>
+          </table>
+          <p>Berapakah nilai dari \(U_{35} - U_{20}\)?</p>
+          <div class="pilihan">
+            <p>A. 110</p>
+            <p>B. 114</p>
+            <p>C. 120</p>
+            <p>D. 126</p>
+            <p>E. 128</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. 120</b><br /><br /><strong>Pembahasan:</strong><br />Cek beda \(b\) dua kali dengan rumus \(b = \frac{U_m - U_n}{m - n}\):<br />&bull; Cek 1: \(b = \frac{U_{17} - U_{14}}{17 - 14} = \frac{150 - 126}{3} = 8\)<br />&bull; Cek 2: \(b = \frac{U_{23} - U_{20}}{23 - 20} = \frac{198 - 174}{3} = 8\)<br />Karena hasilnya sama (konstan), maka <b>b = 8</b>.<br />Gunakan sifat selisih suku: \(U_{35} - U_{20} = (35 - 20) \cdot b = 15 \times (8) = \mathbf{120}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Cari beda dulu: \(b = \frac{U_m - U_n}{m - n} = 8\).</li><li>Tidak perlu cari \(U_{35}\) dan \(U_{20}\) satu per satu! Langsung pakai \(U_{35} - U_{20} = (35-20)b\).</li></ul></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="clean-adsense-card quiz-bottom-ad">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+      </div>
+
+      <section class="related-topics-section">
+        <h3 class="related-topics-title"><i class="fas fa-layer-group"></i> Rekomendasi Topik Lainnya</h3>
+        <div class="related-topics-grid">
+          <a href="/tiu/numerik-part-47.html" class="related-topic-card">
+            <h4>TIU Part 47: Tabel Barisan Aritmatika 1</h4>
+            <span class="topic-meta">20 Soal &bull; Mencari Suku ke-n</span>
+          </a>
+          <a href="/tiu/numerik-part-49.html" class="related-topic-card">
+            <h4>TIU Part 49: Tabel Barisan Aritmatika 3</h4>
+            <span class="topic-meta">20 Soal &bull; Jumlah S_n &amp; Cari Indeks n</span>
+          </a>
+          <a href="/tiu/numerik-part-50.html" class="related-topic-card">
+            <h4>TIU Part 50: Tabel Barisan Aritmatika 4</h4>
+            <span class="topic-meta">20 Soal &bull; HOTS &amp; Kontekstual</span>
+          </a>
+          <a href="/tiu/numerik-part-16.html" class="related-topic-card">
+            <h4>TIU Part 16: Deret Tabel 1</h4>
+            <span class="topic-meta">20 Soal &bull; Pola Deret Tabel</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika.html">Matematika</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
