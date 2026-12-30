@@ -90,6 +90,7 @@
     initInteractiveSearch();
     initMathCategoryFilter();
     initCopyButtons();
+    initVisitorCounter();
   });
 
   // --- Sidebar Logic ---
@@ -1023,5 +1024,45 @@
 
       pre.appendChild(copyBtn);
     });
+  }
+
+  // --- Global Visitor Counter in Footer ---
+  function initVisitorCounter() {
+    const footerInner = document.querySelector(".clean-footer-inner");
+    if (!footerInner || document.getElementById("visitorCounterBox")) return;
+
+    const box = document.createElement("div");
+    box.id = "visitorCounterBox";
+    box.style.cssText =
+      "margin: 10px 0 6px 0; font-size: 0.9rem; color: var(--text-muted, #64748b); display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 5px 12px; border-radius: 999px; border: 1px solid var(--border-color, #e2e8f0); background: var(--bg-subtle, #f8fafc);";
+    box.innerHTML =
+      '<i class="fas fa-eye" style="color: var(--primary-color, #15803d);"></i>' +
+      '<span>Total Pengunjung: <strong id="visitorCountVal" style="color: var(--text-color, #1e293b);">...</strong></span>';
+
+    const copyEl = footerInner.querySelector(".clean-footer-copy");
+    if (copyEl) {
+      footerInner.insertBefore(box, copyEl);
+    } else {
+      footerInner.appendChild(box);
+    }
+
+    const isLocal = window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1" || window.location.protocol === "file:";
+    const alreadyCounted = sessionStorage.getItem("ma_visit_counted");
+    const action = !isLocal && !alreadyCounted ? "hit" : "get";
+
+    fetch("https://abacus.jasoncameron.dev/" + action + "/math-alpha-iota.vercel.app/visits")
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (data && typeof data.value === "number") {
+          if (action === "hit") sessionStorage.setItem("ma_visit_counted", "1");
+          const valEl = document.getElementById("visitorCountVal");
+          if (valEl) valEl.textContent = data.value.toLocaleString("id-ID");
+        } else {
+          box.style.display = "none";
+        }
+      })
+      .catch(() => {
+        box.style.display = "none";
+      });
   }
 })();
