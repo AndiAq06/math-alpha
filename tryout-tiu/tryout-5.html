@@ -1,0 +1,1481 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tryout TIU Part 5 (35 Soal HOTS • 30 Menit) - MathAlpha</title>
+    <meta name="description" content="Simulasi Tryout TIU CPNS Part 5: 35 soal HOTS gabungan seluruh materi TIU dengan timer 30 menit dan pembahasan lengkap." />
+    <link rel="stylesheet" href="/styles.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+    <style>
+      .pq-table, .suku-table {
+        width: 100%;
+        max-width: 440px;
+        border-collapse: collapse;
+        margin: 10px 0 14px 0;
+        font-size: 0.95rem;
+      }
+      .pq-table th, .pq-table td, .suku-table th, .suku-table td {
+        border: 1px solid var(--border-color, #cbd5e1);
+        padding: 8px 12px;
+        text-align: left;
+      }
+      .suku-table th, .suku-table td { text-align: center; }
+      .pq-table th, .suku-table th {
+        background: var(--bg-subtle, #f1f5f9) !important;
+        color: var(--text-color, #111827) !important;
+        font-weight: 700;
+        width: 50%;
+      }
+      .tryout-bar {
+        position: sticky;
+        top: 64px;
+        z-index: 90;
+        background: var(--bg-card, #ffffff);
+        border: 1px solid var(--border-color, #e2e8f0);
+        border-radius: 12px;
+        padding: 12px 16px;
+        margin: 12px 0 18px 0;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+      }
+      .tryout-timer-box {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 800;
+        font-size: 1.15rem;
+        color: #15803d;
+      }
+      .tryout-timer-box.warning { color: #dc2626; }
+      .tryout-progress {
+        font-size: 0.94rem;
+        font-weight: 600;
+        color: var(--text-color, #334155);
+      }
+      .tryout-actions {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+      .tryout-btn {
+        padding: 8px 16px;
+        border-radius: 8px;
+        border: none;
+        font-weight: 700;
+        font-size: 0.92rem;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .tryout-btn-primary { background: #15803d; color: #fff; }
+      .tryout-btn-primary:hover { background: #166534; }
+      .tryout-btn-danger { background: #dc2626; color: #fff; }
+      .tryout-btn-danger:hover { background: #b91c1c; }
+      .tryout-btn-outline {
+        background: transparent;
+        border: 1px solid var(--border-color, #cbd5e1);
+        color: var(--text-color, #1e293b);
+      }
+      .tryout-nav-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(36px, 1fr));
+        gap: 6px;
+        margin-bottom: 18px;
+        padding: 12px;
+        background: var(--bg-card, #fff);
+        border: 1px solid var(--border-color, #e2e8f0);
+        border-radius: 10px;
+      }
+      .tryout-nav-item {
+        height: 34px;
+        border-radius: 6px;
+        border: 1.5px solid #fca5a5;
+        background: #fef2f2;
+        color: #b91c1c;
+        font-weight: 700;
+        font-size: 0.85rem;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        transition: transform 0.12s ease;
+      }
+      .tryout-nav-item.active-q { outline: 2.5px solid #1e293b; outline-offset: 1px; }
+      .tryout-nav-item.answered { background: #dcfce7; border-color: #16a34a; color: #14532d; }
+      .tryout-nav-item.correct { background: #dcfce7; border-color: #15803d; color: #14532d; }
+      .tryout-nav-item.wrong { background: #fee2e2; border-color: #dc2626; color: #991b1b; }
+      .tryout-pager {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        margin: 16px 0 24px 0;
+      }
+      .tryout-result-card {
+        display: none;
+        background: var(--bg-card, #ffffff);
+        border: 2px solid #15803d;
+        border-radius: 12px;
+        padding: 18px 20px;
+        margin-bottom: 20px;
+      }
+      .tryout-result-card.show { display: block; }
+      .tryout-mode .btn-toggle,
+      .tryout-mode .pembahasan { display: none !important; }
+      .tryout-finished .pembahasan { display: block !important; }
+      .tryout-finished .btn-toggle { display: none !important; }
+      .pilihan p.to-selected {
+        background: #dbeafe !important;
+        border-color: #2563eb !important;
+        font-weight: 700;
+      }
+      .pilihan p.to-correct {
+        background: #dcfce7 !important;
+        border-color: #15803d !important;
+        color: #14532d !important;
+        font-weight: 700;
+      }
+      .pilihan p.to-wrong {
+        background: #fee2e2 !important;
+        border-color: #dc2626 !important;
+        color: #991b1b !important;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body class="clean-page-layout">
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item">
+              <a href="/tiu.html" class="site-nav-link"><i class="fas fa-brain"></i> TIU</a>
+            </li>
+            <li class="site-nav-item">
+              <a href="/tryout-tiu.html" class="site-nav-link active"><i class="fas fa-stopwatch"></i> Tryout TIU</a>
+            </li>
+            <li class="site-nav-item">
+              <a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a>
+            </li>
+            <li class="site-nav-item">
+              <a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a>
+            </li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="site-nav-actions">
+          <button id="themeToggle" class="theme-toggle-btn" aria-label="Ganti Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="mobile-nav-toggle" id="mobileNavToggle" type="button" aria-label="Buka Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="content main-quiz-page">
+      <nav class="clean-breadcrumb" aria-label="breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i> Home</a>
+        <span class="breadcrumb-sep">&gt;</span>
+        <a href="/tryout-tiu.html">Tryout TIU</a>
+        <span class="breadcrumb-sep">&gt;</span>
+        <span class="breadcrumb-current">Tryout Part 5</span>
+      </nav>
+
+      <header class="quiz-header">
+        <h1>Tryout TIU Part 5 (35 Soal HOTS)</h1>
+        <div class="meta-info">
+          <span class="author"><i class="fas fa-user-edit"></i> Tim MathAlpha &bull; Paket Tryout TIU Part 5 (HOTS Lanjutan)</span>
+          <span class="last-update"><i class="fas fa-stopwatch"></i> Durasi: 30 Menit &bull; Passing Grade: 80</span>
+        </div>
+      </header>
+
+      <div class="tryout-bar">
+        <div class="tryout-timer-box" id="tryoutTimerBox">
+          <i class="fas fa-clock"></i>
+          <span>Sisa Waktu: <span id="tryoutTimer">30:00</span></span>
+        </div>
+        <div class="tryout-progress" id="tryoutProgress">Terjawab: 0 / 35</div>
+        <div class="tryout-actions">
+          <button type="button" class="tryout-btn tryout-btn-primary" id="tryoutFinishBtn"><i class="fas fa-check-circle"></i> Selesai &amp; Lihat Jawaban</button>
+          <button type="button" class="tryout-btn tryout-btn-outline" id="tryoutRetryBtn" style="display:none;"><i class="fas fa-rotate-right"></i> Ulangi Tryout</button>
+        </div>
+      </div>
+
+      <div class="tryout-result-card" id="tryoutResult"></div>
+      <div class="tryout-nav-grid" id="tryoutNavGrid" aria-label="Navigasi Nomor Soal"></div>
+
+      <div class="quiz-container tryout-mode" id="tryoutQuiz">
+        <!-- Soal 1 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 1:</h3>
+          <p>Perhatikan empat premis berikut ini:</p>
+        <ol>
+          <li>Semua analis data yang menguasai Python memiliki sertifikasi statistika.</li>
+          <li>Sebagian pegawai Direktorat Perencanaan adalah analis data yang menguasai Python.</li>
+          <li>Tidak ada pemilik sertifikasi statistika yang gagal dalam audit proyek tahunan.</li>
+          <li>Setiap pegawai yang lulus audit proyek tahunan berhak menerima tunjangan kinerja penuh.</li>
+        </ol>
+        <p>Berdasarkan keempat premis di atas, kesimpulan yang <strong>pasti benar</strong> adalah...</p>
+          <div class="pilihan">
+            <p>A. Semua pegawai Direktorat Perencanaan berhak menerima tunjangan kinerja penuh.</p>
+            <p>B. Sebagian pegawai Direktorat Perencanaan berhak menerima tunjangan kinerja penuh.</p>
+            <p>C. Semua pemilik sertifikasi statistika adalah pegawai Direktorat Perencanaan.</p>
+            <p>D. Sebagian analis data yang gagal audit proyek tahunan menguasai Python.</p>
+            <p>E. Tidak ada pegawai Direktorat Perencanaan yang gagal dalam audit proyek tahunan.</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: B. Sebagian pegawai Direktorat Perencanaan berhak menerima tunjangan kinerja penuh.</b><br /><br /><strong>Pembahasan:</strong><br /><ul>
+          <li>Dari Premis (2) dan (1): Sebagian pegawai Direktorat Perencanaan adalah analis data yang menguasai Python, sehingga <b>sebagian pegawai Direktorat Perencanaan memiliki sertifikasi statistika</b>.</li>
+          <li>Dari Premis (3): Tidak ada pemilik sertifikasi statistika yang gagal audit proyek tahunan &equiv; <b>Semua pemilik sertifikasi statistika lulus audit proyek tahunan</b>.</li>
+          <li>Dari Premis (4): Setiap yang lulus audit proyek tahunan berhak menerima tunjangan kinerja penuh.</li>
+          <li>Rantai silogisme eksistensial: Sebagian pegawai Direktorat Perencanaan &rarr; bersertifikat statistika &rarr; lulus audit proyek tahunan &rarr; <b>berhak menerima tunjangan kinerja penuh</b>.</li>
+        </ul>
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Jika terdapat premis berkuantor partikular (<i>sebagian</i>), kesimpulan sahnya tidak boleh memakai kuantor universal (<i>semua/tidak ada</i>).</li><li>Ubah kalimat negatif &ldquo;Tidak ada A yang gagal B&rdquo; menjadi bentuk positif &ldquo;Semua A lulus B&rdquo; agar rantai implikasi terlihat jelas.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 2 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 2:</h3>
+          <p>Diketahui premis-premis berikut:</p>
+        <ul>
+          <li>P1: Jika proyek infrastruktur selesai tepat waktu, maka anggaran daerah tidak mengalami defisit atau audit BPK memberikan opini WTP.</li>
+          <li>P2: Audit BPK tidak memberikan opini WTP.</li>
+          <li>P3: Anggaran daerah mengalami defisit jika dan hanya jika pendapatan asli daerah (PAD) tidak mencapai target.</li>
+          <li>P4: PAD tidak mencapai target.</li>
+        </ul>
+        <p>Kesimpulan yang sah dari premis-premis di atas adalah...</p>
+          <div class="pilihan">
+            <p>A. Proyek infrastruktur selesai tepat waktu.</p>
+            <p>B. Anggaran daerah tidak mengalami defisit.</p>
+            <p>C. Proyek infrastruktur tidak selesai tepat waktu.</p>
+            <p>D. Audit BPK memberikan opini WTP jika PAD mencapai target.</p>
+            <p>E. PAD mencapai target namun proyek tidak selesai tepat waktu.</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: C. Proyek infrastruktur tidak selesai tepat waktu.</b><br /><br /><strong>Pembahasan:</strong><br />Misalkan:<br />
+        \(p\): Proyek infrastruktur selesai tepat waktu.<br />
+        \(q\): Anggaran daerah mengalami defisit.<br />
+        \(r\): Audit BPK memberikan opini WTP.<br />
+        \(s\): PAD tidak mencapai target.<br /><br />
+        Bentuk logika:<br />
+        1. P4 menyatakan \(s\) benar. Karena P3 adalah biimplikasi \(q \iff s\), maka \(q\) juga benar (anggaran daerah mengalami defisit).<br />
+        2. P2 menyatakan \(\neg r\) benar. Gabungan \(q \land \neg r\) ekuivalen dengan \(\neg(\neg q \lor r)\) (Hukum De Morgan).<br />
+        3. P1 berbentuk \(p \to (\neg q \lor r)\). Dengan <b>Modus Tollens</b> terhadap \(\neg(\neg q \lor r)\), disimpulkan \(\neg p\) benar.<br />
+        Jadi, <b>proyek infrastruktur tidak selesai tepat waktu</b>.
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Kenali Hukum De Morgan: ingkaran dari \((\neg q \lor r)\) adalah \((q \land \neg r)\).</li><li>Kerjakan dari premis fakta tunggal (P2 dan P4) lalu tarik mundur ke implikasi utama (P1).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 3 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 3:</h3>
+          <p>Perhatikan pernyataan majemuk berikut:</p>
+        <p><em>&ldquo;Semua peserta seleksi CPNS yang lolos ambang batas SKD wajib mengikuti tes SKB dan tidak memiliki catatan pelanggaran disiplin.&rdquo;</em></p>
+        <p>Negasi (ingkaran) yang paling tepat dari pernyataan tersebut adalah...</p>
+          <div class="pilihan">
+            <p>A. Semua peserta seleksi CPNS yang lolos ambang batas SKD tidak wajib mengikuti tes SKB atau memiliki catatan pelanggaran disiplin.</p>
+            <p>B. Ada peserta seleksi CPNS yang tidak lolos ambang batas SKD, tetapi mengikuti tes SKB dan tidak memiliki catatan pelanggaran disiplin.</p>
+            <p>C. Ada peserta seleksi CPNS yang lolos ambang batas SKD, tetapi tidak mengikuti tes SKB atau memiliki catatan pelanggaran disiplin.</p>
+            <p>D. Tidak ada peserta seleksi CPNS yang lolos ambang batas SKD yang mengikuti tes SKB dan bebas pelanggaran disiplin.</p>
+            <p>E. Sebagian peserta seleksi CPNS yang lolos ambang batas SKD tidak mengikuti tes SKB dan memiliki catatan pelanggaran disiplin.</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: C. Ada peserta seleksi CPNS yang lolos ambang batas SKD, tetapi tidak mengikuti tes SKB atau memiliki catatan pelanggaran disiplin.</b><br /><br /><strong>Pembahasan:</strong><br />Bentuk logika pernyataan awal adalah:<br />
+        \(\forall x, \big(L(x) \to (S(x) \land \neg P(x))\big)\)<br />
+        Ingat bahwa negasi dari \(\forall x, (A \to B)\) adalah \(\exists x, (A \land \neg B)\).<br />
+        Dengan \(A = L(x)\) dan \(B = S(x) \land \neg P(x)\), diperoleh:<br />
+        \(\neg B = \neg(S(x) \land \neg P(x)) \equiv \neg S(x) \lor P(x)\).<br />
+        Maka negasinya adalah \(\exists x, \big(L(x) \land (\neg S(x) \lor P(x))\big)\):<br />
+        <b>&ldquo;Ada peserta seleksi CPNS yang lolos ambang batas SKD, tetapi tidak mengikuti tes SKB atau memiliki catatan pelanggaran disiplin.&rdquo;</b>
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Negasi dari &ldquo;Semua A adalah B&rdquo; adalah &ldquo;Ada A yang bukan B&rdquo; (syarat depan A tetap, belakangnya diingkarkan).</li><li>Ingkaran dari kata hubung &ldquo;dan&rdquo; adalah &ldquo;atau&rdquo;, sedangkan negasi &ldquo;tidak memiliki&rdquo; adalah &ldquo;memiliki&rdquo;.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 4 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 4:</h3>
+          <p>Enam tim riset (P, Q, R, S, T, dan U) akan mempresentasikan hasil kajiannya secara berurutan pada sesi 1 hingga sesi 6 dengan ketentuan berikut:</p>
+        <ul>
+          <li>Tim R harus tampil tepat sebelum tim T.</li>
+          <li>Tim Q tidak boleh tampil pada sesi 1 maupun sesi 6.</li>
+          <li>Ada tepat satu tim yang tampil di antara tim P dan tim U, dengan P tampil lebih dulu daripada U.</li>
+          <li>Tim S tampil lebih akhir daripada tim P, tetapi lebih awal daripada tim R.</li>
+          <li>Tim Q tampil tepat setelah tim U atau tepat sebelum tim P.</li>
+        </ul>
+        <p>Berdasarkan informasi tersebut, tim yang tampil pada <strong>sesi ke-2 dan sesi ke-5</strong> berturut-turut adalah...</p>
+          <div class="pilihan">
+            <p>A. Q dan R</p>
+            <p>B. S dan R</p>
+            <p>C. S dan T</p>
+            <p>D. U dan R</p>
+            <p>E. Q dan T</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: B. S dan R</b><br /><br /><strong>Pembahasan:</strong><br />Mari uji kemungkinan posisi \((P, U)\) yang berjarak 2 (\(U = P + 2\)):<br />
+        1. <b>Jika \(P=2, U=4\):</b> Syarat (5) mengharuskan \(Q=5\) atau \(Q=1\). Karena \(Q \neq 1\), maka \(Q=5\). Tersisa sesi 1, 3, 6 untuk S, R, T. Syarat (4) \(P &lt; S &lt; R\) dan \(T = R+1\) tidak mungkin terpenuhi di {1, 3, 6} karena R dan T harus berurutan.<br />
+        2. <b>Jika \(P=3, U=5\):</b> Syarat (5) mengharuskan \(Q=6\) (ditolak) atau \(Q=2\). Tersisa sesi 1, 4, 6 untuk S, R, T. Syarat \(P(3) &lt; S &lt; R\) memaksa \(S, R, T\) berada di {4, 6}, mustahil untuk 3 tim.<br />
+        3. <b>Jika \(P=4, U=6\):</b> Syarat \(P(4) &lt; S &lt; R &lt; T\) membutuhkan minimal 3 sesi setelah sesi 4 (sesi 5, 6, 7), mustahil.<br />
+        4. <b>Jika \(P=1, U=3\):</b> Syarat (5) mengharuskan \(Q=4\) (karena \(P-1=0\) tidak ada). Tersisa sesi 2, 5, 6 untuk S, R, T. Karena R dan T berurutan (\(T=R+1\)), maka \((R, T) = (5, 6)\) dan \(S = 2\) (memenuhi \(P(1) &lt; S(2) &lt; R(5)\)).<br />
+        Urutan tunggal yang sah: <b>1:P, 2:S, 3:U, 4:Q, 5:R, 6:T</b>.<br />
+        Jadi sesi ke-2 dan ke-5 adalah <b>S dan R</b>.
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Mulai dari blok paling kaku: jarak tetap \((P, \_, U)\) hanya punya 4 posisi awal (1-3, 2-4, 3-5, 4-6).</li><li>Gunakan blok berurutan \((R, T)\) untuk mengeliminasi posisi yang tidak menyisakan dua kursi bersebelahan.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 5 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 5:</h3>
+          <p>Enam pegawai (A, B, C, D, E, dan F) ditempatkan ke dalam tiga divisi: <strong>Keuangan</strong>, <strong>Operasi</strong>, dan <strong>Logistik</strong>. Setiap divisi diisi tepat oleh 2 pegawai dengan aturan:</p>
+        <ul>
+          <li>A dan B tidak boleh berada di divisi yang sama.</li>
+          <li>Jika C ditempatkan di Logistik, maka D ditempatkan di Keuangan.</li>
+          <li>E harus ditempatkan di Operasi bersama F atau bersama A.</li>
+          <li>B tidak boleh ditempatkan di Logistik.</li>
+          <li>F berada di divisi yang sama dengan D, kecuali jika E bersama F (maka F tidak bersama D).</li>
+        </ul>
+        <p>Apabila <strong>C ditempatkan di Logistik</strong>, pernyataan berikut yang <strong>pasti benar</strong> adalah...</p>
+          <div class="pilihan">
+            <p>A. A ditempatkan di Operasi bersama E.</p>
+            <p>B. B ditempatkan di Keuangan bersama D.</p>
+            <p>C. F ditempatkan di Logistik bersama C.</p>
+            <p>D. D ditempatkan di Operasi bersama E.</p>
+            <p>E. B ditempatkan di Operasi bersama A.</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: B. B ditempatkan di Keuangan bersama D.</b><br /><br /><strong>Pembahasan:</strong><br />Analisis jika <b>C di Logistik</b>:<br />
+        1. Dari aturan (2): Karena C di Logistik, maka <b>D di Keuangan</b>.<br />
+        2. Dari aturan (3): E di Operasi bersama F atau A.<br />
+        &bull; <i>Cabang 1 (E bersama A di Operasi):</i> Operasi = (E, A). Karena E tidak bersama F, aturan (5) mewajibkan F bersama D di Keuangan &rarr; Keuangan = (D, F). Akibatnya B terpaksa masuk Logistik, padahal aturan (4) melarang B di Logistik. <b>Kontradiksi!</b><br />
+        &bull; <i>Cabang 2 (E bersama F di Operasi):</i> Operasi = (E, F). Tersisa 1 kursi di Keuangan (bersama D) dan 1 kursi di Logistik (bersama C). Karena B dilarang di Logistik, maka <b>B wajib di Keuangan bersama D</b>, dan A di Logistik bersama C.<br />
+        Jadi penempatan tunggal yang sah: Keuangan (B, D), Operasi (E, F), Logistik (A, C). Pernyataan yang pasti benar adalah <b>B ditempatkan di Keuangan bersama D</b>.
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Uji dua cabang dari syarat disjungtif (&ldquo;E bersama F atau E bersama A&rdquo;) untuk menggugurkan cabang yang melanggar aturan lain.</li><li>Perhatikan kapasitas ketat (tepat 2 orang per divisi) sebagai kunci eliminasi.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 6 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 6:</h3>
+          <p>Nilai dari \(\left(62{,}5\% \times 1.440 - \dfrac{7}{12} \times 720\right) \div \left(1{,}25 \times 48 - 2^3 \times 4{,}5\right)\) adalah...</p>
+          <div class="pilihan">
+            <p>A. 15</p>
+            <p>B. 18</p>
+            <p>C. 20</p>
+            <p>D. 24</p>
+            <p>E. 25</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: C. 20</b><br /><br /><strong>Pembahasan:</strong><br />Ubah persentase dan desimal ke pecahan sederhana:<br />
+        &bull; \(62{,}5\% = \dfrac{5}{8}\), sehingga \(\dfrac{5}{8} \times 1.440 = 5 \times 180 = 900\).<br />
+        &bull; \(\dfrac{7}{12} \times 720 = 7 \times 60 = 420\).<br />
+        Pembilang \(= 900 - 420 = 480\).<br /><br />
+        Hitung penyebut:<br />
+        &bull; \(1{,}25 \times 48 = \dfrac{5}{4} \times 48 = 60\).<br />
+        &bull; \(2^3 \times 4{,}5 = 8 \times 4{,}5 = 36\).<br />
+        Penyebut \(= 60 - 36 = 24\).<br /><br />
+        Hasil akhir \(= \dfrac{480}{24} = 20\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Hafalkan konversi cepat: \(62{,}5\% = \frac{5}{8}\) dan \(1{,}25 = \frac{5}{4}\).</li><li>Sederhanakan masing-masing kurung sebelum membagi.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 7 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 7:</h3>
+          <p>Hasil dari \(\dfrac{4.985^2 - 3.015^2}{1.970} - \dfrac{1.250 \times 48}{150}\) adalah...</p>
+          <div class="pilihan">
+            <p>A. 7.200</p>
+            <p>B. 7.400</p>
+            <p>C. 7.600</p>
+            <p>D. 7.800</p>
+            <p>E. 8.000</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: C. 7.600</b><br /><br /><strong>Pembahasan:</strong><br />Gunakan identitas selisih kuadrat \(a^2 - b^2 = (a + b)(a - b)\):<br />
+        &bull; \(4.985 - 3.015 = 1.970\) (sama persis dengan penyebut!).<br />
+        &bull; \(4.985 + 3.015 = 8.000\).<br />
+        Maka \(\dfrac{4.985^2 - 3.015^2}{1.970} = \dfrac{8.000 \times 1.970}{1.970} = 8.000\).<br /><br />
+        Suku kedua:<br />
+        \(\dfrac{1.250 \times 48}{150} = \dfrac{125 \times 48}{15} = 125 \times \dfrac{16}{5} = 25 \times 16 = 400\).<br /><br />
+        Jadi hasil akhir \(= 8.000 - 400 = 7.600\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Jangan mengkuadratkan bilangan ribuan! Cek selisihnya: \(4.985 - 3.015 = 1.970\) langsung mencoret penyebut.</li><li>Sederhanakan pecahan \(48/150\) dengan membagi 30 terlebih dahulu atau bagi 15.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 8 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 8:</h3>
+          <p>Nilai dari \(125 \times 64 \times 0{,}375 \div 75 + 24\% \times 3.500\) adalah...</p>
+          <div class="pilihan">
+            <p>A. 840</p>
+            <p>B. 860</p>
+            <p>C. 880</p>
+            <p>D. 920</p>
+            <p>E. 960</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: C. 880</b><br /><br /><strong>Pembahasan:</strong><br />Kerjakan perkalian dan pembagian setara dari kiri dengan mengubah \(0{,}375 = \dfrac{3}{8}\):<br />
+        &bull; \(125 \times 64 \times \dfrac{3}{8} \div 75 = \dfrac{125 \times 8 \times 3}{75} = \dfrac{1.000 \times 3}{75} = \dfrac{3.000}{75} = 40\).<br /><br />
+        Hitung suku penjumlahan:<br />
+        &bull; \(24\% \times 3.500 = 24 \times 35 = 12 \times 70 = 840\).<br /><br />
+        Hasil akhir \(= 40 + 840 = 880\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Ubah \(0{,}375\) menjadi \(\frac{3}{8}\) agar langsung mencoret angka \(64\).</li><li>Trik perkalian \(24 \times 35\): bagi dua pada 24 dan kali dua pada 35 menjadi \(12 \times 70 = 840\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 9 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 9:</h3>
+          <p>Nilai dari \(\left(6\dfrac{2}{3}\% \times 1.350 + 18{,}75\% \times 960\right) \div \left(\dfrac{7}{12} + \dfrac{5}{8} - \dfrac{11}{24}\right)\) adalah...</p>
+          <div class="pilihan">
+            <p>A. 270</p>
+            <p>B. 320</p>
+            <p>C. 360</p>
+            <p>D. 405</p>
+            <p>E. 450</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: C. 360</b><br /><br /><strong>Pembahasan:</strong><br />Konversi persentase khusus:<br />
+        &bull; \(6\dfrac{2}{3}\% = \dfrac{20}{300} = \dfrac{1}{15}\), maka \(\dfrac{1}{15} \times 1.350 = 90\).<br />
+        &bull; \(18{,}75\% = \dfrac{3}{16}\), maka \(\dfrac{3}{16} \times 960 = 3 \times 60 = 180\).<br />
+        Pembilang \(= 90 + 180 = 270\).<br /><br />
+        Hitung penyebut (samakan ke penyebut 24):<br />
+        \(\dfrac{14}{24} + \dfrac{15}{24} - \dfrac{11}{24} = \dfrac{18}{24} = \dfrac{3}{4}\).<br /><br />
+        Hasil akhir \(= 270 \div \dfrac{3}{4} = 270 \times \dfrac{4}{3} = 90 \times 4 = 360\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Ingat pasangan pecahan penting: \(6\frac{2}{3}\% = \frac{1}{15}\) dan \(18{,}75\% = \frac{3}{16}\).</li><li>Membagi dengan \(\frac{3}{4}\) sama dengan mengalikan dengan \(\frac{4}{3}\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 10 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 10:</h3>
+          <p>Manakah nilai yang <strong>paling mendekati</strong> hasil operasi berikut?</p>
+        <p style="text-align:center; font-size:1.08rem;">\(\dfrac{49{,}8\% \times 7.992 - 24{,}9\% \times 3.208}{15{,}98}\)</p>
+          <div class="pilihan">
+            <p>A. 184</p>
+            <p>B. 199</p>
+            <p>C. 214</p>
+            <p>D. 228</p>
+            <p>E. 242</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: B. 199</b><br /><br /><strong>Pembahasan:</strong><br />Gunakan <b>pendekatan kelipatan rapi</b>:<br />
+        &bull; \(49{,}8\% \approx 50\% = \dfrac{1}{2}\) dan \(7.992 \approx 8.000 \implies \dfrac{1}{2} \times 8.000 = 4.000\).<br />
+        &bull; \(24{,}9\% \approx 25\% = \dfrac{1}{4}\) dan \(3.208 \approx 3.200 \implies \dfrac{1}{4} \times 3.200 = 800\).<br />
+        &bull; \(15{,}98 \approx 16\).<br /><br />
+        Estimasi: \(\dfrac{4.000 - 800}{16} = \dfrac{3.200}{16} = 200\).<br />
+        Karena pembilang aslinya sedikit lebih kecil dari \(3.200\) (\(3.980{,}016 - 798{,}792 = 3.181{,}224\)), hasil eksaknya berada tepat di bawah \(200\) (yakni \(\approx 199{,}08\)), sehingga yang paling mendekati adalah <b>199</b>.
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Bulatkan bilangan ke kelipatan 16 atau 100 terdekat (\(49{,}8\% \to 50\%\), \(15{,}98 \to 16\)) untuk menghemat waktu.</li><li>Cek arah pembulatan jika opsi berdekatan dengan hasil taksiran.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 11 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 11:</h3>
+          <p>Perhatikan barisan bilangan berikut:</p>
+        <p style="font-size:1.1rem; font-weight:700; letter-spacing:0.5px;">7, &nbsp;13, &nbsp;25, &nbsp;45, &nbsp;75, &nbsp;117, &nbsp;..., &nbsp;...</p>
+        <p>Dua bilangan yang tepat untuk melengkapi barisan tersebut adalah...</p>
+          <div class="pilihan">
+            <p>A. 169 dan 235</p>
+            <p>B. 171 dan 241</p>
+            <p>C. 173 dan 245</p>
+            <p>D. 175 dan 249</p>
+            <p>E. 179 dan 253</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: C. 173 dan 245</b><br /><br /><strong>Pembahasan:</strong><br />Analisis selisih bertingkat:<br />
+        &bull; Suku: \(7, \; 13, \; 25, \; 45, \; 75, \; 117\)<br />
+        &bull; Beda tingkat-1 (\(\Delta_1\)): \(+6, \; +12, \; +20, \; +30, \; +42\)<br />
+        &bull; Beda tingkat-2 (\(\Delta_2\)): \(+6, \; +8, \; +10, \; +12\)<br /><br />
+        Terlihat \(\Delta_2\) selalu bertambah \(2\), sehingga dua beda tingkat-2 berikutnya adalah \(+14\) dan \(+16\):<br />
+        &bull; Beda tingkat-1 berikutnya: \(42 + 14 = +56 \implies 117 + 56 = 173\).<br />
+        &bull; Beda tingkat-1 selanjutnya: \(56 + 16 = +72 \implies 173 + 72 = 245\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Jika beda tingkat-1 belum konstan, selalu turun ke beda tingkat-2 (\(\Delta_2\)).</li><li>Perhatikan juga bahwa \(\Delta_1\) merupakan perkalian berurutan: \(2\times 3, 3\times 4, 4\times 5, 5\times 6, 6\times 7, 7\times 8, 8\times 9\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 12 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 12:</h3>
+          <p>Tentukan dua suku berikutnya dari deret berikut:</p>
+        <p style="font-size:1.1rem; font-weight:700; letter-spacing:0.5px;">4, &nbsp;9, &nbsp;11, &nbsp;18, &nbsp;25, &nbsp;36, &nbsp;46, &nbsp;72, &nbsp;..., &nbsp;...</p>
+          <div class="pilihan">
+            <p>A. 72 dan 144</p>
+            <p>B. 74 dan 108</p>
+            <p>C. 74 dan 144</p>
+            <p>D. 76 dan 144</p>
+            <p>E. 78 dan 126</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: C. 74 dan 144</b><br /><br /><strong>Pembahasan:</strong><br />Gunakan pola <b>2-larik</b> (berselang-seling):<br />
+        &bull; <b>Larik ganjil</b> (suku ke-1, 3, 5, 7, 9): \(4, \; 11, \; 25, \; 46, \; \dots\)<br />
+        &nbsp;&nbsp;Selisihnya: \(+7, \; +14, \; +21\) (kelipatan 7). Beda berikutnya \(+28 \implies 46 + 28 = 74\).<br />
+        &bull; <b>Larik genap</b> (suku ke-2, 4, 6, 8, 10): \(9, \; 18, \; 36, \; 72, \; \dots\)<br />
+        &nbsp;&nbsp;Rasionya \(\times 2\) konstan. Suku berikutnya \(72 \times 2 = 144\).<br />
+        Jadi dua suku berikutnya adalah <b>74 dan 144</b>.
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Deret yang naik turun atau melompat tidak beraturan hampir selalu menggunakan pola 2-larik atau 3-larik.</li><li>Cek kelipatan \(\times 2\) pada posisi genap (\(9, 18, 36, 72\)) terlebih dahulu untuk menghemat waktu.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 13 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 13:</h3>
+          <p>Perhatikan pola bilangan dalam tabel berikut:</p>
+        <table class="suku-table">
+          <tr><th>\(x\)</th><th>\(y\)</th><th>Hasil</th></tr>
+          <tr><td>2</td><td>5</td><td>13</td></tr>
+          <tr><td>3</td><td>9</td><td>36</td></tr>
+          <tr><td>4</td><td>11</td><td>75</td></tr>
+          <tr><td>5</td><td>18</td><td>?</td></tr>
+        </table>
+        <p>Nilai pengganti tanda <strong>?</strong> yang tepat adalah...</p>
+          <div class="pilihan">
+            <p>A. 123</p>
+            <p>B. 138</p>
+            <p>C. 143</p>
+            <p>D. 148</p>
+            <p>E. 163</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: C. 143</b><br /><br /><strong>Pembahasan:</strong><br />Hubungan tiap baris pada tabel adalah \(\text{Hasil} = x^3 + y\):<br />
+        &bull; Baris 1: \(2^3 + 5 = 8 + 5 = 13\)<br />
+        &bull; Baris 2: \(3^3 + 9 = 27 + 9 = 36\)<br />
+        &bull; Baris 3: \(4^3 + 11 = 64 + 11 = 75\)<br />
+        Maka untuk Baris 4:<br />
+        \(5^3 + 18 = 125 + 18 = 143\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Jika hasil membesar sangat cepat (\(13 \to 36 \to 75\)), langsung uji pangkat tiga (\(x^3\)) atau pangkat dua (\(x^2\)).</li><li>Selalu verifikasi rumus pada minimal 3 baris yang sudah diketahui.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 14 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 14:</h3>
+          <p>Tabel berikut menunjukkan beberapa suku dari suatu barisan aritmatika:</p>
+        <table class="suku-table">
+          <tr><th>Suku ke-\(n\)</th><th>Nilai (\(U_n\))</th></tr>
+          <tr><td>\(U_4\)</td><td>31</td></tr>
+          <tr><td>\(U_{11}\)</td><td>80</td></tr>
+          <tr><td>\(U_{18}\)</td><td>?</td></tr>
+        </table>
+        <p>Nilai pengganti tanda <strong>?</strong> pada tabel tersebut adalah...</p>
+          <div class="pilihan">
+            <p>A. 122</p>
+            <p>B. 126</p>
+            <p>C. 129</p>
+            <p>D. 133</p>
+            <p>E. 136</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: C. 129</b><br /><br /><strong>Pembahasan:</strong><br />Hitung beda barisan aritmatika dengan rumus \(b = \dfrac{U_m - U_n}{m - n}\):<br />
+        \(b = \dfrac{U_{11} - U_4}{11 - 4} = \dfrac{80 - 31}{7} = \dfrac{49}{7} = 7\).<br /><br />
+        <b>2x Cek Beda:</b><br />
+        1. Cek maju dari \(U_4\): \(U_{11} = U_4 + (11-4)b = 31 + 7(7) = 31 + 49 = 80\) (cocok).<br />
+        2. Cek dari suku pertama: \(U_1 = U_4 - 3b = 31 - 21 = 10\), maka \(U_{11} = 10 + 10(7) = 80\) (cocok).<br /><br />
+        Hitung \(U_{18}\):<br />
+        \(U_{18} = U_{11} + (18 - 11)b = 80 + 7(7) = 80 + 49 = 129\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Gunakan \(b = \frac{U_m - U_n}{m - n}\) tanpa perlu mencari \(a\) (\(U_1\)) jika jarak indeksnya simetris.</li><li>Perhatikan indeks \(4, 11, 18\) membentuk selisih sama (\(+7\)), sehingga \(U_{11}\) adalah rata-rata dari \(U_4\) dan \(U_{18}\) (\(80 \times 2 - 31 = 129\)).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 15 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 15:</h3>
+          <p>Tabel berikut menampilkan tiga suku dari suatu barisan aritmatika menurun:</p>
+        <table class="suku-table">
+          <tr><th>Suku ke-\(n\)</th><th>Nilai (\(U_n\))</th></tr>
+          <tr><td>\(U_5\)</td><td>148</td></tr>
+          <tr><td>\(U_{14}\)</td><td>76</td></tr>
+          <tr><td>\(U_{21}\)</td><td>?</td></tr>
+        </table>
+        <p>Nilai pengganti tanda <strong>?</strong> pada tabel tersebut adalah...</p>
+          <div class="pilihan">
+            <p>A. 12</p>
+            <p>B. 16</p>
+            <p>C. 20</p>
+            <p>D. 24</p>
+            <p>E. 28</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: C. 20</b><br /><br /><strong>Pembahasan:</strong><br />Hitung beda barisan dengan rumus \(b = \dfrac{U_m - U_n}{m - n}\):<br />
+        \(b = \dfrac{U_{14} - U_5}{14 - 5} = \dfrac{76 - 148}{9} = \dfrac{-72}{9} = -8\).<br /><br />
+        <b>2x Cek Beda:</b><br />
+        1. Cek dari \(U_5\): \(U_{14} = U_5 + 9b = 148 + 9(-8) = 148 - 72 = 76\) (cocok).<br />
+        2. Cek dari \(U_1\): \(U_1 = U_5 - 4b = 148 - 4(-8) = 180\), lalu \(U_{14} = 180 + 13(-8) = 180 - 104 = 76\) (cocok).<br /><br />
+        Hitung \(U_{21}\):<br />
+        \(U_{21} = U_{14} + (21 - 14)b = 76 + 7(-8) = 76 - 56 = 20\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Hati-hati tanda negatif pada barisan menurun: \(U_m - U_n\) bernilai negatif jika \(m &gt; n\).</li><li>Selalu lakukan 2x cek beda sebelum menghitung suku yang ditanyakan.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 16 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 16:</h3>
+          <p>Sebuah toko elektronik membeli sebuah laptop dengan harga modal Rp8.000.000. Harga jual awal (banderol) dinaikkan 25% dari modal, kemudian pada masa promo diberikan diskon bertingkat 10% dan 10%.</p>
+        <table class="pq-table">
+          <tr><th>\(P\)</th><th>\(Q\)</th></tr>
+          <tr><td>Persentase keuntungan bersih toko terhadap modal</td><td>\(2\%\)</td></tr>
+        </table>
+        <p>Manakah hubungan yang benar antara kuantitas \(P\) dan \(Q\) berdasarkan informasi di atas?</p>
+          <div class="pilihan">
+            <p>A. \(P > Q\)</p>
+            <p>B. \(Q > P\)</p>
+            <p>C. \(P = Q\)</p>
+            <p>D. \(P = 2Q\)</p>
+            <p>E. Informasi yang diberikan tidak cukup untuk memutuskan salah satu pilihan di atas</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: B. \(Q > P\)</b><br /><br /><strong>Pembahasan:</strong><br />Hitung harga jual akhir:<br />
+        &bull; Harga banderol \(= 125\% \times 8.000.000 = \text{Rp}10.000.000\).<br />
+        &bull; Setelah diskon 10% lalu 10%: \(10.000.000 \times 0{,}9 \times 0{,}9 = \text{Rp}8.100.000\).<br />
+        &bull; Keuntungan bersih \(= 8.100.000 - 8.000.000 = \text{Rp}100.000\).<br />
+        &bull; \(P = \dfrac{100.000}{8.000.000} \times 100\% = 1{,}25\%\).<br /><br />
+        Karena \(P = 1{,}25\%\) dan \(Q = 2\%\), maka <b>\(Q > P\)</b>.
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Diskon bertingkat \(10\% + 10\%\) bukan \(20\%\), melainkan faktor pengali \(0{,}9 \times 0{,}9 = 0{,}81\) (diskon efektif \(19\%\)).</li><li>Bandingkan langsung dalam bentuk faktor pengali: \(1{,}25 \times 0{,}81 = 1{,}0125 \implies\) untung \(1{,}25\%\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 17 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 17:</h3>
+          <p>Dari 6 kandidat pria dan 4 kandidat wanita akan dibentuk tim satuan tugas beranggotakan 4 orang yang terdiri dari <strong>minimal 2 wanita</strong>.</p>
+        <table class="pq-table">
+          <tr><th>\(P\)</th><th>\(Q\)</th></tr>
+          <tr><td>Banyak cara membentuk tim tersebut</td><td>\(115\)</td></tr>
+        </table>
+        <p>Manakah hubungan yang benar antara kuantitas \(P\) dan \(Q\)?</p>
+          <div class="pilihan">
+            <p>A. \(P > Q\)</p>
+            <p>B. \(Q > P\)</p>
+            <p>C. \(P = Q\)</p>
+            <p>D. \(P = Q + 10\)</p>
+            <p>E. Informasi yang diberikan tidak cukup untuk memutuskan salah satu pilihan di atas</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: C. \(P = Q\)</b><br /><br /><strong>Pembahasan:</strong><br />Syarat minimal 2 wanita untuk tim beranggotakan 4 orang terbagi menjadi 3 kasus:<br />
+        1. <b>2 Wanita, 2 Pria:</b> \(\binom{4}{2} \times \binom{6}{2} = 6 \times 15 = 90\).<br />
+        2. <b>3 Wanita, 1 Pria:</b> \(\binom{4}{3} \times \binom{6}{1} = 4 \times 6 = 24\).<br />
+        3. <b>4 Wanita, 0 Pria:</b> \(\binom{4}{4} \times \binom{6}{0} = 1 \times 1 = 1\).<br /><br />
+        Total cara \(P = 90 + 24 + 1 = 115\).<br />
+        Karena \(P = 115\) dan \(Q = 115\), maka <b>\(P = Q\)</b>.
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Gunakan aturan penjumlahan untuk kasus terpisah (2W+2P, 3W+1P, 4W+0P) dan perkalian di dalam tiap kasus.</li><li>Cek komplemen juga bisa: \(\binom{10}{4} - \binom{6}{4} - \binom{4}{1}\binom{6}{3} = 210 - 15 - 80 = 115\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 18 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 18:</h3>
+          <p>Sebuah tabung pejal memiliki volume awal \(V\). Jari-jari alas tabung tersebut diperpanjang \(20\%\) dan tingginya diperpendek \(25\%\).</p>
+        <table class="pq-table">
+          <tr><th>\(P\)</th><th>\(Q\)</th></tr>
+          <tr><td>Volume tabung setelah diubah</td><td>\(1{,}05\,V\)</td></tr>
+        </table>
+        <p>Manakah hubungan yang benar antara kuantitas \(P\) dan \(Q\)?</p>
+          <div class="pilihan">
+            <p>A. \(P > Q\)</p>
+            <p>B. \(Q > P\)</p>
+            <p>C. \(P = Q\)</p>
+            <p>D. \(P = 0{,}95\,Q\)</p>
+            <p>E. Informasi yang diberikan tidak cukup untuk memutuskan salah satu pilihan di atas</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: A. \(P > Q\)</b><br /><br /><strong>Pembahasan:</strong><br />Volume tabung awal \(V = \pi r^2 t\).<br />
+        Setelah diubah, \(r' = 1{,}2\,r\) dan \(t' = 0{,}75\,t\), sehingga:<br />
+        \(P = \pi (1{,}2\,r)^2 (0{,}75\,t) = (1{,}44 \times 0{,}75)\,\pi r^2 t = 1{,}08\,V\).<br /><br />
+        Karena \(P = 1{,}08\,V\) dan \(Q = 1{,}05\,V\) (dengan \(V > 0\)), maka <b>\(P > Q\)</b>.
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Jari-jari pada rumus volume tabung berpangkat dua (\(r^2\)), jadi kenaikan \(20\%\) menjadi faktor \(1{,}2^2 = 1{,}44\).</li><li>Kalikan faktor perubahan secara langsung tanpa perlu memisalkan angka \(r\) dan \(t\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 19 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 19:</h3>
+          <p>Larutan A berkadar garam \(15\%\) dicampur dengan larutan B berkadar garam \(35\%\) sehingga menghasilkan \(40\) liter larutan baru berkadar garam \(22\%\).</p>
+        <table class="pq-table">
+          <tr><th>\(P\)</th><th>\(Q\)</th></tr>
+          <tr><td>Selisih volume larutan A dan larutan B (liter)</td><td>\(10\) liter</td></tr>
+        </table>
+        <p>Manakah hubungan yang benar antara kuantitas \(P\) dan \(Q\)?</p>
+          <div class="pilihan">
+            <p>A. \(P > Q\)</p>
+            <p>B. \(Q > P\)</p>
+            <p>C. \(P = Q\)</p>
+            <p>D. \(P = Q - 2\)</p>
+            <p>E. Informasi yang diberikan tidak cukup untuk memutuskan salah satu pilihan di atas</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: A. \(P > Q\)</b><br /><br /><strong>Pembahasan:</strong><br />Misalkan volume larutan A adalah \(x\) liter, maka volume larutan B adalah \((40 - x)\) liter.<br />
+        Persamaan kadar garam:<br />
+        \(15\%x + 35\%(40 - x) = 22\%(40)\)<br />
+        \(15x + 1.400 - 35x = 880\)<br />
+        \(-20x = -520 \implies x = 26\) liter.<br />
+        Maka volume B \(= 40 - 26 = 14\) liter.<br />
+        Selisih volume \(P = |26 - 14| = 12\) liter.<br /><br />
+        Karena \(P = 12\) dan \(Q = 10\), maka <b>\(P > Q\)</b>.
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Trik cepat aligasi (perbandingan selisih kadar): \(A : B = (35 - 22) : (22 - 15) = 13 : 7\).</li><li>Total bagian \(= 13 + 7 = 20\) untuk 40 liter (1 bagian = 2 liter), sehingga selisihnya \((13 - 7) \times 2 = 12\) liter.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 20 -->
+        <div class="soal" data-answer="E">
+          <h3>Soal 20:</h3>
+          <p>Diketahui \(x\) dan \(y\) adalah bilangan real yang memenuhi persamaan \(x^2 - 5x + 6 = 0\) dan \(y^2 - 7y + 12 = 0\).</p>
+        <table class="pq-table">
+          <tr><th>\(P\)</th><th>\(Q\)</th></tr>
+          <tr><td>\(2x - y\)</td><td>\(y - x\)</td></tr>
+        </table>
+        <p>Manakah hubungan yang benar antara kuantitas \(P\) dan \(Q\)?</p>
+          <div class="pilihan">
+            <p>A. \(P > Q\)</p>
+            <p>B. \(Q > P\)</p>
+            <p>C. \(P = Q\)</p>
+            <p>D. \(P + Q = 3\)</p>
+            <p>E. Informasi yang diberikan tidak cukup untuk memutuskan salah satu pilihan di atas</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: E. Informasi yang diberikan tidak cukup untuk memutuskan salah satu pilihan di atas</b><br /><br /><strong>Pembahasan:</strong><br />Faktorkan kedua persamaan kuadrat:<br />
+        &bull; \((x - 2)(x - 3) = 0 \implies x = 2\) atau \(x = 3\).<br />
+        &bull; \((y - 3)(y - 4) = 0 \implies y = 3\) atau \(y = 4\).<br /><br />
+        Uji kombinasi nilai \((x, y)\):<br />
+        1. Jika \(x = 3\) dan \(y = 3\): \(P = 2(3) - 3 = 3\), sedangkan \(Q = 3 - 3 = 0 \implies P > Q\).<br />
+        2. Jika \(x = 2\) dan \(y = 4\): \(P = 2(2) - 4 = 0\), sedangkan \(Q = 4 - 2 = 2 \implies Q > P\).<br /><br />
+        Karena hubungan \(P\) dan \(Q\) bisa berbeda untuk pasangan nilai \((x, y)\) yang sah, maka <b>informasi yang diberikan tidak cukup untuk memutuskan salah satu pilihan</b>.
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Jika variabel berasal dari persamaan kuadrat tanpa syarat tambahan, selalu uji minimal dua kombinasi akar (ekstrem atas dan bawah).</li><li>Begitu ditemukan satu kasus \(P > Q\) dan satu kasus \(Q > P\), langsung pilih opsi tidak dapat ditentukan.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 21 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 21:</h3>
+          <p>Jika \(x\) dan \(y\) adalah bilangan bulat positif, berapakah nilai dari \(x^2 - y^2\)?</p>
+        <ol>
+          <li>\(x - y = 4\)</li>
+          <li>\(x^2 + y^2 = 40\)</li>
+        </ol>
+        <p>Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.</p>
+            <p>E. Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</b><br /><br /><strong>Pembahasan:</strong><br />Uji kecukupan tiap pernyataan:<br />
+        &bull; <b>Pernyataan (1) saja:</b> \(x - y = 4\) memiliki banyak pasangan bilangan bulat positif, misalnya \((5,1) \to 24\) atau \((6,2) \to 32\). <b>Tidak cukup.</b><br />
+        &bull; <b>Pernyataan (2) saja:</b> \(x^2 + y^2 = 40\) untuk bulat positif hanya dipenuhi oleh \(\{x, y\} = \{2, 6\}\). Namun urutannya belum pasti: jika \((6,2)\) hasilnya \(36 - 4 = 32\), sedangkan jika \((2,6)\) hasilnya \(4 - 36 = -32\). <b>Tidak cukup.</b><br />
+        &bull; <b>Gabungan (1) dan (2):</b> Karena \(x - y = 4 > 0\), maka \(x > y\), sehingga pasti \(x = 6\) dan \(y = 2\). Nilai \(x^2 - y^2 = 32\) tunggal. <b>Cukup bersama-sama.</b>
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Jangan terjebak pada \(x^2 + y^2 = 40\)! Meski pasangannya tunggal \(\{2, 6\}\), urutan \((x, y)\) menentukan tanda \(x^2 - y^2\).</li><li>Syarat tambahan \(x - y = 4\) mengunci \(x > y\) sehingga hasilnya unik.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 22 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 22:</h3>
+          <p>Apakah bilangan bulat positif \(n\) habis dibagi \(12\)?</p>
+        <ol>
+          <li>\(n^2\) habis dibagi \(36\).</li>
+          <li>\(n\) habis dibagi \(4\) dan \(6\).</li>
+        </ol>
+        <p>Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.</p>
+            <p>E. Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</b><br /><br /><strong>Pembahasan:</strong><br />Uji tiap pernyataan:<br />
+        &bull; <b>Pernyataan (1) saja:</b> \(n^2\) habis dibagi \(36 = 6^2\) hanya menjamin \(n\) habis dibagi \(6\). Jika \(n = 6\), \(6^2 = 36\) habis dibagi \(36\), tetapi \(6\) <b>tidak</b> habis dibagi \(12\). Jika \(n = 12\), habis dibagi \(12\). Jadi (1) <b>tidak cukup</b>.<br />
+        &bull; <b>Pernyataan (2) saja:</b> \(n\) habis dibagi \(4\) dan \(6\), maka \(n\) pasti habis dibagi \(\text{KPK}(4, 6) = 12\). Jadi (2) <b>SAJA cukup</b> (jawabannya pasti Ya).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Uji pernyataan (1) dengan contoh penyangkal kecil seperti \(n = 6\).</li><li>Jika \(n\) habis dibagi \(a\) dan \(b\), maka \(n\) pasti habis dibagi \(\text{KPK}(a, b)\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 23 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 23:</h3>
+          <p>Sebuah segitiga \(ABC\) siku-siku di \(B\). Berapakah luas segitiga \(ABC\)?</p>
+        <ol>
+          <li>Panjang sisi miring \(AC = 10\text{ cm}\) dan keliling segitiga \(ABC\) adalah \(24\text{ cm}\).</li>
+          <li>Panjang garis tinggi dari titik \(B\) ke sisi \(AC\) adalah \(4{,}8\text{ cm}\) dan panjang \(AC = 10\text{ cm}\).</li>
+        </ol>
+        <p>Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.</p>
+            <p>E. Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: D. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.</b><br /><br /><strong>Pembahasan:</strong><br />Uji tiap pernyataan:<br />
+        &bull; <b>Pernyataan (1) saja:</b> Misalkan \(AB = c\) dan \(BC = a\). Diketahui \(a + c + 10 = 24 \implies a + c = 14\), dan Pythagoras \(a^2 + c^2 = 10^2 = 100\).<br />
+        Gunakan \((a+c)^2 = a^2 + c^2 + 2ac \implies 196 = 100 + 2ac \implies 2ac = 96 \implies ac = 48\).<br />
+        Luas \(= \frac{1}{2}ac = 24\text{ cm}^2\). <b>Cukup!</b><br />
+        &bull; <b>Pernyataan (2) saja:</b> Sisi \(AC\) adalah alas jika garis tingginya ditarik dari \(B\) ke \(AC\). Maka Luas \(= \frac{1}{2} \times AC \times t = \frac{1}{2} \times 10 \times 4{,}8 = 24\text{ cm}^2\). <b>Cukup!</b><br />
+        Jadi pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Pada segitiga siku-siku, luas bisa dihitung lewat \(\frac{1}{2} a c\) maupun \(\frac{1}{2} \times \text{hipotenusa} \times t_{\text{tinggi}}\).</li><li>Bentuk \((a+c)^2 - (a^2+c^2) = 2ac\) langsung memberi nilai \(ac\) tanpa perlu mencari \(a\) dan \(c\) satu per satu.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 24 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 24:</h3>
+          <p>Dalam sebuah kelas terdapat \(30\) siswa. Berapakah rata-rata nilai ujian matematika seluruh siswa di kelas tersebut?</p>
+        <ol>
+          <li>Rata-rata nilai \(18\) siswa perempuan adalah \(82\), sedangkan rata-rata nilai siswa laki-laki lebih rendah \(5\) poin dari rata-rata kelas.</li>
+          <li>Jumlah nilai seluruh siswa laki-laki adalah \(900\).</li>
+        </ol>
+        <p>Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.</p>
+          <div class="pilihan">
+            <p>A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</p>
+            <p>B. Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</p>
+            <p>C. DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</p>
+            <p>D. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.</p>
+            <p>E. Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: A. Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</b><br /><br /><strong>Pembahasan:</strong><br />Uji tiap pernyataan:<br />
+        &bull; <b>Pernyataan (1) saja:</b> Banyak siswa laki-laki \(= 30 - 18 = 12\) siswa. Misalkan rata-rata kelas \(= \bar{x}\), maka rata-rata laki-laki \(= \bar{x} - 5\).<br />
+        Persamaan total nilai: \(30\bar{x} = 18(82) + 12(\bar{x} - 5) \implies 30\bar{x} = 1.476 + 12\bar{x} - 60 \implies 18\bar{x} = 1.416 \implies \bar{x} = 78\frac{2}{3}\) (unik). <b>Cukup!</b><br />
+        &bull; <b>Pernyataan (2) saja:</b> Hanya diketahui jumlah nilai siswa laki-laki (\(900\)), sedangkan jumlah maupun rata-rata nilai siswa perempuan tidak diketahui. <b>Tidak cukup.</b>
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Jika hanya ada 1 variabel tak diketahui (\(\bar{x}\)) dalam persamaan rata-rata gabungan linear, nilai \(\bar{x}\) pasti dapat ditentukan secara unik.</li><li>Dalam soal kecukupan data, kita tidak perlu menghitung hasil desimal akhirnya secara tuntas, cukup pastikan persamaannya linear dengan koefisien tak nol.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 25 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 25:</h3>
+          <p>Sebuah proyek pengaspalan jalan sepanjang \(600\) meter direncanakan selesai oleh \(24\) pekerja dalam waktu \(30\) hari dengan jam kerja \(8\) jam/hari. Setelah berjalan \(10\) hari, proyek terhenti selama \(4\) hari karena cuaca buruk. Pada hari ke-15, pemilik proyek menambah target panjang jalan menjadi \(720\) meter total, sedangkan jam kerja tetap \(8\) jam/hari. Agar proyek tetap selesai tepat pada hari ke-30, banyak <strong>pekerja tambahan</strong> yang diperlukan adalah...</p>
+          <div class="pilihan">
+            <p>A. 12 orang</p>
+            <p>B. 15 orang</p>
+            <p>C. 16 orang</p>
+            <p>D. 18 orang</p>
+            <p>E. 20 orang</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: B. 15 orang</b><br /><br /><strong>Pembahasan:</strong><br />Gunakan konsep beban kerja (orang-jam per meter):<br />
+        &bull; Rencana awal: \(24 \text{ orang} \times 30 \text{ hari} \times 8 \text{ jam} = 5.760\) orang-jam untuk \(600\) meter.<br />
+        &bull; Kebutuhan per meter \(= \dfrac{5.760}{600} = 9{,}6\) orang-jam/meter.<br />
+        &bull; Selama \(10\) hari pertama, dikerjakan \(24 \times 10 \times 8 = 1.920\) orang-jam, yang menyelesaikan \(\dfrac{1.920}{5.760} \times 600 = 200\) meter.<br />
+        &bull; Sisa panjang jalan \(= 720 - 200 = 520\) meter, sehingga sisa beban \(= 520 \times 9{,}6 = 4.992\) orang-jam.<br />
+        &bull; Sisa hari kerja \(= 30 - 10 - 4 = 16\) hari, sehingga tiap pekerja menyumbang \(16 \times 8 = 128\) orang-jam.<br />
+        &bull; Total pekerja yang dibutuhkan \(= \dfrac{4.992}{128} = 39\) orang.<br />
+        Jadi tambahan pekerja \(= 39 - 24 = 15\) orang.
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Gunakan satuan gabungan <b>orang &times; hari &times; jam</b> dibagi <b>target (meter)</b> agar perubahan target dan waktu tertangani seragam.</li><li>Jangan lupa menghitung sisa target dari <b>target baru dikurangi yang sudah selesai</b> (\(720 - 200\)).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 26 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 26:</h3>
+          <p>Suatu pabrik memiliki dua jenis mesin produksi. Sebanyak \(4\) mesin tipe A dan \(6\) mesin tipe B mampu memproduksi \(2.400\) komponen dalam waktu \(5\) jam. Diketahui kecepatan produksi \(1\) mesin tipe A sama dengan \(1{,}5\) kali kecepatan produksi \(1\) mesin tipe B. Jika pabrik mengoperasikan \(6\) mesin tipe A dan \(3\) mesin tipe B selama \(8\) jam, total komponen yang dihasilkan adalah...</p>
+          <div class="pilihan">
+            <p>A. 3.200 komponen</p>
+            <p>B. 3.480 komponen</p>
+            <p>C. 3.600 komponen</p>
+            <p>D. 3.840 komponen</p>
+            <p>E. 4.080 komponen</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: D. 3.840 komponen</b><br /><br /><strong>Pembahasan:</strong><br />Misalkan kecepatan \(1\) mesin B \(= b\) unit/jam, maka kecepatan \(1\) mesin A \(= 1{,}5b\) unit/jam.<br />
+        &bull; Kapasitas awal per jam \(= 4(1{,}5b) + 6b = 6b + 6b = 12b\) unit/jam.<br />
+        &bull; Dalam \(5\) jam: \(5 \times 12b = 2.400 \implies 60b = 2.400 \implies b = 40\) unit/jam, dan \(A = 1{,}5(40) = 60\) unit/jam.<br />
+        &bull; Kapasitas komposisi baru per jam \(= 6(60) + 3(40) = 360 + 120 = 480\) unit/jam.<br />
+        &bull; Total produksi dalam \(8\) jam \(= 480 \times 8 = 3.840\) komponen.
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Konversi seluruh mesin ke unit setara B (\(A = 1{,}5B\)): \(4A + 6B = 12B\), dan \(6A + 3B = 12B\) juga!</li><li>Karena kapasitas per jamnya sama (\(12B\)), cukup kalikan rasio waktu: \(2.400 \times \frac{8}{5} = 3.840\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 27 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 27:</h3>
+          <p>Jarak kota P dan kota Q adalah \(395\text{ km}\). Pada pukul \(07.00\), sebuah bus ekspres berangkat dari P menuju Q dengan kecepatan \(60\text{ km/jam}\). Setelah berjalan selama \(2\) jam, bus tersebut berhenti istirahat selama \(30\) menit, lalu melanjutkan perjalanan dengan kecepatan \(75\text{ km/jam}\). Sementara itu, pada pukul \(08.00\), sebuah mobil pribadi berangkat dari Q menuju P dengan kecepatan tetap \(80\text{ km/jam}\). Pada pukul berapa kedua kendaraan tersebut berpapasan?</p>
+          <div class="pilihan">
+            <p>A. 10.00</p>
+            <p>B. 10.15</p>
+            <p>C. 10.30</p>
+            <p>D. 10.45</p>
+            <p>E. 11.00</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: C. 10.30</b><br /><br /><strong>Pembahasan:</strong><br />Lacak posisi kedua kendaraan hingga pukul \(09.30\) (saat bus mulai jalan lagi):<br />
+        &bull; <b>Bus (07.00–09.30):</b> Jalan \(2\) jam (\(07.00\text{–}09.00\)) sejauh \(2 \times 60 = 120\text{ km}\), lalu istirahat \(30\) menit (\(0\text{ km}\)). Total jarak bus \(= 120\text{ km}\).<br />
+        &bull; <b>Mobil (08.00–09.30):</b> Jalan \(1{,}5\) jam sejauh \(1{,}5 \times 80 = 120\text{ km}\).<br />
+        &bull; <b>Sisa jarak pada pukul 09.30:</b> \(395 - 120 - 120 = 155\text{ km}\).<br /><br />
+        Mulai pukul \(09.30\), keduanya bergerak saling mendekat dengan kecepatan gabung \(75 + 80 = 155\text{ km/jam}\).<br />
+        Waktu berpapasan setelah \(09.30 = \dfrac{155}{155} = 1\) jam.<br />
+        Jadi mereka berpapasan pada pukul \(09.30 + 1\text{ jam} = \) <b>10.30</b>.
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Samakan patokan waktu ke titik saat kedua kendaraan sudah sama-sama bergerak konstan (pukul 09.30).</li><li>Pada posisi berpapasan saling mendekat, kecepatan keduanya dijumlahkan.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 28 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 28:</h3>
+          <p>Sebuah perahu cepat menempuh perjalanan pulang-pergi di sungai antara dermaga A dan dermaga B yang berjarak \(72\text{ km}\). Kecepatan arus sungai adalah \(4\text{ km/jam}\). Jika total waktu tempuh pulang-pergi (tanpa berhenti) adalah \(7{,}5\) jam, berapakah kecepatan perahu di air tenang?</p>
+          <div class="pilihan">
+            <p>A. 16 km/jam</p>
+            <p>B. 18 km/jam</p>
+            <p>C. 20 km/jam</p>
+            <p>D. 22 km/jam</p>
+            <p>E. 24 km/jam</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: C. 20 km/jam</b><br /><br /><strong>Pembahasan:</strong><br />Misalkan kecepatan perahu di air tenang \(= v\text{ km/jam}\).<br />
+        &bull; Searah arus: kecepatan \(= v + 4\), waktu \(= \dfrac{72}{v + 4}\).<br />
+        &bull; Melawan arus: kecepatan \(= v - 4\), waktu \(= \dfrac{72}{v - 4}\).<br />
+        Total waktu:<br />
+        \(\dfrac{72}{v + 4} + \dfrac{72}{v - 4} = 7{,}5 = \dfrac{15}{2}\)<br />
+        Bagi kedua ruas dengan \(3\):<br />
+        \(\dfrac{24}{v + 4} + \dfrac{24}{v - 4} = \dfrac{5}{2} \implies \dfrac{48v}{v^2 - 16} = \dfrac{5}{2}\)<br />
+        \(5v^2 - 96v - 80 = 0 \implies (5v + 4)(v - 20) = 0\).<br />
+        Karena \(v > 0\), maka \(v = 20\text{ km/jam}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Cara paling cepat saat ujian: substitusi opsi tengah (\(v = 20\)) ke \(\frac{72}{v+4} + \frac{72}{v-4}\): \(\frac{72}{24} + \frac{72}{16} = 3 + 4{,}5 = 7{,}5\) jam!</li><li>Pastikan kecepatan di air tenang selalu lebih besar daripada kecepatan arus (\(v > 4\)).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 29 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 29:</h3>
+          <p>Sebuah perusahaan logistik mengirim barang dari gudang <strong>A</strong> menuju pusat distribusi <strong>F</strong> melalui jaringan jalur searah dengan waktu tempuh (dalam menit) sebagai berikut:</p>
+        <ul>
+          <li>Dari A: ke B (12 menit), ke C (9 menit).</li>
+          <li>Dari B: ke D (8 menit), ke E (14 menit).</li>
+          <li>Dari C: ke B (5 menit), ke D (13 menit), ke E (11 menit).</li>
+          <li>Dari D: ke E (6 menit), ke F (15 menit).</li>
+          <li>Dari E: ke F (7 menit).</li>
+        </ul>
+        <p>Jika kurir <strong>wajib singgah di pos D</strong> untuk verifikasi dokumen, waktu tempuh minimum dari A ke F adalah...</p>
+          <div class="pilihan">
+            <p>A. 27 menit</p>
+            <p>B. 31 menit</p>
+            <p>C. 33 menit</p>
+            <p>D. 35 menit</p>
+            <p>E. 37 menit</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: C. 33 menit</b><br /><br /><strong>Pembahasan:</strong><br /><div style="margin:12px 0;"><svg width="100%" viewBox="0 0 460 190" style="max-width:460px; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;">
+      <defs><marker id="arr29" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#475569"/></marker></defs>
+      <line x1="45" y1="95" x2="145" y2="45" stroke="#15803d" stroke-width="2.5" marker-end="url(#arr29)"/>
+      <line x1="45" y1="95" x2="145" y2="145" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#arr29)"/>
+      <line x1="160" y1="130" x2="160" y2="60" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#arr29)"/>
+      <line x1="175" y1="45" x2="275" y2="45" stroke="#15803d" stroke-width="2.5" marker-end="url(#arr29)"/>
+      <line x1="175" y1="45" x2="275" y2="140" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#arr29)"/>
+      <line x1="175" y1="145" x2="275" y2="55" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#arr29)"/>
+      <line x1="175" y1="145" x2="275" y2="145" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#arr29)"/>
+      <line x1="290" y1="60" x2="290" y2="130" stroke="#15803d" stroke-width="2.5" marker-end="url(#arr29)"/>
+      <line x1="305" y1="45" x2="405" y2="90" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#arr29)"/>
+      <line x1="305" y1="145" x2="405" y2="100" stroke="#15803d" stroke-width="2.5" marker-end="url(#arr29)"/>
+      <text x="88" y="60" font-size="11" font-weight="bold" fill="#15803d">12</text>
+      <text x="88" y="135" font-size="11" fill="#475569">9</text>
+      <text x="145" y="98" font-size="11" fill="#475569">5</text>
+      <text x="222" y="36" font-size="11" font-weight="bold" fill="#15803d">8</text>
+      <text x="205" y="88" font-size="11" fill="#475569">14</text>
+      <text x="235" y="112" font-size="11" fill="#475569">13</text>
+      <text x="222" y="162" font-size="11" fill="#475569">11</text>
+      <text x="296" y="98" font-size="11" font-weight="bold" fill="#15803d">6</text>
+      <text x="358" y="58" font-size="11" fill="#475569">15</text>
+      <text x="358" y="138" font-size="11" font-weight="bold" fill="#15803d">7</text>
+      <circle cx="35" cy="95" r="15" fill="#1e293b"/><text x="35" y="99" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">A</text>
+      <circle cx="160" cy="45" r="15" fill="#15803d"/><text x="160" y="49" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">B</text>
+      <circle cx="160" cy="145" r="15" fill="#475569"/><text x="160" y="149" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">C</text>
+      <circle cx="290" cy="45" r="15" fill="#15803d"/><text x="290" y="49" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">D</text>
+      <circle cx="290" cy="145" r="15" fill="#15803d"/><text x="290" y="149" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">E</text>
+      <circle cx="420" cy="95" r="15" fill="#1e293b"/><text x="420" y="99" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">F</text>
+    </svg></div>
+        Karena wajib melewati pos <b>D</b>, bagi perjalanan menjadi dua tahap (A &rarr; D, lalu D &rarr; F):<br />
+        1. <b>Tahap A &rarr; D:</b><br />
+        &bull; A &rarr; B &rarr; D \(= 12 + 8 = 20\) menit.<br />
+        &bull; A &rarr; C &rarr; D \(= 9 + 13 = 22\) menit.<br />
+        &bull; A &rarr; C &rarr; B &rarr; D \(= 9 + 5 + 8 = 22\) menit.<br />
+        Tercepat menuju D adalah <b>20 menit</b> (via A &rarr; B &rarr; D).<br /><br />
+        2. <b>Tahap D &rarr; F:</b><br />
+        &bull; D &rarr; F langsung \(= 15\) menit.<br />
+        &bull; D &rarr; E &rarr; F \(= 6 + 7 = 13\) menit.<br />
+        Tercepat dari D ke F adalah <b>13 menit</b> (via D &rarr; E &rarr; F).<br /><br />
+        Total waktu minimum \(= 20 + 13 = 33\) menit (rute A &rarr; B &rarr; D &rarr; E &rarr; F).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Pecah masalah rute wajib singgah menjadi dua sub-masalah independen: (Awal &rarr; Wajib) + (Wajib &rarr; Tujuan).</li><li>Jangan terkecoh jalur langsung D &rarr; F (15 menit) karena memutar via E (6 + 7 = 13 menit) lebih cepat!</li></ul></div>
+          </div>
+        </div>        <!-- Soal 30 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 30:</h3>
+          <p>Jaringan pipa air bersih mengalirkan air dari sumber <strong>S</strong> ke tangki <strong>T</strong> melalui jalur searah dengan panjang pipa (dalam meter) sebagai berikut:</p>
+        <ul>
+          <li>S &rarr; A (10 m), S &rarr; B (14 m)</li>
+          <li>A &rarr; C (12 m), A &rarr; D (16 m)</li>
+          <li>B &rarr; C (7 m), B &rarr; D (10 m)</li>
+          <li>C &rarr; T (16 m), D &rarr; T (9 m)</li>
+        </ul>
+        <p>Jika jalur terpendek pertama sedang dalam perbaikan sehingga harus menggunakan <strong>jalur terpendek kedua</strong>, panjang jalur yang digunakan adalah...</p>
+          <div class="pilihan">
+            <p>A. 33 meter</p>
+            <p>B. 35 meter</p>
+            <p>C. 37 meter</p>
+            <p>D. 38 meter</p>
+            <p>E. 40 meter</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: B. 35 meter</b><br /><br /><strong>Pembahasan:</strong><br /><div style="margin:12px 0;"><svg width="100%" viewBox="0 0 420 170" style="max-width:420px; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;">
+      <defs><marker id="arr30" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#475569"/></marker></defs>
+      <line x1="50" y1="85" x2="140" y2="40" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr30)"/>
+      <line x1="50" y1="85" x2="140" y2="130" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#arr30)"/>
+      <line x1="170" y1="40" x2="250" y2="40" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#arr30)"/>
+      <line x1="170" y1="40" x2="250" y2="125" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr30)"/>
+      <line x1="170" y1="130" x2="250" y2="45" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#arr30)"/>
+      <line x1="170" y1="130" x2="250" y2="130" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#arr30)"/>
+      <line x1="280" y1="40" x2="365" y2="80" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#arr30)"/>
+      <line x1="280" y1="130" x2="365" y2="90" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr30)"/>
+      <text x="90" y="52" font-size="11" font-weight="bold" fill="#2563eb">10</text>
+      <text x="90" y="122" font-size="11" fill="#475569">14</text>
+      <text x="210" y="32" font-size="11" fill="#475569">12</text>
+      <text x="195" y="75" font-size="11" font-weight="bold" fill="#2563eb">16</text>
+      <text x="225" y="75" font-size="11" fill="#475569">7</text>
+      <text x="210" y="145" font-size="11" fill="#475569">10</text>
+      <text x="325" y="52" font-size="11" fill="#475569">16</text>
+      <text x="325" y="122" font-weight="bold" font-size="11" fill="#2563eb">9</text>
+      <circle cx="35" cy="85" r="15" fill="#1e293b"/><text x="35" y="89" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">S</text>
+      <circle cx="155" cy="40" r="15" fill="#2563eb"/><text x="155" y="44" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">A</text>
+      <circle cx="155" cy="130" r="15" fill="#475569"/><text x="155" y="134" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">B</text>
+      <circle cx="265" cy="40" r="15" fill="#475569"/><text x="265" y="44" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">C</text>
+      <circle cx="265" cy="130" r="15" fill="#2563eb"/><text x="265" y="134" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">D</text>
+      <circle cx="380" cy="85" r="15" fill="#1e293b"/><text x="380" y="89" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">T</text>
+    </svg></div>
+        Daftar seluruh jalur yang mungkin dari S ke T:<br />
+        1. S &rarr; B &rarr; D &rarr; T \(= 14 + 10 + 9 = 33\) m (terpendek ke-1)<br />
+        2. S &rarr; A &rarr; D &rarr; T \(= 10 + 16 + 9 = 35\) m (<b>terpendek ke-2</b>)<br />
+        3. S &rarr; B &rarr; C &rarr; T \(= 14 + 7 + 16 = 37\) m<br />
+        4. S &rarr; A &rarr; C &rarr; T \(= 10 + 12 + 16 = 38\) m<br /><br />
+        Jadi jalur terpendek kedua (warna biru pada diagram) memiliki panjang <b>35 meter</b>.
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Untuk mencari jalur terpendek kedua pada graf kecil, enumerasi semua jalur dari belakang (T) lebih aman daripada menebak.</li><li>Perhatikan jalur masuk ke T hanya dua: C&rarr;T (16) dan D&rarr;T (9), sehingga tinggal cari 2 rute terpendek ke D.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 31 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 31:</h3>
+          <p>Biaya pengiriman paket (dalam ribuan rupiah) dari kota <strong>P</strong> ke kota <strong>S</strong> melalui jaringan rute berikut:</p>
+        <ul>
+          <li>P &rarr; Q (120), P &rarr; R (90)</li>
+          <li>Q &harr; R (40, dua arah)</li>
+          <li>Q &rarr; T (70), Q &rarr; S (140)</li>
+          <li>R &rarr; T (95), R &rarr; S (180)</li>
+          <li>T &rarr; S (60)</li>
+        </ul>
+        <p>Setiap truk yang melewati simpul transit <strong>T</strong> dikenakan biaya retribusi tambahan sebesar <strong>Rp30.000</strong>. Biaya minimum pengiriman dari P ke S adalah...</p>
+          <div class="pilihan">
+            <p>A. Rp245.000</p>
+            <p>B. Rp260.000</p>
+            <p>C. Rp270.000</p>
+            <p>D. Rp275.000</p>
+            <p>E. Rp280.000</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: B. Rp260.000</b><br /><br /><strong>Pembahasan:</strong><br /><div style="margin:12px 0;"><svg width="100%" viewBox="0 0 430 180" style="max-width:430px; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;">
+      <defs><marker id="arr31" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#475569"/></marker></defs>
+      <line x1="50" y1="90" x2="155" y2="40" stroke="#15803d" stroke-width="2.5" marker-end="url(#arr31)"/>
+      <line x1="50" y1="90" x2="155" y2="140" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#arr31)"/>
+      <line x1="170" y1="55" x2="170" y2="125" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <line x1="185" y1="40" x2="270" y2="90" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#arr31)"/>
+      <line x1="185" y1="140" x2="270" y2="95" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#arr31)"/>
+      <line x1="185" y1="40" x2="365" y2="85" stroke="#15803d" stroke-width="2.5" marker-end="url(#arr31)"/>
+      <line x1="185" y1="140" x2="365" y2="95" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#arr31)"/>
+      <line x1="300" y1="90" x2="365" y2="90" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#arr31)"/>
+      <text x="95" y="54" font-size="11" font-weight="bold" fill="#15803d">120</text>
+      <text x="95" y="130" font-size="11" fill="#475569">90</text>
+      <text x="148" y="95" font-size="11" fill="#475569">40</text>
+      <text x="235" y="60" font-size="11" fill="#475569">70</text>
+      <text x="235" y="130" font-size="11" fill="#475569">95</text>
+      <text x="275" y="48" font-size="11" font-weight="bold" fill="#15803d">140</text>
+      <text x="275" y="135" font-size="11" fill="#475569">180</text>
+      <text x="330" y="84" font-size="11" fill="#475569">60</text>
+      <circle cx="35" cy="90" r="15" fill="#1e293b"/><text x="35" y="94" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">P</text>
+      <circle cx="170" cy="40" r="15" fill="#15803d"/><text x="170" y="44" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">Q</text>
+      <circle cx="170" cy="140" r="15" fill="#475569"/><text x="170" y="144" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">R</text>
+      <circle cx="285" cy="90" r="15" fill="#dc2626"/><text x="285" y="94" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">T(+30)</text>
+      <circle cx="380" cy="90" r="15" fill="#1e293b"/><text x="380" y="94" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">S</text>
+    </svg></div>
+        Hitung biaya total tiap rute (dalam ribuan rupiah), ingat tambahan \(+30\) jika melewati <b>T</b>:<br />
+        &bull; P &rarr; Q &rarr; S \(= 120 + 140 = 260\)<br />
+        &bull; P &rarr; R &rarr; S \(= 90 + 180 = 270\)<br />
+        &bull; P &rarr; R &rarr; Q &rarr; S \(= 90 + 40 + 140 = 270\)<br />
+        &bull; P &rarr; R &rarr; T &rarr; S \(= (90 + 95 + 60) + 30 = 245 + 30 = 275\)<br />
+        &bull; P &rarr; Q &rarr; T &rarr; S \(= (120 + 70 + 60) + 30 = 250 + 30 = 280\)<br /><br />
+        Jadi biaya minimum adalah <b>Rp260.000</b> (rute P &rarr; Q &rarr; S).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Tambahkan biaya penalti simpul langsung ke bobot sisi keluar atau masuk simpul tersebut (misal T&rarr;S menjadi \(60+30=90\)).</li><li>Jangan lupa mengecek jalur dua arah \(R \to Q\) (\(90+40=130\), masih lebih mahal dari \(P \to Q = 120\)).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 32 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 32:</h3>
+          <p>Sebuah tim evakuasi bergerak dari posko <strong>A</strong> menuju titik aman <strong>F</strong> melalui jalur searah dengan jarak tempuh (dalam km) sebagai berikut:</p>
+        <ul>
+          <li>A &rarr; B (8 km), A &rarr; C (11 km)</li>
+          <li>B &rarr; D (5 km), B &rarr; E (15 km)</li>
+          <li>C &rarr; D (7 km), C &rarr; E (12 km)</li>
+          <li>D &rarr; F (9 km), E &rarr; F (6 km)</li>
+        </ul>
+        <p>Tiba-tiba jalur <strong>B &rarr; D terputus total</strong> akibat longsor. Jarak terpendek yang masih dapat ditempuh tim evakuasi dari A ke F adalah...</p>
+          <div class="pilihan">
+            <p>A. 22 km</p>
+            <p>B. 25 km</p>
+            <p>C. 27 km</p>
+            <p>D. 29 km</p>
+            <p>E. 31 km</p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: C. 27 km</b><br /><br /><strong>Pembahasan:</strong><br /><div style="margin:12px 0;"><svg width="100%" viewBox="0 0 420 170" style="max-width:420px; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;">
+      <defs><marker id="arr32" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#475569"/></marker></defs>
+      <line x1="50" y1="85" x2="140" y2="40" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#arr32)"/>
+      <line x1="50" y1="85" x2="140" y2="130" stroke="#15803d" stroke-width="2.5" marker-end="url(#arr32)"/>
+      <line x1="170" y1="40" x2="250" y2="40" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,3"/>
+      <line x1="170" y1="40" x2="250" y2="125" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#arr32)"/>
+      <line x1="170" y1="130" x2="250" y2="45" stroke="#15803d" stroke-width="2.5" marker-end="url(#arr32)"/>
+      <line x1="170" y1="130" x2="250" y2="130" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#arr32)"/>
+      <line x1="280" y1="40" x2="365" y2="80" stroke="#15803d" stroke-width="2.5" marker-end="url(#arr32)"/>
+      <line x1="280" y1="130" x2="365" y2="90" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#arr32)"/>
+      <text x="90" y="52" font-size="11" fill="#475569">8</text>
+      <text x="90" y="122" font-size="11" font-weight="bold" fill="#15803d">11</text>
+      <text x="210" y="32" font-size="10" fill="#dc2626">5 (X)</text>
+      <text x="195" y="75" font-size="11" fill="#475569">15</text>
+      <text x="225" y="75" font-size="11" font-weight="bold" fill="#15803d">7</text>
+      <text x="210" y="145" font-size="11" fill="#475569">12</text>
+      <text x="325" y="52" font-size="11" font-weight="bold" fill="#15803d">9</text>
+      <text x="325" y="122" font-size="11" fill="#475569">6</text>
+      <circle cx="35" cy="85" r="15" fill="#1e293b"/><text x="35" y="89" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">A</text>
+      <circle cx="155" cy="40" r="15" fill="#475569"/><text x="155" y="44" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">B</text>
+      <circle cx="155" cy="130" r="15" fill="#15803d"/><text x="155" y="134" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">C</text>
+      <circle cx="265" cy="40" r="15" fill="#15803d"/><text x="265" y="44" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">D</text>
+      <circle cx="265" cy="130" r="15" fill="#475569"/><text x="265" y="134" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">E</text>
+      <circle cx="380" cy="85" r="15" fill="#1e293b"/><text x="380" y="89" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">F</text>
+    </svg></div>
+        Karena jalur <b>B &rarr; D</b> terputus, jalur yang tersisa dari A ke F adalah:<br />
+        &bull; A &rarr; C &rarr; D &rarr; F \(= 11 + 7 + 9 = 27\text{ km}\)<br />
+        &bull; A &rarr; B &rarr; E &rarr; F \(= 8 + 15 + 6 = 29\text{ km}\)<br />
+        &bull; A &rarr; C &rarr; E &rarr; F \(= 11 + 12 + 6 = 29\text{ km}\)<br /><br />
+        Jadi jarak terpendek yang masih tersedia adalah <b>27 km</b> (rute A &rarr; C &rarr; D &rarr; F).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Coret langsung sisi yang terputus pada sketsa sebelum menjumlahkan bobot jalur.</li><li>Rute tercepat awal (A&rarr;B&rarr;D&rarr;F = 22 km) menjadi tidak valid, sehingga cari rute tercepat kedua yang tidak memakai B&rarr;D.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 33 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 33:</h3>
+          <p>Perhatikan deret gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya (<strong>?</strong>) adalah...</p><div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:10px 0;"><svg width="84" height="84" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><g transform="rotate(0, 50, 50)"><line x1="50" y1="50" x2="50" y2="20" stroke="#1e293b" stroke-width="3.5"/><polygon points="50,12 43,24 57,24" fill="#1e293b"/></g><circle cx="50" cy="50" r="5" fill="#1e293b"/><circle cx="18" cy="18" r="7" fill="#1e293b" stroke="#1e293b" stroke-width="2"/><line x1="40" y1="88" x2="40" y2="95" stroke="#1e293b" stroke-width="2.5"/></svg> <span>&rarr;</span> <svg width="84" height="84" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><g transform="rotate(45, 50, 50)"><line x1="50" y1="50" x2="50" y2="20" stroke="#1e293b" stroke-width="3.5"/><polygon points="50,12 43,24 57,24" fill="#1e293b"/></g><circle cx="50" cy="50" r="5" fill="#1e293b"/><circle cx="18" cy="82" r="7" fill="#ffffff" stroke="#1e293b" stroke-width="2"/><line x1="40" y1="88" x2="40" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="47" y1="88" x2="47" y2="95" stroke="#1e293b" stroke-width="2.5"/></svg> <span>&rarr;</span> <svg width="84" height="84" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><g transform="rotate(90, 50, 50)"><line x1="50" y1="50" x2="50" y2="20" stroke="#1e293b" stroke-width="3.5"/><polygon points="50,12 43,24 57,24" fill="#1e293b"/></g><circle cx="50" cy="50" r="5" fill="#1e293b"/><circle cx="82" cy="82" r="7" fill="#1e293b" stroke="#1e293b" stroke-width="2"/><line x1="40" y1="88" x2="40" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="47" y1="88" x2="47" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="54" y1="88" x2="54" y2="95" stroke="#1e293b" stroke-width="2.5"/></svg> <span>&rarr;</span> <svg width="84" height="84" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><g transform="rotate(135, 50, 50)"><line x1="50" y1="50" x2="50" y2="20" stroke="#1e293b" stroke-width="3.5"/><polygon points="50,12 43,24 57,24" fill="#1e293b"/></g><circle cx="50" cy="50" r="5" fill="#1e293b"/><circle cx="82" cy="18" r="7" fill="#ffffff" stroke="#1e293b" stroke-width="2"/><line x1="40" y1="88" x2="40" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="47" y1="88" x2="47" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="54" y1="88" x2="54" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="61" y1="88" x2="61" y2="95" stroke="#1e293b" stroke-width="2.5"/></svg> <span>&rarr;</span> <div style="width:84px; height:84px; display:inline-flex; align-items:center; justify-content:center; border:2px dashed #15803d; border-radius:6px; font-weight:800; font-size:1.5rem; color:#15803d;">?</div></div>
+          <div class="pilihan">
+            <p>A. <svg width="84" height="84" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><g transform="rotate(180, 50, 50)"><line x1="50" y1="50" x2="50" y2="20" stroke="#1e293b" stroke-width="3.5"/><polygon points="50,12 43,24 57,24" fill="#1e293b"/></g><circle cx="50" cy="50" r="5" fill="#1e293b"/><circle cx="82" cy="18" r="7" fill="#1e293b" stroke="#1e293b" stroke-width="2"/><line x1="40" y1="88" x2="40" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="47" y1="88" x2="47" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="54" y1="88" x2="54" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="61" y1="88" x2="61" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="68" y1="88" x2="68" y2="95" stroke="#1e293b" stroke-width="2.5"/></svg></p>
+            <p>B. <svg width="84" height="84" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><g transform="rotate(180, 50, 50)"><line x1="50" y1="50" x2="50" y2="20" stroke="#1e293b" stroke-width="3.5"/><polygon points="50,12 43,24 57,24" fill="#1e293b"/></g><circle cx="50" cy="50" r="5" fill="#1e293b"/><circle cx="18" cy="18" r="7" fill="#ffffff" stroke="#1e293b" stroke-width="2"/><line x1="40" y1="88" x2="40" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="47" y1="88" x2="47" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="54" y1="88" x2="54" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="61" y1="88" x2="61" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="68" y1="88" x2="68" y2="95" stroke="#1e293b" stroke-width="2.5"/></svg></p>
+            <p>C. <svg width="84" height="84" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><g transform="rotate(180, 50, 50)"><line x1="50" y1="50" x2="50" y2="20" stroke="#1e293b" stroke-width="3.5"/><polygon points="50,12 43,24 57,24" fill="#1e293b"/></g><circle cx="50" cy="50" r="5" fill="#1e293b"/><circle cx="18" cy="18" r="7" fill="#1e293b" stroke="#1e293b" stroke-width="2"/><line x1="40" y1="88" x2="40" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="47" y1="88" x2="47" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="54" y1="88" x2="54" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="61" y1="88" x2="61" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="68" y1="88" x2="68" y2="95" stroke="#1e293b" stroke-width="2.5"/></svg></p>
+            <p>D. <svg width="84" height="84" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><g transform="rotate(225, 50, 50)"><line x1="50" y1="50" x2="50" y2="20" stroke="#1e293b" stroke-width="3.5"/><polygon points="50,12 43,24 57,24" fill="#1e293b"/></g><circle cx="50" cy="50" r="5" fill="#1e293b"/><circle cx="18" cy="18" r="7" fill="#1e293b" stroke="#1e293b" stroke-width="2"/><line x1="40" y1="88" x2="40" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="47" y1="88" x2="47" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="54" y1="88" x2="54" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="61" y1="88" x2="61" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="68" y1="88" x2="68" y2="95" stroke="#1e293b" stroke-width="2.5"/></svg></p>
+            <p>E. <svg width="84" height="84" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><g transform="rotate(180, 50, 50)"><line x1="50" y1="50" x2="50" y2="20" stroke="#1e293b" stroke-width="3.5"/><polygon points="50,12 43,24 57,24" fill="#1e293b"/></g><circle cx="50" cy="50" r="5" fill="#1e293b"/><circle cx="18" cy="18" r="7" fill="#1e293b" stroke="#1e293b" stroke-width="2"/><line x1="40" y1="88" x2="40" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="47" y1="88" x2="47" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="54" y1="88" x2="54" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="61" y1="88" x2="61" y2="95" stroke="#1e293b" stroke-width="2.5"/></svg></p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: C. <svg width="84" height="84" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><g transform="rotate(180, 50, 50)"><line x1="50" y1="50" x2="50" y2="20" stroke="#1e293b" stroke-width="3.5"/><polygon points="50,12 43,24 57,24" fill="#1e293b"/></g><circle cx="50" cy="50" r="5" fill="#1e293b"/><circle cx="18" cy="18" r="7" fill="#1e293b" stroke="#1e293b" stroke-width="2"/><line x1="40" y1="88" x2="40" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="47" y1="88" x2="47" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="54" y1="88" x2="54" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="61" y1="88" x2="61" y2="95" stroke="#1e293b" stroke-width="2.5"/><line x1="68" y1="88" x2="68" y2="95" stroke="#1e293b" stroke-width="2.5"/></svg></b><br /><br /><strong>Pembahasan:</strong><br />Tiga aturan berjalan bersamaan pada deret gambar:<br />
+        1. <b>Rotasi panah:</b> Berputar \(45^\circ\) searah jarum jam (\(0^\circ \to 45^\circ \to 90^\circ \to 135^\circ \to\) <b>\(180^\circ\) / menunjuk ke bawah</b>).<br />
+        2. <b>Posisi &amp; warna lingkaran sudut:</b> Bergerak berlawanan arah jarum jam (Kiri-Atas &rarr; Kiri-Bawah &rarr; Kanan-Bawah &rarr; Kanan-Atas &rarr; kembali ke <b>Kiri-Atas</b>) dengan warna bergantian hitam-putih-hitam-putih-<b>hitam</b>.<br />
+        3. <b>Garis tegak di bawah:</b> Bertambah 1 tiap langkah (\(1, 2, 3, 4 \to\) <b>5 garis</b>).<br />
+        Hanya opsi <b>C</b> yang memenuhi ketiga syarat tersebut.
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Lacak satu elemen per satu (arah panah dulu) untuk mengeliminasi opsi yang salah dengan cepat.</li><li>Perhatikan perubahan warna berselang-seling (hitam/putih) dan penghitung jumlah garis.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 34 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 34:</h3>
+          <p>Tentukan gambar yang memiliki hubungan analogi yang sama untuk menggantikan tanda tanya (<strong>?</strong>):</p><div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:10px 0;"><svg width="84" height="84" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><rect x="14" y="14" width="72" height="72" fill="#ffffff" stroke="#1e293b" stroke-width="2.5"/><circle cx="50" cy="50" r="16" fill="#1e293b" stroke="#1e293b" stroke-width="2.5"/><line x1="10" y1="10" x2="26" y2="26" stroke="#dc2626" stroke-width="3"/></svg> <strong style="font-size:1.3rem;">:</strong> <svg width="84" height="84" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><circle cx="50" cy="50" r="36" fill="#cbd5e1" stroke="#1e293b" stroke-width="2.5"/><rect x="35" y="35" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="2.5"/><line x1="90" y1="10" x2="74" y2="26" stroke="#dc2626" stroke-width="3"/></svg> <strong style="font-size:1.3rem;">=</strong> <svg width="84" height="84" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><polygon points="50,12 86,82 14,82" fill="#ffffff" stroke="#1e293b" stroke-width="2.5"/><polygon points="50,32 68,50 50,68 32,50" fill="#1e293b" stroke="#1e293b" stroke-width="2.5"/><line x1="90" y1="10" x2="74" y2="26" stroke="#dc2626" stroke-width="3"/></svg> <strong style="font-size:1.3rem;">:</strong> <div style="width:84px; height:84px; display:inline-flex; align-items:center; justify-content:center; border:2px dashed #15803d; border-radius:6px; font-weight:800; font-size:1.5rem; color:#15803d;">?</div></div>
+          <div class="pilihan">
+            <p>A. <svg width="84" height="84" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><polygon points="50,12 88,50 50,88 12,50" fill="#ffffff" stroke="#1e293b" stroke-width="2.5"/><polygon points="50,36 66,68 34,68" fill="#1e293b" stroke="#1e293b" stroke-width="2.5"/><line x1="10" y1="10" x2="26" y2="26" stroke="#dc2626" stroke-width="3"/></svg></p>
+            <p>B. <svg width="84" height="84" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><polygon points="50,12 88,50 50,88 12,50" fill="#cbd5e1" stroke="#1e293b" stroke-width="2.5"/><polygon points="50,36 66,68 34,68" fill="#ffffff" stroke="#1e293b" stroke-width="2.5"/><line x1="90" y1="10" x2="74" y2="26" stroke="#dc2626" stroke-width="3"/></svg></p>
+            <p>C. <svg width="84" height="84" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><polygon points="50,12 86,82 14,82" fill="#cbd5e1" stroke="#1e293b" stroke-width="2.5"/><polygon points="50,32 68,50 50,68 32,50" fill="#ffffff" stroke="#1e293b" stroke-width="2.5"/><line x1="10" y1="10" x2="26" y2="26" stroke="#dc2626" stroke-width="3"/></svg></p>
+            <p>D. <svg width="84" height="84" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><polygon points="50,12 88,50 50,88 12,50" fill="#cbd5e1" stroke="#1e293b" stroke-width="2.5"/><polygon points="50,36 66,68 34,68" fill="#ffffff" stroke="#1e293b" stroke-width="2.5"/><line x1="10" y1="10" x2="26" y2="26" stroke="#dc2626" stroke-width="3"/></svg></p>
+            <p>E. <svg width="84" height="84" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><circle cx="50" cy="50" r="36" fill="#cbd5e1" stroke="#1e293b" stroke-width="2.5"/><polygon points="50,36 66,68 34,68" fill="#ffffff" stroke="#1e293b" stroke-width="2.5"/><line x1="10" y1="10" x2="26" y2="26" stroke="#dc2626" stroke-width="3"/></svg></p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: D. <svg width="84" height="84" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><polygon points="50,12 88,50 50,88 12,50" fill="#cbd5e1" stroke="#1e293b" stroke-width="2.5"/><polygon points="50,36 66,68 34,68" fill="#ffffff" stroke="#1e293b" stroke-width="2.5"/><line x1="10" y1="10" x2="26" y2="26" stroke="#dc2626" stroke-width="3"/></svg></b><br /><br /><strong>Pembahasan:</strong><br />Aturan transformasi dari gambar pertama ke kedua:<br />
+        1. <b>Tukar posisi bentuk:</b> Bangun luar menjadi bangun dalam, dan bangun dalam menjadi bangun luar (Segitiga luar &amp; Belah ketupat dalam &rarr; <b>Belah ketupat luar &amp; Segitiga dalam</b>).<br />
+        2. <b>Tukar &amp; ubah warna:</b> Bagian luar berubah dari putih menjadi <b>abu-abu</b>, sedangkan bagian dalam berubah dari hitam menjadi <b>putih</b>.<br />
+        3. <b>Cerminkan garis merah:</b> Garis pojok kanan atas (<code>/</code>) dicerminkan secara horizontal menjadi di pojok kiri atas (<code>\</code>).<br />
+        Opsi yang tepat adalah <b>D</b>.
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Pecah analogi figural menjadi 3 transformasi: posisi (luar-dalam), warna (inversi), dan orientasi (pencerminan).</li><li>Cek pencerminan garis merah terlebih dahulu untuk langsung membuang opsi yang arahnya sama.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 35 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 35:</h3>
+          <p>Perhatikan matriks pola \(3 \times 3\) berikut. Gambar yang tepat untuk melengkapi posisi tanda tanya (<strong>?</strong>) pada baris ketiga adalah...</p>
+    <div style="display:grid; grid-template-columns:repeat(3, 80px); gap:6px; margin:12px 0;">
+      <svg width="78" height="78" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><circle cx="50" cy="50" r="36" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,3"/><line x1="50" y1="50" x2="50" y2="14" stroke="#1e293b" stroke-width="3.5"/><line x1="50" y1="50" x2="86" y2="50" stroke="#1e293b" stroke-width="3.5"/><circle cx="50" cy="50" r="8" fill="#ffffff" stroke="#1e293b" stroke-width="2"/></svg> <svg width="78" height="78" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><circle cx="50" cy="50" r="36" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,3"/><line x1="50" y1="50" x2="86" y2="50" stroke="#1e293b" stroke-width="3.5"/><line x1="50" y1="50" x2="50" y2="86" stroke="#1e293b" stroke-width="3.5"/><circle cx="50" cy="50" r="8" fill="#1e293b" stroke="#1e293b" stroke-width="2"/></svg> <svg width="78" height="78" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><circle cx="50" cy="50" r="36" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,3"/><line x1="50" y1="50" x2="50" y2="14" stroke="#1e293b" stroke-width="3.5"/><line x1="50" y1="50" x2="50" y2="86" stroke="#1e293b" stroke-width="3.5"/><circle cx="50" cy="50" r="8" fill="#ffffff" stroke="#1e293b" stroke-width="2"/></svg>
+      <svg width="78" height="78" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><circle cx="50" cy="50" r="36" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,3"/><line x1="50" y1="50" x2="50" y2="14" stroke="#1e293b" stroke-width="3.5"/><line x1="50" y1="50" x2="50" y2="86" stroke="#1e293b" stroke-width="3.5"/><line x1="50" y1="50" x2="14" y2="50" stroke="#1e293b" stroke-width="3.5"/><circle cx="50" cy="50" r="8" fill="#1e293b" stroke="#1e293b" stroke-width="2"/></svg> <svg width="78" height="78" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><circle cx="50" cy="50" r="36" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,3"/><line x1="50" y1="50" x2="50" y2="14" stroke="#1e293b" stroke-width="3.5"/><line x1="50" y1="50" x2="86" y2="50" stroke="#1e293b" stroke-width="3.5"/><circle cx="50" cy="50" r="8" fill="#ffffff" stroke="#1e293b" stroke-width="2"/></svg> <svg width="78" height="78" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><circle cx="50" cy="50" r="36" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,3"/><line x1="50" y1="50" x2="86" y2="50" stroke="#1e293b" stroke-width="3.5"/><line x1="50" y1="50" x2="50" y2="86" stroke="#1e293b" stroke-width="3.5"/><line x1="50" y1="50" x2="14" y2="50" stroke="#1e293b" stroke-width="3.5"/><circle cx="50" cy="50" r="8" fill="#1e293b" stroke="#1e293b" stroke-width="2"/></svg>
+      <svg width="78" height="78" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><circle cx="50" cy="50" r="36" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,3"/><line x1="50" y1="50" x2="50" y2="14" stroke="#1e293b" stroke-width="3.5"/><line x1="50" y1="50" x2="86" y2="50" stroke="#1e293b" stroke-width="3.5"/><line x1="50" y1="50" x2="14" y2="50" stroke="#1e293b" stroke-width="3.5"/><circle cx="50" cy="50" r="8" fill="#ffffff" stroke="#1e293b" stroke-width="2"/></svg> <svg width="78" height="78" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><circle cx="50" cy="50" r="36" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,3"/><line x1="50" y1="50" x2="86" y2="50" stroke="#1e293b" stroke-width="3.5"/><line x1="50" y1="50" x2="50" y2="86" stroke="#1e293b" stroke-width="3.5"/><line x1="50" y1="50" x2="14" y2="50" stroke="#1e293b" stroke-width="3.5"/><circle cx="50" cy="50" r="8" fill="#1e293b" stroke="#1e293b" stroke-width="2"/></svg>
+      <div style="width:78px; height:78px; display:flex; align-items:center; justify-content:center; border:2px dashed #15803d; border-radius:6px; font-weight:800; font-size:1.5rem; color:#15803d;">?</div>
+    </div>
+          <div class="pilihan">
+            <p>A. <svg width="78" height="78" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><circle cx="50" cy="50" r="36" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,3"/><line x1="50" y1="50" x2="50" y2="14" stroke="#1e293b" stroke-width="3.5"/><line x1="50" y1="50" x2="50" y2="86" stroke="#1e293b" stroke-width="3.5"/><circle cx="50" cy="50" r="8" fill="#1e293b" stroke="#1e293b" stroke-width="2"/></svg></p>
+            <p>B. <svg width="78" height="78" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><circle cx="50" cy="50" r="36" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,3"/><line x1="50" y1="50" x2="86" y2="50" stroke="#1e293b" stroke-width="3.5"/><line x1="50" y1="50" x2="14" y2="50" stroke="#1e293b" stroke-width="3.5"/><circle cx="50" cy="50" r="8" fill="#ffffff" stroke="#1e293b" stroke-width="2"/></svg></p>
+            <p>C. <svg width="78" height="78" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><circle cx="50" cy="50" r="36" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,3"/><line x1="50" y1="50" x2="50" y2="14" stroke="#1e293b" stroke-width="3.5"/><line x1="50" y1="50" x2="50" y2="86" stroke="#1e293b" stroke-width="3.5"/><circle cx="50" cy="50" r="8" fill="#ffffff" stroke="#1e293b" stroke-width="2"/></svg></p>
+            <p>D. <svg width="78" height="78" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><circle cx="50" cy="50" r="36" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,3"/><line x1="50" y1="50" x2="50" y2="14" stroke="#1e293b" stroke-width="3.5"/><line x1="50" y1="50" x2="86" y2="50" stroke="#1e293b" stroke-width="3.5"/><line x1="50" y1="50" x2="50" y2="86" stroke="#1e293b" stroke-width="3.5"/><line x1="50" y1="50" x2="14" y2="50" stroke="#1e293b" stroke-width="3.5"/><circle cx="50" cy="50" r="8" fill="#ffffff" stroke="#1e293b" stroke-width="2"/></svg></p>
+            <p>E. <svg width="78" height="78" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><circle cx="50" cy="50" r="36" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,3"/><line x1="50" y1="50" x2="50" y2="86" stroke="#1e293b" stroke-width="3.5"/><line x1="50" y1="50" x2="14" y2="50" stroke="#1e293b" stroke-width="3.5"/><circle cx="50" cy="50" r="8" fill="#ffffff" stroke="#1e293b" stroke-width="2"/></svg></p>
+          </div>
+          <div class="pembahasan">
+            <p>
+              <b>Kunci Jawaban: C. <svg width="78" height="78" viewBox="0 0 100 100" style="vertical-align:middle; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:6px;"><circle cx="50" cy="50" r="36" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,3"/><line x1="50" y1="50" x2="50" y2="14" stroke="#1e293b" stroke-width="3.5"/><line x1="50" y1="50" x2="50" y2="86" stroke="#1e293b" stroke-width="3.5"/><circle cx="50" cy="50" r="8" fill="#ffffff" stroke="#1e293b" stroke-width="2"/></svg></b><br /><br /><strong>Pembahasan:</strong><br />Aturan pada setiap baris matriks \(3 \times 3\):<br />
+        1. <b>Aturan XOR (sama = hilang, beda = muncul) pada 4 garis arah:</b><br />
+        &bull; Baris 1: \(\{\text{Atas, Kanan}\} \oplus \{\text{Kanan, Bawah}\} = \{\text{Atas, Bawah}\}\) (Kanan hilang karena muncul di keduanya).<br />
+        &bull; Baris 2: \(\{\text{Kiri, Atas, Bawah}\} \oplus \{\text{Atas, Kanan}\} = \{\text{Kiri, Bawah, Kanan}\}\) (Atas hilang).<br />
+        &bull; Baris 3: \(\{\text{Atas, Kanan, Kiri}\} \oplus \{\text{Kanan, Bawah, Kiri}\} = \) <b>\(\{\text{Atas, Bawah}\}\)</b> (Kanan dan Kiri hilang karena sama-sama muncul di kolom 1 dan 2).<br />
+        2. <b>Warna titik pusat:</b> Berselang-seling di tiap baris; pada baris 3: Putih &rarr; Hitam &rarr; <b>Putih</b>.<br />
+        Jadi gambar yang tepat adalah <b>C</b>.
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Pada matriks \(3 \times 3\) dengan garis-garis simetris, uji aturan <b>XOR</b> (garis yang sama di kolom 1 &amp; 2 akan saling meniadakan di kolom 3).</li><li>Gunakan warna titik pusat untuk membedakan dua opsi yang bentuk garisnya sama (A vs C).</li></ul></div>
+          </div>
+        </div>
+      </div>
+
+      <section class="related-topics-section">
+        <h3 class="related-topics-title"><i class="fas fa-layer-group"></i> Paket Tryout Lainnya</h3>
+        <div class="related-topics-grid">
+          <a href="/tryout-tiu/tryout-1.html" class="related-topic-card"><h4>Tryout TIU Part 1</h4><span class="topic-meta">35 Soal HOTS &bull; 30 Menit</span></a>
+          <a href="/tryout-tiu/tryout-2.html" class="related-topic-card"><h4>Tryout TIU Part 2</h4><span class="topic-meta">35 Soal HOTS &bull; 30 Menit</span></a>
+          <a href="/tryout-tiu/tryout-3.html" class="related-topic-card"><h4>Tryout TIU Part 3</h4><span class="topic-meta">35 Soal HOTS &bull; 30 Menit</span></a>
+          <a href="/tryout-tiu/tryout-4.html" class="related-topic-card"><h4>Tryout TIU Part 4</h4><span class="topic-meta">35 Soal HOTS &bull; 30 Menit</span></a>
+          <a href="/tryout-tiu/tryout-5.html" class="related-topic-card"><h4>Tryout TIU Part 5</h4><span class="topic-meta">35 Soal HOTS &bull; 30 Menit</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/tryout-tiu.html">Tryout TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika.html">Matematika</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+    <script>
+      (function () {
+        const TOTAL_SECONDS = 30 * 60;
+        let remaining = TOTAL_SECONDS;
+        let timerId = null;
+        let finished = false;
+        let currentIdx = 0;
+        const userAnswers = {};
+
+        const quizContainer = document.getElementById("tryoutQuiz");
+        const soals = Array.from(quizContainer.querySelectorAll(".soal"));
+        const timerEl = document.getElementById("tryoutTimer");
+        const timerBox = document.getElementById("tryoutTimerBox");
+        const progressEl = document.getElementById("tryoutProgress");
+        const finishBtn = document.getElementById("tryoutFinishBtn");
+        const retryBtn = document.getElementById("tryoutRetryBtn");
+        const resultCard = document.getElementById("tryoutResult");
+        const navGrid = document.getElementById("tryoutNavGrid");
+
+        // Create Prev/Next pager below quizContainer
+        const pager = document.createElement("div");
+        pager.className = "tryout-pager";
+        pager.innerHTML =
+          '<button type="button" class="tryout-btn tryout-btn-outline" id="toPrevBtn"><i class="fas fa-chevron-left"></i> Soal Sebelumnya</button>' +
+          '<span id="toPageInfo" style="font-weight:700;font-size:0.95rem;">Soal 1 / ' + soals.length + '</span>' +
+          '<button type="button" class="tryout-btn tryout-btn-primary" id="toNextBtn">Soal Selanjutnya <i class="fas fa-chevron-right"></i></button>';
+        quizContainer.after(pager);
+        const prevBtn = document.getElementById("toPrevBtn");
+        const nextBtn = document.getElementById("toNextBtn");
+        const pageInfo = document.getElementById("toPageInfo");
+
+        function fmtTime(sec) {
+          const m = Math.floor(sec / 60);
+          const s = sec % 60;
+          return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+        }
+
+        function showSoal(idx) {
+          currentIdx = idx;
+          soals.forEach((s, i) => {
+            s.style.display = finished || i === idx ? "block" : "none";
+          });
+          Array.from(navGrid.querySelectorAll(".tryout-nav-item")).forEach((el, i) => {
+            el.classList.toggle("active-q", !finished && i === idx);
+          });
+          pageInfo.textContent = "Soal " + (idx + 1) + " / " + soals.length;
+          prevBtn.disabled = idx === 0;
+          nextBtn.style.visibility = idx === soals.length - 1 ? "hidden" : "visible";
+          if (!finished && window.MathJax && window.MathJax.typesetPromise) {
+            window.MathJax.typesetPromise([soals[idx]]).catch(() => {});
+          }
+        }
+
+        prevBtn.addEventListener("click", function () {
+          if (currentIdx > 0) showSoal(currentIdx - 1);
+        });
+        nextBtn.addEventListener("click", function () {
+          if (currentIdx < soals.length - 1) showSoal(currentIdx + 1);
+        });
+
+        // Build navigator buttons
+        soals.forEach((soal, idx) => {
+          const num = idx + 1;
+          soal.id = "soal-" + num;
+          const a = document.createElement("a");
+          a.href = "#soal-" + num;
+          a.className = "tryout-nav-item";
+          a.textContent = num;
+          a.dataset.idx = idx;
+          a.addEventListener("click", function (e) {
+            if (!finished) {
+              e.preventDefault();
+              showSoal(idx);
+            }
+          });
+          navGrid.appendChild(a);
+
+          const opts = Array.from(soal.querySelectorAll(".pilihan p"));
+          opts.forEach((p, oIdx) => {
+            p.style.cursor = "pointer";
+            p.addEventListener("click", function (ev) {
+              ev.stopImmediatePropagation();
+              if (finished) return;
+              const letter = ["A", "B", "C", "D", "E"][oIdx];
+              userAnswers[idx] = letter;
+              opts.forEach((x) => x.classList.remove("to-selected"));
+              p.classList.add("to-selected");
+              const navItem = navGrid.querySelector('[data-idx="' + idx + '"]');
+              if (navItem) navItem.classList.add("answered");
+              progressEl.textContent = "Terjawab: " + Object.keys(userAnswers).length + " / " + soals.length;
+            }, true);
+          });
+        });
+
+        function finishTryout(auto) {
+          if (finished) return;
+          finished = true;
+          if (timerId) clearInterval(timerId);
+          quizContainer.classList.remove("tryout-mode");
+          quizContainer.classList.add("tryout-finished");
+          pager.style.display = "none";
+          soals.forEach((s) => { s.style.display = "block"; });
+
+          let correct = 0, wrong = 0, blank = 0;
+          soals.forEach((soal, idx) => {
+            const ans = soal.dataset.answer;
+            const picked = userAnswers[idx];
+            const opts = Array.from(soal.querySelectorAll(".pilihan p"));
+            const navItem = navGrid.querySelector('[data-idx="' + idx + '"]');
+            if (navItem) {
+              navItem.classList.remove("answered", "active-q");
+            }
+
+            const ansIdx = ["A", "B", "C", "D", "E"].indexOf(ans);
+            if (ansIdx >= 0 && opts[ansIdx]) opts[ansIdx].classList.add("to-correct");
+
+            if (!picked) {
+              blank++;
+            } else if (picked === ans) {
+              correct++;
+              if (navItem) navItem.classList.add("correct");
+            } else {
+              wrong++;
+              const pIdx = ["A", "B", "C", "D", "E"].indexOf(picked);
+              if (pIdx >= 0 && opts[pIdx]) opts[pIdx].classList.add("to-wrong");
+              if (navItem) navItem.classList.add("wrong");
+            }
+          });
+
+          const score = correct * 5;
+          const maxScore = soals.length * 5;
+          const usedSec = TOTAL_SECONDS - remaining;
+          const passed = score >= 80;
+          resultCard.innerHTML =
+            '<h3 style="margin:0 0 8px 0;">' + (auto ? "Waktu Habis! " : "") + 'Hasil Tryout TIU Anda</h3>' +
+            '<p style="margin:0 0 6px 0;font-size:1.1rem;">Skor SKD TIU: <strong>' + score + ' / ' + maxScore + '</strong> ' +
+            '<span style="padding:2px 8px;border-radius:6px;font-size:0.85rem;font-weight:700;background:' + (passed ? '#dcfce7;color:#14532d' : '#fee2e2;color:#991b1b') + ';">' +
+            (passed ? 'LULUS PASSING GRADE (&ge; 80)' : 'BELUM MEMENUHI PG (&lt; 80)') + '</span></p>' +
+            '<p style="margin:0;color:#475569;">Benar: <b>' + correct + '</b> &bull; Salah: <b>' + wrong + '</b> &bull; Kosong: <b>' + blank + '</b> &bull; Waktu dipakai: <b>' + fmtTime(usedSec) + '</b></p>' +
+            '<p style="margin:8px 0 0 0;font-size:0.92rem;color:#15803d;"><b>Semua kunci jawaban asli, pembahasan, dan Tips &amp; Trik Cepat sudah dibuka di bawah setiap soal!</b></p>';
+          resultCard.classList.add("show");
+          finishBtn.style.display = "none";
+          retryBtn.style.display = "inline-flex";
+          if (window.MathJax && window.MathJax.typesetPromise) {
+            window.MathJax.typesetPromise([quizContainer]).catch(() => {});
+          }
+          resultCard.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+
+        finishBtn.addEventListener("click", function () {
+          const answered = Object.keys(userAnswers).length;
+          if (answered < soals.length) {
+            const firstBlankIdx = soals.findIndex((_, i) => !userAnswers[i]);
+            alert("Harap jawab semua soal terlebih dahulu! Masih ada " + (soals.length - answered) + " soal yang belum dijawab (berwarna merah, dimulai dari Soal " + (firstBlankIdx + 1) + ").");
+            if (firstBlankIdx >= 0) showSoal(firstBlankIdx);
+            return;
+          }
+          finishTryout(false);
+        });
+
+        retryBtn.addEventListener("click", function () {
+          window.location.reload();
+        });
+
+        showSoal(0);
+        timerEl.textContent = fmtTime(remaining);
+        timerId = setInterval(function () {
+          remaining--;
+          timerEl.textContent = fmtTime(Math.max(0, remaining));
+          if (remaining <= 300) timerBox.classList.add("warning");
+          if (remaining <= 0) finishTryout(true);
+        }, 1000);
+      })();
+    </script>
+  </body>
+</html>

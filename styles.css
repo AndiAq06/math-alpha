@@ -1569,6 +1569,38 @@ table tbody tr:hover {
   background-color: var(--accent-light);
 }
 
+/* Plain crisp black-bordered tables inside TIU & Tryout questions */
+.soal table,
+.soal table.pq-table,
+.soal table.suku-table {
+  border-collapse: collapse !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  border: 1.5px solid var(--text-color, #111827) !important;
+  margin: 14px auto !important;
+}
+
+.soal table thead tr,
+.soal table tbody tr,
+.soal table tbody tr:nth-of-type(even),
+.soal table tbody tr:hover {
+  background: transparent !important;
+  background-color: transparent !important;
+  color: var(--text-color, #111827) !important;
+}
+
+.soal table th,
+.soal table td,
+.soal table.pq-table th,
+.soal table.pq-table td,
+.soal table.suku-table th,
+.soal table.suku-table td {
+  border: 1.5px solid var(--text-color, #111827) !important;
+  color: var(--text-color, #111827) !important;
+  background: transparent !important;
+}
+
 /* --------------------------------------------------------------------------
    Code Blocks & Syntax
    -------------------------------------------------------------------------- */
@@ -2301,7 +2333,15 @@ footer.clean-site-footer,
     display: flex;
   }
 
+  .site-nav-item {
+    width: 100%;
+  }
+
   .site-nav-link {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
     padding: 11px 16px;
     font-size: 0.98rem;
     border-radius: 8px;
@@ -2309,17 +2349,37 @@ footer.clean-site-footer,
 
   .nav-dropdown-menu {
     position: static;
-    display: block;
+    display: none;
     background: rgba(0, 0, 0, 0.15);
     box-shadow: none;
     border: none;
-    margin: 4px 0 8px 14px;
-    padding: 4px 0;
+    border-radius: 8px;
+    margin: 6px 0;
+    padding: 6px;
+  }
+
+  .nav-dropdown.open .nav-dropdown-menu {
+    display: block;
+  }
+
+  .nav-dropdown.open > .site-nav-link .fa-chevron-down {
+    transform: rotate(180deg);
   }
 
   .nav-dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 6px;
     color: rgba(255, 255, 255, 0.92);
-    padding: 8px 14px;
+    padding: 9px 14px;
+  }
+
+  .nav-dropdown-item:hover {
+    background: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
   }
 
   .clean-cards-grid {

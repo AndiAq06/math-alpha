@@ -65,9 +65,11 @@
     injectTopDonationBar();
     modernizeFooters();
     initQuestionViewer();
-    document.querySelectorAll(".soal").forEach((soal) => {
-      setupQuestionOptions(soal);
-    });
+    if (!document.querySelector(".tryout-mode")) {
+      document.querySelectorAll(".soal").forEach((soal) => {
+        setupQuestionOptions(soal);
+      });
+    }
     handleLocalhostAdSenseNotice();
 
     // --- Dynamic UI Injection (Reading Bar) ---
@@ -77,7 +79,9 @@
     initCleanNavbar();
 
     // --- Soal & Pembahasan (Solutions Toggle) ---
-    initSolutionToggles();
+    if (!document.querySelector(".tryout-mode")) {
+      initSolutionToggles();
+    }
 
     // --- Reading Progress & Scroll Effects ---
     initScrollFeatures();
@@ -191,6 +195,9 @@
           <ul class="site-nav-menu" id="siteNavMenu">
             <li class="site-nav-item">
               <a href="${basePath}tiu.html" class="site-nav-link ${currentPath.includes('/tiu') || currentPath.includes('/TIU') ? 'active' : ''}"><i class="fas fa-brain"></i> TIU</a>
+            </li>
+            <li class="site-nav-item">
+              <a href="${basePath}tryout-tiu.html" class="site-nav-link ${currentPath.includes('/tryout-tiu') ? 'active' : ''}"><i class="fas fa-stopwatch"></i> Tryout TIU</a>
             </li>
             <li class="site-nav-item">
               <a href="${basePath}twk.html" class="site-nav-link ${currentPath.includes('/twk') ? 'active' : ''}"><i class="fas fa-landmark"></i> TWK</a>
@@ -472,6 +479,7 @@
 
   // --- Single Question Interactive Viewer (1 Soal per Halaman with Next/Prev) ---
   function initQuestionViewer() {
+    if (document.querySelector(".tryout-mode")) return;
     if (document.querySelector(".quiz-wrapper")) return;
     const soalList = document.querySelectorAll(".soal");
     if (soalList.length <= 1) return; // Only apply pagination when multiple questions exist
@@ -567,6 +575,10 @@
     nextBtn.addEventListener("click", function () {
       if (currentQuestionIndex < totalQuestions - 1) {
         updateQuestionView(currentQuestionIndex + 1);
+      } else {
+        const solved = document.querySelectorAll(".soal .pilihan p.correct, .soal .pilihan p.wrong").length;
+        alert("Latihan selesai! Anda telah menjawab " + solved + " dari " + totalQuestions + " soal.");
+        window.scrollTo({ top: 0, behavior: "smooth" });
       }
     });
 
@@ -722,6 +734,15 @@
         navMenu.classList.toggle("mobile-open");
       });
     }
+
+    document.querySelectorAll(".nav-dropdown > .site-nav-link").forEach((link) => {
+      link.addEventListener("click", function (e) {
+        if (window.innerWidth <= 820) {
+          e.preventDefault();
+          link.parentElement.classList.toggle("open");
+        }
+      });
+    });
 
     const navThemeBtn = document.querySelector(".nav-theme-btn");
     if (navThemeBtn) {
