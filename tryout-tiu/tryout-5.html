@@ -134,9 +134,16 @@
       .tryout-mode .pembahasan { display: none !important; }
       .tryout-finished .pembahasan { display: block !important; }
       .tryout-finished .btn-toggle { display: none !important; }
-      .pilihan p.to-selected {
-        background: #dbeafe !important;
-        border-color: #2563eb !important;
+      #tryoutQuiz .pilihan p {
+        background: var(--bg-card, #ffffff) !important;
+      }
+      #tryoutQuiz .pilihan p:hover {
+        background: #f8fafc !important;
+      }
+      #tryoutQuiz .pilihan p.to-selected {
+        background: #dcfce7 !important;
+        border-color: #16a34a !important;
+        color: #14532d !important;
         font-weight: 700;
       }
       .pilihan p.to-correct {

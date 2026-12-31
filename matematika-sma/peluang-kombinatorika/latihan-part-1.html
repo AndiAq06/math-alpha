@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Latihan Peluang & Kombinatorika Part 1: Soal Sekolah (Dasar–Sedang) - MathAlpha</title>
+    <meta name="description" content="Latihan soal Peluang & Kombinatorika Matematika SMA Part 1: Soal Sekolah (Dasar–Sedang): Latihan soal ulangan harian & pemahaman konsep dasar-sedang lengkap dengan pembahasan." />
+    <link rel="stylesheet" href="/styles.css" />
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="/img/logo.png" sizes="32x32" type="image/png" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624084859744468" crossorigin="anonymous"></script>
+    <style>
+      .sub-nav-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 24px 0 10px 0;
+      }
+      .sub-nav-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        border: 1px solid var(--border-color, #cbd5e1);
+        background: transparent;
+        color: var(--text-color, #111827);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.92rem;
+      }
+      .sub-nav-btn:hover {
+        border-color: var(--text-color, #111827);
+      }
+    </style>
+  </head>
+  <body class="clean-page-layout">
+    <header class="site-header">
+      <div class="site-nav-container">
+        <a href="/index.html" class="site-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </a>
+        <nav>
+          <ul class="site-nav-menu" id="siteNavMenu">
+            <li class="site-nav-item"><a href="/tiu.html" class="site-nav-link"><i class="fas fa-brain"></i> TIU</a></li>
+            <li class="site-nav-item"><a href="/tryout-tiu.html" class="site-nav-link"><i class="fas fa-stopwatch"></i> Tryout TIU</a></li>
+            <li class="site-nav-item"><a href="/twk.html" class="site-nav-link"><i class="fas fa-landmark"></i> TWK</a></li>
+            <li class="site-nav-item"><a href="/tkp.html" class="site-nav-link"><i class="fas fa-user-check"></i> TKP</a></li>
+            <li class="site-nav-item nav-dropdown">
+              <a href="/matematika.html" class="site-nav-link active">
+                <i class="fas fa-square-root-alt"></i> Matematika
+                <i class="fas fa-chevron-down" style="font-size: 0.72rem; margin-left: 4px;"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="/matematika-sd.html" class="nav-dropdown-item"><i class="fas fa-shapes"></i> Matematika SD</a>
+                <a href="/matematika-smp.html" class="nav-dropdown-item"><i class="fas fa-calculator"></i> Matematika SMP</a>
+                <a href="/matematika-sma.html" class="nav-dropdown-item active"><i class="fas fa-square-root-alt"></i> Matematika SMA</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <div class="site-nav-actions">
+          <button id="themeToggle" class="theme-toggle-btn" aria-label="Ganti Tema"><i class="fas fa-moon"></i></button>
+          <button class="mobile-nav-toggle" id="mobileNavToggle" type="button" aria-label="Buka Menu"><i class="fas fa-bars"></i></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="content main-quiz-page">
+      <nav class="clean-breadcrumb" aria-label="breadcrumb">
+        <a href="/index.html"><i class="fas fa-home"></i> Home</a>
+        <span class="breadcrumb-sep">&gt;</span>
+        <a href="/matematika-sma.html">Matematika SMA</a>
+        <span class="breadcrumb-sep">&gt;</span>
+        <a href="../peluang-kombinatorika.html">Bab 12: Peluang & Kombinatorika</a>
+        <span class="breadcrumb-sep">&gt;</span>
+        <span class="breadcrumb-current">Latihan Part 1</span>
+      </nav>
+
+      <header class="quiz-header">
+        <h1>Peluang & Kombinatorika &mdash; Part 1: Soal Sekolah (Dasar–Sedang)</h1>
+        <div class="meta-info">
+          <span class="author"><i class="fas fa-graduation-cap"></i> Latihan soal ulangan harian & pemahaman konsep dasar-sedang</span>
+          <span class="last-update"><i class="fas fa-list-ol"></i> 10 Soal &amp; Pembahasan</span>
+        </div>
+      </header>
+
+      <div class="clean-adsense-card quiz-top-ad">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <div class="quiz-container">
+        <!-- Soal 1 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 1:</h3>
+          <p>Dari kota A ke kota B terdapat \(4\) jalan berbeda, dan dari kota B ke kota C terdapat \(5\) jalan berbeda. Banyak cara seseorang bepergian dari kota A ke kota C melalui kota B adalah ...</p>
+          <div class="pilihan">
+            <p>A. \(9\)</p>
+            <p>B. \(15\)</p>
+            <p>C. \(20\)</p>
+            <p>D. \(24\)</p>
+            <p>E. \(40\)</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. \(20\)</b><br /><br /><strong>Pembahasan:</strong><br />Karena perjalanan dari A ke B dan dari B ke C dilakukan secara berurutan (saling melengkapi), gunakan aturan perkalian:<br />\(\text{Banyak cara} = 4 \times 5 = 20\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Gunakan aturan perkalian jika kejadian terjadi secara berurutan/bersamaan.</li><li>Gunakan aturan penjumlahan hanya jika kejadian merupakan pilihan alternatif yang saling lepas.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 2 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 2:</h3>
+          <p>Nilai dari \(\dfrac{8!}{6! \cdot 2!}\) adalah ...</p>
+          <div class="pilihan">
+            <p>A. \(14\)</p>
+            <p>B. \(24\)</p>
+            <p>C. \(28\)</p>
+            <p>D. \(56\)</p>
+            <p>E. \(64\)</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. \(28\)</b><br /><br /><strong>Pembahasan:</strong><br />Jabarkan \(8! = 8 \times 7 \times 6!\):<br />\(\dfrac{8 \times 7 \times 6!}{6! \times 2 \times 1} = \dfrac{56}{2} = 28\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Jangan menghitung \(8!\) secara penuh; hentikan penjabaran pada faktorial terbesar di penyebut (\(6!\)) lalu coret.</li><li>Bentuk ini sama dengan kombinasi \(C(8, 2)\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 3 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 3:</h3>
+          <p>Banyaknya susunan \(3\) huruf berbeda yang dapat dibentuk dari himpunan huruf \(\{A, B, C, D, E\}\) adalah ...</p>
+          <div class="pilihan">
+            <p>A. \(10\)</p>
+            <p>B. \(15\)</p>
+            <p>C. \(20\)</p>
+            <p>D. \(60\)</p>
+            <p>E. \(125\)</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. \(60\)</b><br /><br /><strong>Pembahasan:</strong><br />Karena urutan huruf diperhatikan (susunan), gunakan permutasi \(P(5, 3)\):<br />\(P(5, 3) = \dfrac{5!}{(5 - 3)!} = 5 \times 4 \times 3 = 60\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Kata 'susunan' atau 'kode' menandakan urutan diperhatikan (gunakan permutasi).</li><li>Dapat juga dihitung dengan pengisian tempat (filling slots): \(5 \times 4 \times 3 = 60\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 4 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 4:</h3>
+          <p>Dari \(8\) siswa akan dipilih \(3\) siswa untuk mengikuti lomba cerdas cermat. Banyak cara pemilihan tersebut adalah ...</p>
+          <div class="pilihan">
+            <p>A. \(24\)</p>
+            <p>B. \(48\)</p>
+            <p>C. \(56\)</p>
+            <p>D. \(112\)</p>
+            <p>E. \(336\)</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. \(56\)</b><br /><br /><strong>Pembahasan:</strong><br />Karena urutan anggota tim tidak diperhatikan, gunakan kombinasi \(C(8, 3)\):<br />\(C(8, 3) = \dfrac{8!}{3! \cdot 5!} = \dfrac{8 \times 7 \times 6}{3 \times 2 \times 1} = 56\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Jika tidak ada jabatan berbeda (seperti ketua/sekretaris), gunakan kombinasi.</li><li>Coret \(3 \times 2 = 6\) dengan \(6\) di pembilang agar perhitungan lebih cepat.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 5 -->
+        <div class="soal" data-answer="A">
+          <h3>Soal 5:</h3>
+          <p>Banyaknya susunan huruf berbeda yang dapat dibentuk dari semua huruf pada kata <strong>MATEMATIKA</strong> adalah ...</p>
+          <div class="pilihan">
+            <p>A. \(151.200\)</p>
+            <p>B. \(302.400\)</p>
+            <p>C. \(604.800\)</p>
+            <p>D. \(907.200\)</p>
+            <p>E. \(1.814.400\)</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>A. \(151.200\)</b><br /><br /><strong>Pembahasan:</strong><br />Kata MATEMATIKA terdiri dari \(10\) huruf dengan unsur yang sama: M ada \(2\), A ada \(3\), T ada \(2\), serta E, I, K masing-masing \(1\).<br />Permutasi dengan unsur yang sama:<br />\(\dfrac{10!}{2! \cdot 3! \cdot 2!} = \dfrac{3.628.800}{2 \times 6 \times 2} = \dfrac{3.628.800}{24} = 151.200\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Hitung jumlah total huruf sebagai pembilang \(n!\), lalu bagi dengan faktorial dari setiap huruf yang berulang.</li><li>Tips hitung cepat: \(10! / 24 = 10 \times 9 \times 8 \times 7 \times 6 \times 5 \times (24/24) = 151.200\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 6 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 6:</h3>
+          <p>Sebuah dadu bermata enam dilempar satu kali. Peluang munculnya mata dadu bilangan prima adalah ...</p>
+          <div class="pilihan">
+            <p>A. \(\dfrac{1}{6}\)</p>
+            <p>B. \(\dfrac{1}{3}\)</p>
+            <p>C. \(\dfrac{1}{2}\)</p>
+            <p>D. \(\dfrac{2}{3}\)</p>
+            <p>E. \(\dfrac{5}{6}\)</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. \(\dfrac{1}{2}\)</b><br /><br /><strong>Pembahasan:</strong><br />Ruang sampel \(S = \{1, 2, 3, 4, 5, 6\} \implies n(S) = 6\).<br />Kejadian mata dadu prima \(A = \{2, 3, 5\} \implies n(A) = 3\).<br />Peluang \(P(A) = \dfrac{n(A)}{n(S)} = \dfrac{3}{6} = \dfrac{1}{2}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Ingat bahwa \(1\) BUKAN bilangan prima; bilangan prima terkecil adalah \(2\).</li><li>Sederhanakan pecahan peluang ke bentuk paling sederhana.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 7 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 7:</h3>
+          <p>Tiga keping uang logam seimbang dilempar secara bersamaan. Peluang munculnya tepat \(2\) gambar adalah ...</p>
+          <div class="pilihan">
+            <p>A. \(\dfrac{1}{8}\)</p>
+            <p>B. \(\dfrac{1}{4}\)</p>
+            <p>C. \(\dfrac{3}{8}\)</p>
+            <p>D. \(\dfrac{1}{2}\)</p>
+            <p>E. \(\dfrac{3}{4}\)</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. \(\dfrac{3}{8}\)</b><br /><br /><strong>Pembahasan:</strong><br />Total ruang sampel \(n(S) = 2^3 = 8\).<br />Kejadian muncul tepat \(2\) gambar (dan \(1\) angka): \(\{(A, G, G), (G, A, G), (G, G, A)\}\), sebanyak \(C(3, 2) = 3\).<br />Jadi peluangnya adalah \(\dfrac{3}{8}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Banyaknya hasil pada pelemparan \(n\) koin adalah \(2^n\).</li><li>Banyaknya kejadian muncul \(k\) gambar dari \(n\) koin adalah \(C(n, k)\).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 8 -->
+        <div class="soal" data-answer="B">
+          <h3>Soal 8:</h3>
+          <p>Dalam sebuah kotak terdapat \(5\) bola merah dan \(3\) bola biru. Jika diambil \(1\) bola secara acak, peluang terambilnya bola biru adalah ...</p>
+          <div class="pilihan">
+            <p>A. \(\dfrac{1}{8}\)</p>
+            <p>B. \(\dfrac{3}{8}\)</p>
+            <p>C. \(\dfrac{1}{2}\)</p>
+            <p>D. \(\dfrac{5}{8}\)</p>
+            <p>E. \(\dfrac{3}{5}\)</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>B. \(\dfrac{3}{8}\)</b><br /><br /><strong>Pembahasan:</strong><br />Total bola \(n(S) = 5 + 3 = 8\). Banyak bola biru \(n(B) = 3\).<br />Peluang terambil bola biru \(= \dfrac{3}{8}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Peluang klasik: \(P(A) = \frac{\text{banyak kejadian yang diinginkan}}{\text{total semua kemungkinan}}\).</li><li>Jangan sampai tertukar antara penyebut total bola (\(8\)) dan jumlah bola warna lain (\(5\)).</li></ul></div>
+          </div>
+        </div>        <!-- Soal 9 -->
+        <div class="soal" data-answer="C">
+          <h3>Soal 9:</h3>
+          <p>Sebuah dadu dilempar sebanyak \(120\) kali. Frekuensi harapan munculnya mata dadu kurang dari \(3\) adalah ... kali.</p>
+          <div class="pilihan">
+            <p>A. \(20\)</p>
+            <p>B. \(30\)</p>
+            <p>C. \(40\)</p>
+            <p>D. \(60\)</p>
+            <p>E. \(80\)</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>C. \(40\)</b><br /><br /><strong>Pembahasan:</strong><br />Mata dadu kurang dari \(3\) adalah \(\{1, 2\}\), sehingga peluangnya \(P(A) = \dfrac{2}{6} = \dfrac{1}{3}\).<br />Frekuensi harapan \(F_h = P(A) \times n = \dfrac{1}{3} \times 120 = 40\text{ kali}\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Rumus frekuensi harapan: \(F_h = P(A) \times \text{banyak percobaan}\).</li><li>Perhatikan kata 'kurang dari \(3\)' berarti \(3\) tidak ikut.</li></ul></div>
+          </div>
+        </div>        <!-- Soal 10 -->
+        <div class="soal" data-answer="D">
+          <h3>Soal 10:</h3>
+          <p>Jika peluang hari ini turun hujan adalah \(0{,}35\), maka peluang hari ini tidak turun hujan adalah ...</p>
+          <div class="pilihan">
+            <p>A. \(0{,}25\)</p>
+            <p>B. \(0{,}35\)</p>
+            <p>C. \(0{,}55\)</p>
+            <p>D. \(0{,}65\)</p>
+            <p>E. \(0{,}75\)</p>
+          </div>
+          <button class="btn-toggle" type="button"><i class="fas fa-lightbulb"></i> Lihat Pembahasan</button>
+          <div class="pembahasan">
+            <p>
+              <b>D. \(0{,}65\)</b><br /><br /><strong>Pembahasan:</strong><br />Gunakan aturan komplemen \(P(A^c) = 1 - P(A)\):<br />\(P(\text{tidak hujan}) = 1 - 0{,}35 = 0{,}65\).
+            </p>
+            <div class="tips-cepat" style="margin-top: 10px; padding: 10px 14px; border-left: 3px solid #15803d; background: rgba(21, 128, 61, 0.06); border-radius: 6px; font-size: 0.94em;"><div style="font-weight: 700; margin-bottom: 4px;"><i class="fas fa-bolt"></i> Tips &amp; Trik Cepat:</div><ul style="margin:4px 0 0 18px;padding:0;line-height:1.75;"><li>Jumlah peluang suatu kejadian dan komplemennya selalu sama dengan \(1\).</li><li>Aturan komplemen sangat berguna untuk menghitung peluang kejadian 'tidak terjadi'.</li></ul></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sub-nav-bar">
+        <a href="../peluang-kombinatorika.html" class="sub-nav-btn"><i class="fas fa-list"></i> Kembali ke Bab 12</a>
+        <a href="../peluang-kombinatorika.html" class="sub-nav-btn"><i class="fas fa-th-list"></i> Semua Materi &amp; Part Bab 12</a>
+        <a href="latihan-part-2.html" class="sub-nav-btn">Part 2 <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="clean-adsense-card quiz-bottom-ad">
+        <span class="adsense-label">Iklan Bersponsor</span>
+        <ins class="adsbygoogle" style="display: block" data-ad-format="fluid" data-ad-layout-key="-gw-3+1f-3d+2z" data-ad-client="ca-pub-1624084859744468" data-ad-slot="2653926339"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </main>
+
+    <footer class="clean-site-footer">
+      <div class="clean-footer-inner">
+        <div class="clean-footer-brand">
+          <img src="/img/logo.png" alt="MathAlpha Logo" />
+          <span>MathAlpha</span>
+        </div>
+        <div class="clean-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/tiu.html">TIU</a>
+          <a href="/tryout-tiu.html">Tryout TIU</a>
+          <a href="/twk.html">TWK</a>
+          <a href="/tkp.html">TKP</a>
+          <a href="/matematika-sd.html">Matematika SD</a>
+          <a href="/matematika-smp.html">Matematika SMP</a>
+          <a href="/matematika-sma.html">Matematika SMA</a>
+          <a href="/about.html">About</a>
+        </div>
+        <div class="footer-donation-box">
+          <span style="font-weight: 600"><i class="fas fa-heart" style="color: #ef4444; margin-right: 6px"></i>Dukungan Donasi &amp; Pengembangan MathAlpha:</span>
+          <div class="donation-badges">
+            <span class="donation-badge">DANA: <strong>081524190409</strong></span>
+            <span class="donation-badge">ShopeePay: <strong>081524190409</strong></span>
+          </div>
+        </div>
+        <p class="clean-footer-copy">&copy; 2026 MathAlpha. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
